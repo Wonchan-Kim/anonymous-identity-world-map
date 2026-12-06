@@ -5,18 +5,18 @@
   "global_university_counts": {
     "universities": 13067,
     "classified_manual_universities": 2140,
-    "Android_onboarding_universities": 2106,
+    "Android_onboarding_universities": 2107,
     "eligible_manual_including_holds_universities": 2180,
     "eligible_manual_and_onboarding": 693,
     "eligible_manual_without_onboarding": 1487,
-    "onboarding_without_any_eligible_manual": 1413,
+    "onboarding_without_any_eligible_manual": 1414,
     "manual_and_onboarding": 686,
     "manual_only": 1454,
-    "onboarding_only": 1420,
-    "classified_manual_or_onboarding_union": 3560,
+    "onboarding_only": 1421,
+    "classified_manual_or_onboarding_union": 3561,
     "eligible_identity_unclassified_only": 33,
-    "inclusive_union": 3593,
-    "without_verified_eligible_route": 9474,
+    "inclusive_union": 3594,
+    "without_verified_eligible_route": 9473,
     "coverage_percent": 27.5
   },
   "regions": [
@@ -42,19 +42,19 @@
       "region": "Europe",
       "universities": 2810,
       "classified_manual_universities": 639,
-      "Android_onboarding_universities": 1240,
+      "Android_onboarding_universities": 1241,
       "eligible_manual_including_holds_universities": 643,
       "eligible_manual_and_onboarding": 431,
       "eligible_manual_without_onboarding": 212,
-      "onboarding_without_any_eligible_manual": 809,
+      "onboarding_without_any_eligible_manual": 810,
       "manual_and_onboarding": 431,
       "manual_only": 208,
-      "onboarding_only": 809,
-      "classified_manual_or_onboarding_union": 1448,
+      "onboarding_only": 810,
+      "classified_manual_or_onboarding_union": 1449,
       "eligible_identity_unclassified_only": 4,
-      "inclusive_union": 1452,
-      "without_verified_eligible_route": 1358,
-      "coverage_percent": 51.67
+      "inclusive_union": 1453,
+      "without_verified_eligible_route": 1357,
+      "coverage_percent": 51.71
     },
     {
       "region": "North America (CA/US/MX)",
@@ -132,19 +132,19 @@
   "Asia_Europe_unique": {
     "universities": 8546,
     "classified_manual_universities": 1355,
-    "Android_onboarding_universities": 1429,
+    "Android_onboarding_universities": 1430,
     "eligible_manual_including_holds_universities": 1379,
     "eligible_manual_and_onboarding": 522,
     "eligible_manual_without_onboarding": 857,
-    "onboarding_without_any_eligible_manual": 907,
+    "onboarding_without_any_eligible_manual": 908,
     "manual_and_onboarding": 519,
     "manual_only": 836,
-    "onboarding_only": 910,
-    "classified_manual_or_onboarding_union": 2265,
+    "onboarding_only": 911,
+    "classified_manual_or_onboarding_union": 2266,
     "eligible_identity_unclassified_only": 21,
-    "inclusive_union": 2286,
-    "without_verified_eligible_route": 6260,
-    "coverage_percent": 26.75
+    "inclusive_union": 2287,
+    "without_verified_eligible_route": 6259,
+    "coverage_percent": 26.76
   },
   "cross_region_deduplication": {
     "universities_removed": 583,
@@ -235,8 +235,25 @@
       "newly_downloaded_in_this_briefing": false
     }
   ],
+  "subsequent_source_reconciliations": [
+    {
+      "institution": "Katholische Hochschule für Sozialwesen Berlin",
+      "country": "Germany",
+      "institution_key": "DE-0267",
+      "reviewed_on": "2026-12-06",
+      "decision": "include_verified_Android_easyroam_onboarding",
+      "Android_onboarding_university_delta": 1,
+      "covered_university_delta": 1,
+      "manual_guide_record_delta": 0,
+      "source_urls": [
+        "https://www.khsb-berlin.de/hochschule/service/digitale-tools-und-it/digitale-tools-und-anleitungen/wlan-eduroam.html",
+        "https://doku.tid.dfn.de/de:eduroam:easyroam-anleitungen",
+        "https://doku.tid.dfn.de/de:eduroam:anleitungen:easyroamapp"
+      ]
+    }
+  ],
   "review_dates": {
-    "Asia_Europe_briefing": "2026-12-03 including completed1295 review overlay",
+    "Asia_Europe_briefing": "2026-12-03 including completed1295 review overlay; KHSB easyroam reconciliation2026-12-06",
     "North_America": "2026-12-06; original-country source scopes vary",
     "South_America_and_CR_TT": "2026-10-30",
     "Africa": "2026-11-02",
@@ -256,16 +273,16 @@
     "Android can be explicit or established by actual device context. Captive portals, PSK/PPSK, open or registration-only access, other-OS instructions, email/MFA/printing/community apps are excluded.",
     "Profile snapshots for CAT, geteduroam and SecureW2 are separate samples and must not be added as independent universities or independent deployments. Their field-presence metric does not classify the value or predict client runtime behavior.",
     "Current aggregation is dated2026-12-06, but original reviews have different dates and depth. Asia/Europe include the completed1295 overlay; US includes completed1025 recheck; Canada retains source-specific provisional user adjudication; Mexico and Africa/SouthAmerica retain saved earlier samples and limitations.",
-    "No new worldwide source search, authentication, profile installation, network capture, runtime privacy test or website deployment was performed in this synthesis.",
-    "Uncovered9474 means qualifying evidence not secured in this dataset, not campus WiFi absent or every original unreviewed. Source-access issue tags have different vintages and are not forced into a falsely uniform global credentials/error census."
+    "No new worldwide search is claimed. One targeted6December2026original-source recheck resolves the KHSB Berlin easyroam ledger omission; the dated regional snapshots remain intact. No authentication, profile installation, network capture or runtime privacy test was performed.",
+    "Uncovered9473 means qualifying evidence not secured in this dataset, not campus WiFi absent or every original unreviewed. Source-access issue tags have different vintages and are not forced into a falsely uniform global credentials/error census."
   ],
   "easyroam": {
     "compiled_on": "2026-12-06",
     "country": "Germany",
     "provider": "DFN easyroam",
-    "included_in_current_onboarding_cohort": 67,
+    "included_in_current_onboarding_cohort": 68,
     "saved_institution_records": 68,
-    "reconciliation_holds": 1,
+    "reconciliation_holds": 0,
     "earlier_separate_audit": {
       "review_date": "2026-11-23",
       "institution_records": 61
@@ -275,6 +292,21 @@
     "included_in_global_onboarding_total_already": true,
     "profile_field_presence_assessed": false,
     "manual_identity_category": null,
-    "runtime_identity_transmission_tested": false
+    "runtime_identity_transmission_tested": false,
+    "latest_reconciliation": {
+      "institution_key": "DE-0267",
+      "institution": "Katholische Hochschule für Sozialwesen Berlin",
+      "reviewed_on": "2026-12-06",
+      "decision": "include_verified_Android_easyroam_onboarding",
+      "source_urls": [
+        "https://www.khsb-berlin.de/hochschule/service/digitale-tools-und-it/digitale-tools-und-anleitungen/wlan-eduroam.html",
+        "https://doku.tid.dfn.de/de:eduroam:easyroam-anleitungen",
+        "https://doku.tid.dfn.de/de:eduroam:anleitungen:easyroamapp"
+      ],
+      "manual_guide_record_delta": 0,
+      "Android_onboarding_university_delta": 1,
+      "native_Android_XML_obtained": false,
+      "operational_connection_tested": false
+    }
   }
 }

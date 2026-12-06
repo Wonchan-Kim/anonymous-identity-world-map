@@ -190,7 +190,7 @@
       Click a country on the map or table to view school-level YES/NO results and XML files.
     </div>
   </header>
-  <p id="global-review-update" class="note" style="margin:0 24px 16px">Global guide research · 157 cohorts · 13,067 institutions · 3,593 with an eligible route (27.50%). <a href="../index.html">Guide map</a> · <a href="../research/">Global results &amp; country counts</a> · <a href="#easyroam" onclick="setDataset('easyroam');return false">Separate easyroam adoption view</a>. Manual guides, onboarding institutions and the retained configuration snapshots below have different units.</p>
+  <p id="global-review-update" class="note" style="margin:0 24px 16px">Global guide research · 157 cohorts · 13,067 institutions · 3,594 with an eligible route (27.50%). <a href="../index.html">Guide map</a> · <a href="../research/">Global results &amp; country counts</a> · <a href="#easyroam" onclick="setDataset('easyroam');return false">Separate easyroam adoption view</a>. Manual guides, onboarding institutions and the retained configuration snapshots below have different units.</p>
 
   <div class="tabs">
     <button id="btn-geteduroam" class="active" onclick="setDataset('geteduroam')">geteduroam discovery</button>
@@ -276,7 +276,7 @@
       <div class="card"><div class="label">Reconciliation holds · excluded</div><div class="value" id="easyroam-holds"></div></div>
       <div class="card"><div class="label">XML field / runtime result</div><div class="value" style="font-size:20px">Not assessed</div></div>
     </div>
-    <p class="note">Integrated 6 December 2026 from saved evidence. The 23 November separate audit contained 61 institution records; the effective ledger and later additions contain 67 included institutions. One older record is retained below as a hold. <a href="../data/germany-easyroam.json">Download adoption evidence</a> · <a href="https://doku.tid.dfn.de/de:eduroam:anleitungen:easyroamapp" target="_blank" rel="noopener">DFN Android instructions</a></p>
+    <p class="note" id="easyroam-review-note">Integrated 6 December 2026. The earlier separate audit contained 61 institution records. Later evidence and the KHSB original-source recheck establish 68 included institutions, with no remaining reconciliation holds. KHSB explicitly adopts the linked DFN Android instructions; this is not counted as a locally authored Android manual or an XML result. <a href="../data/germany-easyroam.json">Download adoption evidence</a> · <a href="https://www.khsb-berlin.de/hochschule/service/digitale-tools-und-it/digitale-tools-und-anleitungen/wlan-eduroam.html" target="_blank" rel="noopener">KHSB original</a> · <a href="https://doku.tid.dfn.de/de:eduroam:anleitungen:easyroamapp" target="_blank" rel="noopener">DFN Android instructions</a></p>
     <label for="easyroam-search">Find an institution</label>
     <input id="easyroam-search" type="search" placeholder="Search institution or evidence..." oninput="renderEasyroam()" style="display:block;margin:8px 0 16px;padding:10px;width:min(100%,480px);box-sizing:border-box">
     <p class="note" id="easyroam-result-count" aria-live="polite"></p>

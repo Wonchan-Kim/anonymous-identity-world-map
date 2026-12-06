@@ -5,7 +5,7 @@ eduroam and institution-operated school Wi-Fi networks.
 
 The 6 December 2026 release integrates the saved research for 157 country and
 territory cohorts: 13,067 canonical frozen-roster institutions, 2,140 with
-classified manual evidence, 2,106 with Android onboarding evidence, and 3,593
+classified manual evidence, 2,107 with Android onboarding evidence, and 3,594
 with any eligible route including manual classification holds. The counts
 overlap. The 2,682 classified guide observations are not unique universities or
 PDFs. This is a saved research cohort, not a current worldwide census.
@@ -13,9 +13,10 @@ PDFs. This is a saved research cohort, not a current worldwide census.
 Both sites link to [`research/`](research/) for global and country counts.
 The profile site at [`securew2/`](securew2/) retains its CAT, geteduroam and
 SecureW2 configuration snapshots and has a separate `#easyroam` adoption view.
-Germany has 67 easyroam institutions included in the current onboarding ledger;
-one additional older separate-audit record is held for reconciliation and is
-excluded from coverage. These are adoption records, not XML field-presence or
+Germany has 68 easyroam institutions included in the current onboarding ledger.
+The KHSB Berlin hold was resolved on 6 December 2026 by rereading its own
+official easyroam adoption page and the explicitly linked DFN Android procedure.
+No easyroam reconciliation holds remain. These are adoption records, not XML field-presence or
 runtime transmission results. easyroam is already included in the onboarding
 totals and must not be added again.
 

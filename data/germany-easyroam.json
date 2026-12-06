@@ -2,9 +2,9 @@
   "compiled_on": "2026-12-06",
   "country": "Germany",
   "provider": "DFN easyroam",
-  "included_in_current_onboarding_cohort": 67,
+  "included_in_current_onboarding_cohort": 68,
   "saved_institution_records": 68,
-  "reconciliation_holds": 1,
+  "reconciliation_holds": 0,
   "earlier_separate_audit": {
     "review_date": "2026-11-23",
     "institution_records": 61
@@ -15,6 +15,21 @@
   "profile_field_presence_assessed": false,
   "manual_identity_category": null,
   "runtime_identity_transmission_tested": false,
+  "latest_reconciliation": {
+    "institution_key": "DE-0267",
+    "institution": "Katholische Hochschule für Sozialwesen Berlin",
+    "reviewed_on": "2026-12-06",
+    "decision": "include_verified_Android_easyroam_onboarding",
+    "source_urls": [
+      "https://www.khsb-berlin.de/hochschule/service/digitale-tools-und-it/digitale-tools-und-anleitungen/wlan-eduroam.html",
+      "https://doku.tid.dfn.de/de:eduroam:easyroam-anleitungen",
+      "https://doku.tid.dfn.de/de:eduroam:anleitungen:easyroamapp"
+    ],
+    "manual_guide_record_delta": 0,
+    "Android_onboarding_university_delta": 1,
+    "native_Android_XML_obtained": false,
+    "operational_connection_tested": false
+  },
   "institutions": [
     {
       "institution_key": "DE-0070",
@@ -881,6 +896,35 @@
       "operational_connection_tested": false
     },
     {
+      "institution_key": "DE-0267",
+      "institution": "Katholische Hochschule für Sozialwesen Berlin",
+      "included_in_current_onboarding_cohort": true,
+      "status": "included",
+      "evidence_type": "Institution publication + explicitly adopted DFN Android instructions",
+      "sources": [
+        {
+          "label": "Institution publication",
+          "url": "https://www.khsb-berlin.de/hochschule/service/digitale-tools-und-it/digitale-tools-und-anleitungen/wlan-eduroam.html"
+        },
+        {
+          "label": "University-adopted DFN instructions",
+          "url": "https://doku.tid.dfn.de/de:eduroam:easyroam-anleitungen"
+        },
+        {
+          "label": "DFN Android 10+ procedure",
+          "url": "https://doku.tid.dfn.de/de:eduroam:anleitungen:easyroamapp#installation_der_eduroam_profile_mit_der_easyroam_app_auf_android_10"
+        }
+      ],
+      "note": "Reverified 6 December 2026: KHSB names its own easyroam institution selection and adopts DFN instructions, which explicitly cover Android 10+. The earlier reconciliation hold is resolved and this institution is included once. Profile provisioning requires institutional authorization.",
+      "native_Android_XML_obtained": false,
+      "manual_identity_category_from_easyroam": null,
+      "operational_connection_tested": false,
+      "reviewed_on": "2026-12-06",
+      "reconciliation_status": "resolved_included",
+      "own_locally_authored_Android_steps_confirmed": false,
+      "own_explicit_adoption_of_external_Android_instructions_confirmed": true
+    },
+    {
       "institution_key": "DE-0207",
       "institution": "Katholische Hochschule Nordrhein-Westfalen",
       "included_in_current_onboarding_cohort": true,
@@ -1331,23 +1375,6 @@
         }
       ],
       "note": "Public adoption evidence; profile provisioning requires institutional authorization.",
-      "native_Android_XML_obtained": false,
-      "manual_identity_category_from_easyroam": null,
-      "operational_connection_tested": false
-    },
-    {
-      "institution_key": "DE-0267",
-      "institution": "Katholische Hochschule für Sozialwesen Berlin",
-      "included_in_current_onboarding_cohort": false,
-      "status": "reconciliation_hold",
-      "evidence_type": "Institution publication + DFN Android support",
-      "sources": [
-        {
-          "label": "Institution publication",
-          "url": "https://www.khsb-berlin.de/hochschule/service/digitale-tools-und-it/digitale-tools-und-anleitungen/wlan-eduroam.html"
-        }
-      ],
-      "note": "Retained from the 23 November separate audit, but absent from the effective onboarding ledger. Excluded from the current coverage union pending reconciliation.",
       "native_Android_XML_obtained": false,
       "manual_identity_category_from_easyroam": null,
       "operational_connection_tested": false

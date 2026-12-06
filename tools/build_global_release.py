@@ -30,10 +30,15 @@ observations = read(BRIEF / 'manual_observations.json')['observations']
 assert read(BRIEF / 'validation.json')['valid']
 assert len(universities) == 13067 and len(countries) == 157 and len(observations) == 2682
 
-# Use only the effective onboarding ledger for the included count. Retain the
-# additional earlier separate-audit record as a clearly labelled hold.
+# Reconcile the dated effective ledger with the source-verified KHSB decision.
 offering_rows = read(ROOT / 'research_work/asia_europe_classification_2026-11-30/Android_onboarding_offerings.json')['Europe']
 easy_rows = [r for r in offering_rows if r['country'] == 'Germany' and 'easyroam' in r['record'].get('mechanism', '').lower()]
+resolution = read(ROOT / 'Germany_Easyroam_KHSB_Resolution_2026-12-06.json')
+assert resolution['decision'] == 'include_verified_Android_easyroam_onboarding'
+assert resolution['manual_identity_category'] is None
+assert not any(r['institution_key'] == resolution['institution_key'] for r in easy_rows)
+assert next(u for u in universities if u['global_key'] == resolution['global_key'])['Android_onboarding'] is True
+easy_rows.append({'institution_key': resolution['institution_key'], 'country': 'Germany', 'record': resolution})
 strict = read(ROOT / 'Germany_Easyroam_Strict_Recheck_2026-11-23.json')
 strict_by_key = {r['institution_key']: r for r in strict['institutions']}
 easy_by_key = defaultdict(list)
@@ -70,6 +75,11 @@ for key in sorted(set(easy_by_key) | set(strict_by_key)):
                 url = metadata.get('url') or metadata.get('source_url') or metadata.get('requested_url')
                 if public_url(url) and urlsplit(url).hostname not in ['doku.tid.dfn.de', 'www.easyroam.de', 'easyroam.de']:
                     sources.append({'label': 'Institution evidence', 'url': url})
+    if key == resolution['institution_key']:
+        sources.extend([
+            {'label': 'University-adopted DFN instructions', 'url': resolution['provider_index_url']},
+            {'label': 'DFN Android 10+ procedure', 'url': resolution['Android_platform_support_evidence_url']},
+        ])
     unique_sources = {}
     for source in sources:
         if public_url(source['url']):
@@ -87,6 +97,13 @@ for key in sorted(set(easy_by_key) | set(strict_by_key)):
         'manual_identity_category_from_easyroam': None,
         'operational_connection_tested': False,
     })
+    if key == resolution['institution_key']:
+        easy_institutions[-1].update(
+            reviewed_on=resolution['reviewed_on'], reconciliation_status='resolved_included',
+            own_locally_authored_Android_steps_confirmed=False,
+            own_explicit_adoption_of_external_Android_instructions_confirmed=True,
+            evidence_type='Institution publication + explicitly adopted DFN Android instructions',
+            note='Reverified 6 December 2026: KHSB names its own easyroam institution selection and adopts DFN instructions, which explicitly cover Android 10+. The earlier reconciliation hold is resolved and this institution is included once. Profile provisioning requires institutional authorization.')
 easy_institutions.sort(key=lambda r: (not r['included_in_current_onboarding_cohort'], r['institution'].casefold()))
 easy = {
     'compiled_on': DATE, 'country': 'Germany', 'provider': 'DFN easyroam',
@@ -100,10 +117,17 @@ easy = {
     'profile_field_presence_assessed': False,
     'manual_identity_category': None,
     'runtime_identity_transmission_tested': False,
+    'latest_reconciliation': {
+        'institution_key': resolution['institution_key'], 'institution': resolution['institution'],
+        'reviewed_on': resolution['reviewed_on'], 'decision': resolution['decision'],
+        'source_urls': [e['url'] for e in resolution['evidence']],
+        'manual_guide_record_delta': 0, 'Android_onboarding_university_delta': 1,
+        'native_Android_XML_obtained': False, 'operational_connection_tested': False,
+    },
     'institutions': easy_institutions,
 }
-assert easy['included_in_current_onboarding_cohort'] == 67
-assert easy['saved_institution_records'] == 68 and easy['reconciliation_holds'] == 1
+assert easy['included_in_current_onboarding_cohort'] == 68
+assert easy['saved_institution_records'] == 68 and easy['reconciliation_holds'] == 0
 (REPO / 'data').mkdir(exist_ok=True)
 write_json('data/germany-easyroam.json', easy)
 (REPO / 'data/germany-easyroam.js').write_text('const EASYROAM = ' + compact(easy) + ';\n')
@@ -169,7 +193,7 @@ for c in countries:
                    appProfileUniversities=c['Android_onboarding_universities'],
                    allNetworkCovered=c['inclusive_union'], allNetworkMissing=c['without_verified_eligible_route'],
                    identityHolds=holds[c['country']],
-                   easyroamProfiles=67 if c['country_code'] == 'DE' else 0)
+                   easyroamProfiles=68 if c['country_code'] == 'DE' else 0)
         map_rows[mode].append(row)
 
 block = '''  // BEGIN GENERATED GLOBAL RESEARCH DATA
@@ -225,7 +249,7 @@ about = '''  <dialog class="card about-dialog" id="about-data" aria-labelledby="
     <h4>Counts and overlap</h4>
     <p>Pies count saved classified guide observations, not unique PDFs or universities. Asia/Europe use procedure families, the Americas use network-route observations, and Africa retains per-institution manual records. A combined guide can appear in both network views. Country coverage counts distinct institutions; countrywide onboarding and combined coverage are separate from the selected network pie. 2,682 global observations cannot be reconstructed by adding both network views.</p>
     <h4>Apps, profiles and easyroam</h4>
-    <p>CAT, geteduroam, SecureW2 and other Android onboarding evidence are recorded separately from manual identity instructions. Germany easyroam is separately displayed: 67 institutions are included in the effective onboarding cohort; one older separate-audit record is retained as a reconciliation hold on the profile site. These 67 are already inside Germany and global onboarding totals. Adoption does not establish a downloaded XML field or runtime identity behavior.</p>
+    <p>CAT, geteduroam, SecureW2 and other Android onboarding evidence are recorded separately from manual identity instructions. Germany easyroam is separately displayed: All 68 saved institutions are included in the effective onboarding cohort. The KHSB Berlin hold was resolved by rereading the university original and its linked DFN Android instructions on 6 December 2026. These 68 are already inside Germany and global onboarding totals. Adoption does not establish a downloaded XML field or runtime identity behavior.</p>
     <h4>Reading the map</h4>
     <p>The existing colors show the highest classified instruction tier observed: identifying instruction red, explicit value requiring interpretation orange, explicit blank yellow, confirmed anonymous instruction blue, unknown grey. The 0–100 key is a tier legend, not a measured probability or weighted population score. No guide evidence and no country dataset remain distinct. Hatching denotes an unfinished saved review. The colors describe documentation signals; runtime transmission was not tested.</p>
     <h4>Eligibility</h4><p>Official university Android EAP setup evidence, including Android identified from device context. Captive portals, PSK and non-EAP cases are excluded. The eduroam view is a public-guide sample, not a participation census.</p>
@@ -234,9 +258,9 @@ inner = re.sub(r'  <dialog class="card about-dialog"[\s\S]*?</dialog>', lambda _
 inner = inner.replace('Country color reflects the highest-risk classified instruction observed (red &gt; orange &gt; yellow &gt; blue). This summarizes reviewed guidance, not measured runtime identity transmission.', 'Country color shows the highest documented instruction tier (red &gt; orange &gt; yellow &gt; blue). The 0–100 key is a tier legend, not a measured probability; runtime identity transmission was not tested.')
 updated_outer = outer[:frame.start(1)] + html.escape(inner, quote=True) + outer[frame.end(1):]
 banner = '''<section id="global-review-update" style="margin:0 0 .8rem;font:14px/1.5 system-ui">
-  <strong>Global research · 6 Dec 2026</strong> — 157 cohorts · 13,067 institutions · 3,593 with an eligible route (27.50%).
-  <span>2,140 classified manual · 2,106 Android onboarding · 2,682 classified guide records. Counts overlap.</span><br>
-  <a href="research/">Global results &amp; country counts</a> · <a href="securew2/">CAT / geteduroam / SecureW2 profiles</a> · <a href="securew2/#easyroam">easyroam · 67 included institutions + 1 hold</a>
+  <strong>Global research · 6 Dec 2026</strong> — 157 cohorts · 13,067 institutions · 3,594 with an eligible route (27.50%).
+  <span>2,140 classified manual · 2,107 Android onboarding · 2,682 classified guide records. Counts overlap.</span><br>
+  <a href="research/">Global results &amp; country counts</a> · <a href="securew2/">CAT / geteduroam / SecureW2 profiles</a> · <a href="securew2/#easyroam">easyroam · 68 included institutions · no pending holds</a>
 </section>'''
 updated_outer = re.sub(r'<p id="africa-review-update"[\s\S]*?</p>', lambda _: banner, updated_outer, count=1)
 updated_outer = re.sub(r'<section id="global-review-update"[\s\S]*?</section>', lambda _: banner, updated_outer, count=1)
@@ -246,7 +270,7 @@ guide_path.write_text(updated_outer)
 # is a separate adoption view and never receives a fabricated YES/NO result.
 profile_path = REPO / 'securew2/index.html'
 profile = profile_path.read_text()
-profile_banner = '''<p id="global-review-update" class="note" style="margin:0 24px 16px">Global guide research · 157 cohorts · 13,067 institutions · 3,593 with an eligible route (27.50%). <a href="../index.html">Guide map</a> · <a href="../research/">Global results &amp; country counts</a> · <a href="#easyroam" onclick="setDataset('easyroam');return false">Separate easyroam adoption view</a>. Manual guides, onboarding institutions and the retained configuration snapshots below have different units.</p>'''
+profile_banner = '''<p id="global-review-update" class="note" style="margin:0 24px 16px">Global guide research · 157 cohorts · 13,067 institutions · 3,594 with an eligible route (27.50%). <a href="../index.html">Guide map</a> · <a href="../research/">Global results &amp; country counts</a> · <a href="#easyroam" onclick="setDataset('easyroam');return false">Separate easyroam adoption view</a>. Manual guides, onboarding institutions and the retained configuration snapshots below have different units.</p>'''
 profile = re.sub(r'<p id="(?:africa-review-update|global-review-update)"[\s\S]*?</p>', lambda _: profile_banner, profile, count=1)
 if 'id="btn-easyroam"' not in profile:
     profile = profile.replace('<button id="btn-securew2" onclick="setDataset(\'securew2\')">SecureW2</button>', '<button id="btn-securew2" onclick="setDataset(\'securew2\')">SecureW2</button>\n    <button id="btn-easyroam" onclick="setDataset(\'easyroam\')">easyroam · Germany</button>')
@@ -263,7 +287,7 @@ if 'id="btn-easyroam"' not in profile:
       <div class="card"><div class="label">Reconciliation holds · excluded</div><div class="value" id="easyroam-holds"></div></div>
       <div class="card"><div class="label">XML field / runtime result</div><div class="value" style="font-size:20px">Not assessed</div></div>
     </div>
-    <p class="note">Integrated 6 December 2026 from saved evidence. The 23 November separate audit contained 61 institution records; the effective ledger and later additions contain 67 included institutions. One older record is retained below as a hold. <a href="../data/germany-easyroam.json">Download adoption evidence</a> · <a href="https://doku.tid.dfn.de/de:eduroam:anleitungen:easyroamapp" target="_blank" rel="noopener">DFN Android instructions</a></p>
+    <p class="note">Integrated 6 December 2026 from saved evidence. The 23 November separate audit contained 61 institution records; the effective ledger, later additions and the 6 December KHSB source recheck establish 68 included institutions. All saved adoption records are now included; no reconciliation holds remain. <a href="../data/germany-easyroam.json">Download adoption evidence</a> · <a href="https://doku.tid.dfn.de/de:eduroam:anleitungen:easyroamapp" target="_blank" rel="noopener">DFN Android instructions</a></p>
     <label for="easyroam-search">Find an institution</label>
     <input id="easyroam-search" type="search" placeholder="Search institution or evidence..." oninput="renderEasyroam()" style="display:block;margin:8px 0 16px;padding:10px;width:min(100%,480px);box-sizing:border-box">
     <p class="note" id="easyroam-result-count" aria-live="polite"></p>
@@ -302,6 +326,8 @@ profile_path.write_text(profile)
 profile = profile.replace('<div class="subtitle">', '<div class="subtitle" id="profile-explanation">', 1)
 if 'document.getElementById("profile-explanation").hidden' not in profile:
     profile = profile.replace('  const adoption = name === "easyroam";', '  const adoption = name === "easyroam";\n  document.getElementById("profile-explanation").hidden = adoption;\n  document.querySelector("h1").textContent = adoption ? "Germany easyroam · institution adoption evidence" : "eduroam Android Profile Outer Identity Map";', 1)
+# Refresh the adoption note on existing releases as well as first builds.
+profile = re.sub(r'<p class="note"(?: id="easyroam-review-note")?>Integrated 6 December 2026 from saved evidence\.[\s\S]*?</p>', '<p class="note" id="easyroam-review-note">Integrated 6 December 2026. The earlier separate audit contained 61 institution records. Later evidence and the KHSB original-source recheck establish 68 included institutions, with no remaining reconciliation holds. KHSB explicitly adopts the linked DFN Android instructions; this is not counted as a locally authored Android manual or an XML result. <a href="../data/germany-easyroam.json">Download adoption evidence</a> · <a href="https://www.khsb-berlin.de/hochschule/service/digitale-tools-und-it/digitale-tools-und-anleitungen/wlan-eduroam.html" target="_blank" rel="noopener">KHSB original</a> · <a href="https://doku.tid.dfn.de/de:eduroam:anleitungen:easyroamapp" target="_blank" rel="noopener">DFN Android instructions</a></p>', profile, count=1)
 profile_path.write_text(profile)
 
 # A compact, downloadable public results page shared by both existing sites.
@@ -313,10 +339,10 @@ report = '''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta nam
 :root{color-scheme:light dark;font:16px/1.6 system-ui}body{max-width:1180px;margin:auto;padding:24px}a{color:light-dark(#1d4ed8,#93c5fd)}h1{line-height:1.2}nav{display:flex;gap:20px;flex-wrap:wrap}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:14px;margin:24px 0}.card{padding:18px;border:1px solid #9996;border-radius:12px}.card strong{display:block;font-size:30px}.muted,small{opacity:.78}.table-wrap{overflow:auto}table{border-collapse:collapse;width:100%;font-size:14px}th,td{padding:10px;border-bottom:1px solid #9995;text-align:right}th:first-child,td:first-child{text-align:left}th{white-space:nowrap}input{font:inherit;padding:10px;margin:12px 0;width:min(420px,90%)}[hidden]{display:none!important}</style></head><body>
 <nav><a href="../">Guide map</a><a href="../securew2/">Profile maps</a><a href="../securew2/#easyroam">Separate easyroam view</a></nav>
 <h1>Global Android Wi-Fi research results</h1><p class="muted">Saved research integrated 6 December 2026. Original review dates vary; this release does not represent a new worldwide search on that date.</p>
-<div class="cards"><div class="card"><strong>13,067</strong>Frozen-roster institutions<br><small>157 country/territory cohorts</small></div><div class="card"><strong>3,593</strong>With an eligible route<br><small>27.50% · unique union</small></div><div class="card"><strong>2,140</strong>Classified manual institutions</div><div class="card"><strong>2,106</strong>Android onboarding institutions</div><div class="card"><strong>9,474</strong>No verified eligible route<br><small>No claim that Wi-Fi is absent</small></div></div>
-<h2>How to read these counts</h2><p>The union includes eligible manual guides, including classification holds, and verified Android onboarding evidence. 2,180 institutions have an eligible manual guide; 693 also have onboarding evidence, yielding 2,180 + 2,106 − 693 = 3,593. Of the covered institutions, 33 have only an identity-unclassified manual guide. A missing guide, inaccessible source or non-EAP connection is never coded as Not mentioned.</p>
+<div class="cards"><div class="card"><strong>13,067</strong>Frozen-roster institutions<br><small>157 country/territory cohorts</small></div><div class="card"><strong>3,594</strong>With an eligible route<br><small>27.50% · unique union</small></div><div class="card"><strong>2,140</strong>Classified manual institutions</div><div class="card"><strong>2,107</strong>Android onboarding institutions</div><div class="card"><strong>9,473</strong>No verified eligible route<br><small>No claim that Wi-Fi is absent</small></div></div>
+<h2>How to read these counts</h2><p>The union includes eligible manual guides, including classification holds, and verified Android onboarding evidence. 2,180 institutions have an eligible manual guide; 693 also have onboarding evidence, yielding 2,180 + 2,107 − 693 = 3,594. Of the covered institutions, 33 have only an identity-unclassified manual guide. A missing guide, inaccessible source or non-EAP connection is never coded as Not mentioned.</p>
 <p>The 2,682 classified guide observations comprise 1,068 explicit blank, 185 explicit value, 175 same as Identity and 1,254 not mentioned. Observations are not unique PDFs or institutions: Asia/Europe use procedure families, the Americas use network-route records, and Africa retains institution-level manual records. A combined guide may be shown in both map network views. Captive portal, PSK and non-EAP cases are excluded. Android can be established from device context.</p>
-<h2>easyroam is separate</h2><p>Germany has <strong>67 easyroam institutions included in the effective onboarding cohort</strong>, already inside its 205 onboarding institutions and the global 2,106. The separate view retains 68 saved adoption records, including one older record on reconciliation hold. These are institution adoption records, not XML field-presence results or runtime identity tests. <a href="../securew2/#easyroam">Browse institutions and sources</a>.</p>
+<h2>easyroam is separate</h2><p>Germany has <strong>68 easyroam institutions included in the effective onboarding cohort</strong>, already inside its 206 onboarding institutions and the global 2,107. All 68 saved adoption records are included. The KHSB Berlin hold was resolved on 6 December 2026 using the university original and its explicitly adopted DFN Android instructions. These are institution adoption records, not XML field-presence results or runtime identity tests. <a href="../securew2/#easyroam">Browse institutions and sources</a>.</p>
 <h2>Configuration snapshots</h2><p>The retained profile samples are separate: geteduroam 3,237 observations (1,264 field present, 1,973 missing); CAT 1,626 (622 present, 1,004 missing); SecureW2 160 (15 present, 145 missing). An explicit empty element counts as present. Missing does not prove real-identity transmission. Samples overlap and must not be summed as institutions.</p>
 <h2>Regional cohorts</h2><p class="muted">Regional rows retain overlaps. The global total removes 583 duplicated roster units across nine Asia/Europe countries and 143 identical guide-observation copies. Regional rows must not be added directly.</p>
 <div class="table-wrap"><table><thead><tr><th>Cohort</th><th>Roster</th><th>Classified manual</th><th>Onboarding</th><th>Eligible union</th><th>No eligible evidence</th></tr></thead><tbody>REGION_ROWS</tbody></table></div>
@@ -330,9 +356,9 @@ report = '''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta nam
 
 write_json('data/research-release.json', {
     'release': DATE, 'countries': 157, 'roster_institutions': 13067,
-    'eligible_union': 3593, 'classified_guide_records': 2682,
-    'easyroam_included_institutions': 67, 'easyroam_reconciliation_holds': 1,
+    'eligible_union': 3594, 'classified_guide_records': 2682,
+    'easyroam_included_institutions': 68, 'easyroam_reconciliation_holds': 0,
     'sources_are_saved_research': True,
     'profile_assets_sha256': {str(p.relative_to(REPO)): hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted((REPO / 'securew2/data').glob('*')) if p.is_file()},
 })
-print(json.dumps({'published_country_rows_per_network': len(countries), 'manual_observations': len(observations), 'easyroam_included': 67, 'easyroam_hold': 1, 'global_covered_institutions': 3593}))
+print(json.dumps({'published_country_rows_per_network': len(countries), 'manual_observations': len(observations), 'easyroam_included': 68, 'easyroam_hold': 0, 'global_covered_institutions': 3594}))
