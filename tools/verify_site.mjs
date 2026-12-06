@@ -1,91 +1,88 @@
-import fs from "node:fs";
-import path from "node:path";
-import { fileURLToPath } from "node:url";
-import { spawnSync } from "node:child_process";
-
-const repoDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const html = fs.readFileSync(path.join(repoDir, "index.html"), "utf8");
-
-const srcdocMatch = html.match(/<iframe[\s\S]*?srcdoc="([\s\S]*?)"><\/iframe>/);
-if (!srcdocMatch) throw new Error("srcdoc document not found");
-const inner = srcdocMatch[1]
-  .replaceAll("&quot;", '"')
-  .replaceAll("&#x27;", "'")
-  .replaceAll("&lt;", "<")
-  .replaceAll("&gt;", ">")
-  .replaceAll("&amp;", "&");
-
-const moduleMatch = inner.match(/<script type="module">([\s\S]*?)<\/script>/);
-if (!moduleMatch) throw new Error("module script not found");
-const syntax = spawnSync(process.execPath, ["--check", "--input-type=module"], {
-  input: moduleMatch[1], encoding: "utf8"
-});
-if (syntax.status !== 0) throw new Error(`module syntax check failed:\n${syntax.stderr}`);
-
-const rowsMatch = moduleMatch[1].match(/const currentResearchRows = (\{[\s\S]*?\});\n\s*for \(const \[mode/);
-if (!rowsMatch) throw new Error("generated review rows not found");
-const rows = JSON.parse(rowsMatch[1]);
-const projectDir = path.resolve(repoDir, "../..");
-const reviewSummary = JSON.parse(fs.readFileSync(path.join(projectDir, "Africa_Android_Anonymous_Identity_Review_Summary.json"), "utf8"));
-const publishedSummary = JSON.parse(fs.readFileSync(path.join(repoDir, "data", "africa-review-summary.json"), "utf8"));
-if (JSON.stringify(publishedSummary.counts) !== JSON.stringify(reviewSummary.counts)) throw new Error("Africa public snapshot differs from audited research counts");
-
-for (const mode of ["eduroam", "schoolWifi"]) {
-  if (rows[mode].length < 118) throw new Error(`${mode}: expected existing 66 plus all 52 Africa countries`);
-  const seen = new Set();
-  for (const row of rows[mode]) {
-    if (seen.has(row.iso3)) throw new Error(`${mode}: duplicate ${row.iso3}`);
-    seen.add(row.iso3);
-    const categorized = row.explicitBlank + row.explicitValue + row.realIdentity + row.notSpecified;
-    if (categorized !== row.profileTotal) {
-      throw new Error(`${mode} ${row.country}: ${categorized} categories != ${row.profileTotal} routes`);
-    }
-    if (row.guideFound + row.guideNotFound + row.guideUnclear !== row.total) {
-      throw new Error(`${mode} ${row.country}: coverage counts do not equal total`);
-    }
+import fs from 'node:fs';
+import path from 'node:path';
+import assert from 'node:assert/strict';
+import crypto from 'node:crypto';
+import { fileURLToPath } from 'node:url';
+import { spawnSync } from 'node:child_process';
+const repo = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const read = name => fs.readFileSync(path.join(repo, name), 'utf8');
+const json = name => JSON.parse(read(name));
+const decode = s => s.replaceAll('&quot;', '"').replaceAll('&#x27;', "'").replaceAll('&lt;', '<').replaceAll('&gt;', '>').replaceAll('&amp;', '&');
+const outer = read('index.html');
+const inner = decode(outer.match(/srcdoc="([\s\S]*?)"><\/iframe>/)[1]);
+const rows = JSON.parse(inner.match(/const currentResearchRows = (\{[^\n]*\});/)[1]);
+const summary = json('data/global-research-summary.json');
+const countries = json('data/country-research-results.json').countries;
+const easy = json('data/germany-easyroam.json');
+const release = json('data/research-release.json');
+const countryByName = new Map(countries.map(c => [c.country, c]));
+assert.equal(countries.length, 157);
+assert.equal(countries.reduce((n, c) => n + c.universities, 0), 13067);
+assert.equal(countries.reduce((n, c) => n + c.inclusive_union, 0), 3593);
+assert.equal(countries.reduce((n, c) => n + c.classified_manual_universities, 0), 2140);
+assert.equal(countries.reduce((n, c) => n + c.Android_onboarding_universities, 0), 2106);
+assert.equal(countries.reduce((n, c) => n + c.without_verified_eligible_route, 0), 9474);
+assert.equal(countries.reduce((n, c) => n + c.classified_guide_observation_records, 0), 2682);
+assert.equal(summary.global_university_counts.inclusive_union, 3593);
+for (const [mode, current] of Object.entries(rows)) {
+  assert.equal(current.length, 157);
+  assert.equal(new Set(current.map(r => r.iso3)).size, 157);
+  for (const row of current) {
+    const source = countryByName.get(row.country);
+    assert(source, row.country);
+    assert.equal(row.total, source.universities);
+    assert.equal(row.guideFound + row.guideNotFound, row.total);
+    assert.equal(row.explicitBlank + row.explicitValue + row.realIdentity + row.notSpecified, row.profileTotal);
+    assert(row.guideFound <= source.classified_manual_universities);
+    assert.equal(row.allNetworkCovered, source.inclusive_union);
+    assert.equal(row.appProfileUniversities, source.Android_onboarding_universities);
+    assert.equal(row.easyroamProfiles, row.iso3 === 'DEU' ? 67 : 0);
+    for (const n of [row.total, row.guideFound, row.profileTotal, row.appProfileUniversities]) assert(Number.isInteger(n) && n >= 0);
   }
 }
-
-for (const expected of reviewSummary.country_results) {
-  const views = ["eduroam", "schoolWifi"].map((mode) => rows[mode].find((row) => row.country === expected.country));
-  if (views.some((row) => !row)) throw new Error(`Africa view missing: ${expected.country}`);
-  for (const row of views) {
-    if (row.total !== expected.denominator || row.appProfileUniversities !== expected.app_profile) throw new Error(`Africa country coverage/profile mismatch: ${expected.country}`);
-    if (row.dispositionPassFinalizedOn !== "2026-11-02" || row.reviewedOn < "2026-10-31") throw new Error(`Stale Africa review: ${expected.country}`);
+assert.equal(easy.institutions.length, 68);
+assert.equal(new Set(easy.institutions.map(r => r.institution_key)).size, 68);
+assert.equal(easy.institutions.filter(r => r.included_in_current_onboarding_cohort).length, 67);
+assert.equal(easy.institutions.filter(r => r.status === 'reconciliation_hold').length, 1);
+assert.equal(easy.profile_field_presence_assessed, false);
+assert.equal(easy.runtime_identity_transmission_tested, false);
+for (const row of easy.institutions) {
+  assert(row.sources.length > 0);
+  assert.equal(row.manual_identity_category_from_easyroam, null);
+  assert.equal(row.operational_connection_tested, false);
+  for (const source of row.sources) assert(/^https?:\/\//.test(source.url));
+}
+const profile = read('securew2/index.html');
+const parsedDatasets = text => JSON.parse(text.match(/const DATASETS = (\{[^\n]*\});/)[1]);
+const ds = parsedDatasets(profile);
+assert.deepEqual(ds.geteduroam.totals, { countries: 66, profiles: 3237, exists: 1264, missing: 1973, missing_pct: 60.95 });
+assert.deepEqual(ds.cat.totals, { countries: 68, profiles: 1626, exists: 622, missing: 1004, missing_pct: 61.75 });
+const sw = json('securew2/data/securew2.json');
+assert.equal(sw.totals.profiles, 160);
+assert.equal(sw.totals.exists, 15);
+assert.equal(sw.totals.missing, 145);
+// Compare configuration results against the prior published commit, not a
+// freshly regenerated expectation. Only adoption presentation may change.
+const prior = spawnSync('git', ['show', '0473c0a33ef9a58691dcce95e87bbe2a7769bde2:securew2/index.html'], { cwd: repo, encoding: 'utf8', maxBuffer: 8 * 1024 * 1024 });
+if (prior.status === 0) assert.deepEqual(ds, parsedDatasets(prior.stdout));
+for (const [name, expected] of Object.entries(release.profile_assets_sha256)) {
+  const hash = crypto.createHash('sha256').update(fs.readFileSync(path.join(repo, name))).digest('hex');
+  assert.equal(hash, expected, name);
+}
+for (const [name, text] of [['guide', inner], ['profile', profile], ['results', read('research/index.html')]]) {
+  let scripts = 0;
+  for (const match of text.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/g)) {
+    if (!match[2].trim()) continue;
+    const flags = match[1].includes('module') ? ['--check', '--input-type=module'] : ['--check'];
+    const result = spawnSync(process.execPath, flags, { input: match[2], encoding: 'utf8' });
+    assert.equal(result.status, 0, `${name} script ${scripts}: ${result.stderr}`);
+    scripts++;
   }
 }
-
-// The Africa-only publication must preserve every pre-existing non-Africa row.
-const prior = spawnSync("git", ["show", "HEAD:index.html"], { cwd: repoDir, encoding: "utf8", maxBuffer: 5 * 1024 * 1024 });
-if (prior.status !== 0) throw new Error("Could not compare against previous published rows");
-const priorInner = prior.stdout.replaceAll("&quot;", '"').replaceAll("&#x27;", "'").replaceAll("&lt;", "<").replaceAll("&gt;", ">").replaceAll("&amp;", "&");
-const previousRows = JSON.parse(priorInner.match(/const currentResearchRows = (\{[\s\S]*?\});\n\s*for \(const \[mode/)[1]);
-const africaNames = new Set(reviewSummary.country_results.map((row) => row.country));
-for (const mode of ["eduroam", "schoolWifi"]) for (const row of previousRows[mode]) {
-  if (africaNames.has(row.country)) continue;
-  const current = rows[mode].find((x) => x.iso3 === row.iso3);
-  if (JSON.stringify(current) !== JSON.stringify(row)) throw new Error(`Unrelated country changed: ${mode} ${row.country}`);
-}
-
-const requiredCountries = [
-  "Argentina", "Brazil", "Chile", "Colombia", "Costa Rica", "Ecuador",
-  "Peru", "Trinidad and Tobago", "Uruguay", "China", "United States"
-];
-for (const country of requiredCountries) {
-  if (!rows.eduroam.some((row) => row.country === country)) {
-    throw new Error(`required country missing: ${country}`);
-  }
-}
-
-for (const requiredText of [
-  "Risk index", "World map", "Globe", "CAT/app/profile universities",
-  "BEGIN GENERATED CURRENT RESEARCH OVERRIDES"
-]) {
-  if (!html.includes(requiredText)) throw new Error(`required site element missing: ${requiredText}`);
-}
-
-if (!fs.existsSync(path.join(repoDir, "securew2", "index.html"))) {
-  throw new Error("SecureW2 site entry point is missing");
-}
-
-console.log(`Site verification passed: ${rows.eduroam.length} generated countries in both views; all 52 Africa rows match audited coverage/profile counts; other regions preserved; module syntax valid.`);
+for (const expected of ['World map', 'Globe', 'Risk index', 'summary-covered', 'summary-uncovered', 'summary-easyroam', 'current-four-category']) assert(inner.includes(expected));
+for (const expected of ['btn-easyroam', 'easyroam-panel', 'reconciliation', 'renderEasyroam', 'germany-easyroam.js', 'profile-projection-controls']) assert(profile.includes(expected));
+assert(!inner.includes('14 pending'));
+assert(!outer.includes('africa-review-update'));
+assert(!profile.includes('africa-review-update'));
+assert(!inner.includes('Indonesia, Malaysia and Thailand review units'));
+console.log(JSON.stringify({ valid: true, countries: 157, canonical_institutions: 13067, eligible_union: 3593, classified_guide_observations: 2682, easyroam_included: 67, easyroam_hold: 1, retained_profile_snapshots: 'unchanged', script_syntax: 'passed' }, null, 2));

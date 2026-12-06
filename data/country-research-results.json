@@ -1,0 +1,5509 @@
+{
+  "compiled_on": "2026-12-06",
+  "countries": [
+    {
+      "country": "Afghanistan",
+      "country_code": "AF",
+      "regional_cohorts": [
+        "Asia"
+      ],
+      "universities": 95,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 95,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Albania",
+      "country_code": "AL",
+      "regional_cohorts": [
+        "Europe"
+      ],
+      "universities": 35,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 35,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Algeria",
+      "country_code": "DZ",
+      "regional_cohorts": [
+        "Africa"
+      ],
+      "universities": 93,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 93,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Andorra",
+      "country_code": "AD",
+      "regional_cohorts": [
+        "Europe"
+      ],
+      "universities": 1,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 1,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Angola",
+      "country_code": "AO",
+      "regional_cohorts": [
+        "Africa"
+      ],
+      "universities": 20,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 20,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Argentina",
+      "country_code": "AR",
+      "regional_cohorts": [
+        "South America (7 countries)"
+      ],
+      "universities": 126,
+      "classified_manual_universities": 8,
+      "Android_onboarding_universities": 11,
+      "eligible_manual_including_holds_universities": 8,
+      "eligible_manual_and_onboarding": 6,
+      "eligible_manual_without_onboarding": 2,
+      "onboarding_without_any_eligible_manual": 5,
+      "manual_and_onboarding": 6,
+      "manual_only": 2,
+      "onboarding_only": 5,
+      "classified_manual_or_onboarding_union": 13,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 13,
+      "without_verified_eligible_route": 113,
+      "coverage_percent": 10.32,
+      "classified_guide_observation_records": 15,
+      "guide_observation_categories": {
+        "explicit_blank": 10,
+        "explicit_value": 1,
+        "same_as_identity": 0,
+        "not_mentioned": 4
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 6,
+        "explicit_value": 1,
+        "same_as_identity": 0,
+        "not_mentioned": 3
+      }
+    },
+    {
+      "country": "Armenia",
+      "country_code": "AM",
+      "regional_cohorts": [
+        "Asia",
+        "Europe"
+      ],
+      "universities": 39,
+      "classified_manual_universities": 1,
+      "Android_onboarding_universities": 5,
+      "eligible_manual_including_holds_universities": 1,
+      "eligible_manual_and_onboarding": 1,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 4,
+      "manual_and_onboarding": 1,
+      "manual_only": 0,
+      "onboarding_only": 4,
+      "classified_manual_or_onboarding_union": 5,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 5,
+      "without_verified_eligible_route": 34,
+      "coverage_percent": 12.82,
+      "classified_guide_observation_records": 1,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 1
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 1
+      }
+    },
+    {
+      "country": "Austria",
+      "country_code": "AT",
+      "regional_cohorts": [
+        "Europe"
+      ],
+      "universities": 73,
+      "classified_manual_universities": 21,
+      "Android_onboarding_universities": 47,
+      "eligible_manual_including_holds_universities": 21,
+      "eligible_manual_and_onboarding": 12,
+      "eligible_manual_without_onboarding": 9,
+      "onboarding_without_any_eligible_manual": 35,
+      "manual_and_onboarding": 12,
+      "manual_only": 9,
+      "onboarding_only": 35,
+      "classified_manual_or_onboarding_union": 56,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 56,
+      "without_verified_eligible_route": 17,
+      "coverage_percent": 76.71,
+      "classified_guide_observation_records": 25,
+      "guide_observation_categories": {
+        "explicit_blank": 7,
+        "explicit_value": 3,
+        "same_as_identity": 2,
+        "not_mentioned": 13
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 6,
+        "explicit_value": 3,
+        "same_as_identity": 1,
+        "not_mentioned": 12
+      }
+    },
+    {
+      "country": "Azerbaijan",
+      "country_code": "AZ",
+      "regional_cohorts": [
+        "Asia",
+        "Europe"
+      ],
+      "universities": 39,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 4,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 4,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 4,
+      "classified_manual_or_onboarding_union": 4,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 4,
+      "without_verified_eligible_route": 35,
+      "coverage_percent": 10.26,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Bahrain",
+      "country_code": "BH",
+      "regional_cohorts": [
+        "Asia"
+      ],
+      "universities": 11,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 11,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Bangladesh",
+      "country_code": "BD",
+      "regional_cohorts": [
+        "Asia"
+      ],
+      "universities": 160,
+      "classified_manual_universities": 5,
+      "Android_onboarding_universities": 24,
+      "eligible_manual_including_holds_universities": 5,
+      "eligible_manual_and_onboarding": 5,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 19,
+      "manual_and_onboarding": 5,
+      "manual_only": 0,
+      "onboarding_only": 19,
+      "classified_manual_or_onboarding_union": 24,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 24,
+      "without_verified_eligible_route": 136,
+      "coverage_percent": 15.0,
+      "classified_guide_observation_records": 5,
+      "guide_observation_categories": {
+        "explicit_blank": 2,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 3
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 2,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 3
+      }
+    },
+    {
+      "country": "Belgium",
+      "country_code": "BE",
+      "regional_cohorts": [
+        "Europe"
+      ],
+      "universities": 63,
+      "classified_manual_universities": 13,
+      "Android_onboarding_universities": 19,
+      "eligible_manual_including_holds_universities": 13,
+      "eligible_manual_and_onboarding": 8,
+      "eligible_manual_without_onboarding": 5,
+      "onboarding_without_any_eligible_manual": 11,
+      "manual_and_onboarding": 8,
+      "manual_only": 5,
+      "onboarding_only": 11,
+      "classified_manual_or_onboarding_union": 24,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 24,
+      "without_verified_eligible_route": 39,
+      "coverage_percent": 38.1,
+      "classified_guide_observation_records": 20,
+      "guide_observation_categories": {
+        "explicit_blank": 9,
+        "explicit_value": 2,
+        "same_as_identity": 2,
+        "not_mentioned": 7
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 6,
+        "explicit_value": 1,
+        "same_as_identity": 1,
+        "not_mentioned": 5
+      }
+    },
+    {
+      "country": "Benin",
+      "country_code": "BJ",
+      "regional_cohorts": [
+        "Africa"
+      ],
+      "universities": 24,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 24,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Bhutan",
+      "country_code": "BT",
+      "regional_cohorts": [
+        "Asia"
+      ],
+      "universities": 2,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 2,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Bosnia and Herzegovina",
+      "country_code": "BA",
+      "regional_cohorts": [
+        "Europe"
+      ],
+      "universities": 40,
+      "classified_manual_universities": 2,
+      "Android_onboarding_universities": 2,
+      "eligible_manual_including_holds_universities": 2,
+      "eligible_manual_and_onboarding": 1,
+      "eligible_manual_without_onboarding": 1,
+      "onboarding_without_any_eligible_manual": 1,
+      "manual_and_onboarding": 1,
+      "manual_only": 1,
+      "onboarding_only": 1,
+      "classified_manual_or_onboarding_union": 3,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 3,
+      "without_verified_eligible_route": 37,
+      "coverage_percent": 7.5,
+      "classified_guide_observation_records": 2,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 2
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 2
+      }
+    },
+    {
+      "country": "Botswana",
+      "country_code": "BW",
+      "regional_cohorts": [
+        "Africa"
+      ],
+      "universities": 15,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 1,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 1,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 1,
+      "classified_manual_or_onboarding_union": 1,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 1,
+      "without_verified_eligible_route": 14,
+      "coverage_percent": 6.67,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Brazil",
+      "country_code": "BR",
+      "regional_cohorts": [
+        "South America (7 countries)"
+      ],
+      "universities": 203,
+      "classified_manual_universities": 75,
+      "Android_onboarding_universities": 95,
+      "eligible_manual_including_holds_universities": 75,
+      "eligible_manual_and_onboarding": 65,
+      "eligible_manual_without_onboarding": 10,
+      "onboarding_without_any_eligible_manual": 30,
+      "manual_and_onboarding": 65,
+      "manual_only": 10,
+      "onboarding_only": 30,
+      "classified_manual_or_onboarding_union": 105,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 105,
+      "without_verified_eligible_route": 98,
+      "coverage_percent": 51.72,
+      "classified_guide_observation_records": 90,
+      "guide_observation_categories": {
+        "explicit_blank": 56,
+        "explicit_value": 0,
+        "same_as_identity": 1,
+        "not_mentioned": 33
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 45,
+        "explicit_value": 0,
+        "same_as_identity": 1,
+        "not_mentioned": 30
+      }
+    },
+    {
+      "country": "Brunei",
+      "country_code": "BN",
+      "regional_cohorts": [
+        "Asia"
+      ],
+      "universities": 4,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 4,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Bulgaria",
+      "country_code": "BG",
+      "regional_cohorts": [
+        "Europe"
+      ],
+      "universities": 47,
+      "classified_manual_universities": 5,
+      "Android_onboarding_universities": 5,
+      "eligible_manual_including_holds_universities": 5,
+      "eligible_manual_and_onboarding": 3,
+      "eligible_manual_without_onboarding": 2,
+      "onboarding_without_any_eligible_manual": 2,
+      "manual_and_onboarding": 3,
+      "manual_only": 2,
+      "onboarding_only": 2,
+      "classified_manual_or_onboarding_union": 7,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 7,
+      "without_verified_eligible_route": 40,
+      "coverage_percent": 14.89,
+      "classified_guide_observation_records": 6,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 1,
+        "same_as_identity": 0,
+        "not_mentioned": 5
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 1,
+        "same_as_identity": 0,
+        "not_mentioned": 5
+      }
+    },
+    {
+      "country": "Burkina Faso",
+      "country_code": "BF",
+      "regional_cohorts": [
+        "Africa"
+      ],
+      "universities": 16,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 16,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Burundi",
+      "country_code": "BI",
+      "regional_cohorts": [
+        "Africa"
+      ],
+      "universities": 20,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 20,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Cambodia",
+      "country_code": "KH",
+      "regional_cohorts": [
+        "Asia"
+      ],
+      "universities": 49,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 49,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Cameroon",
+      "country_code": "CM",
+      "regional_cohorts": [
+        "Africa"
+      ],
+      "universities": 16,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 16,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Canada",
+      "country_code": "CA",
+      "regional_cohorts": [
+        "North America (CA/US/MX)"
+      ],
+      "universities": 101,
+      "classified_manual_universities": 10,
+      "Android_onboarding_universities": 76,
+      "eligible_manual_including_holds_universities": 10,
+      "eligible_manual_and_onboarding": 5,
+      "eligible_manual_without_onboarding": 5,
+      "onboarding_without_any_eligible_manual": 71,
+      "manual_and_onboarding": 5,
+      "manual_only": 5,
+      "onboarding_only": 71,
+      "classified_manual_or_onboarding_union": 81,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 81,
+      "without_verified_eligible_route": 20,
+      "coverage_percent": 80.2,
+      "classified_guide_observation_records": 15,
+      "guide_observation_categories": {
+        "explicit_blank": 8,
+        "explicit_value": 1,
+        "same_as_identity": 0,
+        "not_mentioned": 6
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 5,
+        "explicit_value": 1,
+        "same_as_identity": 0,
+        "not_mentioned": 4
+      }
+    },
+    {
+      "country": "Cape Verde",
+      "country_code": "CV",
+      "regional_cohorts": [
+        "Africa"
+      ],
+      "universities": 9,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 9,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Central African Republic",
+      "country_code": "CF",
+      "regional_cohorts": [
+        "Africa"
+      ],
+      "universities": 1,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 1,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Chad",
+      "country_code": "TD",
+      "regional_cohorts": [
+        "Africa"
+      ],
+      "universities": 9,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 9,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Chile",
+      "country_code": "CL",
+      "regional_cohorts": [
+        "South America (7 countries)"
+      ],
+      "universities": 55,
+      "classified_manual_universities": 11,
+      "Android_onboarding_universities": 19,
+      "eligible_manual_including_holds_universities": 11,
+      "eligible_manual_and_onboarding": 7,
+      "eligible_manual_without_onboarding": 4,
+      "onboarding_without_any_eligible_manual": 12,
+      "manual_and_onboarding": 7,
+      "manual_only": 4,
+      "onboarding_only": 12,
+      "classified_manual_or_onboarding_union": 23,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 23,
+      "without_verified_eligible_route": 32,
+      "coverage_percent": 41.82,
+      "classified_guide_observation_records": 13,
+      "guide_observation_categories": {
+        "explicit_blank": 2,
+        "explicit_value": 0,
+        "same_as_identity": 3,
+        "not_mentioned": 8
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 2,
+        "explicit_value": 0,
+        "same_as_identity": 2,
+        "not_mentioned": 7
+      }
+    },
+    {
+      "country": "China",
+      "country_code": "CN",
+      "regional_cohorts": [
+        "Asia"
+      ],
+      "universities": 933,
+      "classified_manual_universities": 162,
+      "Android_onboarding_universities": 2,
+      "eligible_manual_including_holds_universities": 162,
+      "eligible_manual_and_onboarding": 2,
+      "eligible_manual_without_onboarding": 160,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 2,
+      "manual_only": 160,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 162,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 162,
+      "without_verified_eligible_route": 771,
+      "coverage_percent": 17.36,
+      "classified_guide_observation_records": 194,
+      "guide_observation_categories": {
+        "explicit_blank": 69,
+        "explicit_value": 0,
+        "same_as_identity": 3,
+        "not_mentioned": 122
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 63,
+        "explicit_value": 0,
+        "same_as_identity": 3,
+        "not_mentioned": 104
+      }
+    },
+    {
+      "country": "Colombia",
+      "country_code": "CO",
+      "regional_cohorts": [
+        "South America (7 countries)"
+      ],
+      "universities": 207,
+      "classified_manual_universities": 7,
+      "Android_onboarding_universities": 11,
+      "eligible_manual_including_holds_universities": 7,
+      "eligible_manual_and_onboarding": 1,
+      "eligible_manual_without_onboarding": 6,
+      "onboarding_without_any_eligible_manual": 10,
+      "manual_and_onboarding": 1,
+      "manual_only": 6,
+      "onboarding_only": 10,
+      "classified_manual_or_onboarding_union": 17,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 17,
+      "without_verified_eligible_route": 190,
+      "coverage_percent": 8.21,
+      "classified_guide_observation_records": 7,
+      "guide_observation_categories": {
+        "explicit_blank": 4,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 3
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 4,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 3
+      }
+    },
+    {
+      "country": "Congo DR",
+      "country_code": "CD",
+      "regional_cohorts": [
+        "Africa"
+      ],
+      "universities": 68,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 68,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Costa Rica",
+      "country_code": "CR",
+      "regional_cohorts": [
+        "Central America and Caribbean (CR/TT)"
+      ],
+      "universities": 55,
+      "classified_manual_universities": 2,
+      "Android_onboarding_universities": 3,
+      "eligible_manual_including_holds_universities": 2,
+      "eligible_manual_and_onboarding": 1,
+      "eligible_manual_without_onboarding": 1,
+      "onboarding_without_any_eligible_manual": 2,
+      "manual_and_onboarding": 1,
+      "manual_only": 1,
+      "onboarding_only": 2,
+      "classified_manual_or_onboarding_union": 4,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 4,
+      "without_verified_eligible_route": 51,
+      "coverage_percent": 7.27,
+      "classified_guide_observation_records": 4,
+      "guide_observation_categories": {
+        "explicit_blank": 1,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 3
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 1,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 2
+      }
+    },
+    {
+      "country": "Croatia",
+      "country_code": "HR",
+      "regional_cohorts": [
+        "Europe"
+      ],
+      "universities": 40,
+      "classified_manual_universities": 6,
+      "Android_onboarding_universities": 40,
+      "eligible_manual_including_holds_universities": 6,
+      "eligible_manual_and_onboarding": 6,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 34,
+      "manual_and_onboarding": 6,
+      "manual_only": 0,
+      "onboarding_only": 34,
+      "classified_manual_or_onboarding_union": 40,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 40,
+      "without_verified_eligible_route": 0,
+      "coverage_percent": 100.0,
+      "classified_guide_observation_records": 10,
+      "guide_observation_categories": {
+        "explicit_blank": 5,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 5
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 3,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 4
+      }
+    },
+    {
+      "country": "Cyprus",
+      "country_code": "CY",
+      "regional_cohorts": [
+        "Asia",
+        "Europe"
+      ],
+      "universities": 50,
+      "classified_manual_universities": 3,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 3,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 3,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 3,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 3,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 3,
+      "without_verified_eligible_route": 47,
+      "coverage_percent": 6.0,
+      "classified_guide_observation_records": 3,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 3
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 3
+      }
+    },
+    {
+      "country": "Czech Republic",
+      "country_code": "CZ",
+      "regional_cohorts": [
+        "Europe"
+      ],
+      "universities": 54,
+      "classified_manual_universities": 17,
+      "Android_onboarding_universities": 28,
+      "eligible_manual_including_holds_universities": 17,
+      "eligible_manual_and_onboarding": 16,
+      "eligible_manual_without_onboarding": 1,
+      "onboarding_without_any_eligible_manual": 12,
+      "manual_and_onboarding": 16,
+      "manual_only": 1,
+      "onboarding_only": 12,
+      "classified_manual_or_onboarding_union": 29,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 29,
+      "without_verified_eligible_route": 25,
+      "coverage_percent": 53.7,
+      "classified_guide_observation_records": 25,
+      "guide_observation_categories": {
+        "explicit_blank": 5,
+        "explicit_value": 4,
+        "same_as_identity": 2,
+        "not_mentioned": 14
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 4,
+        "explicit_value": 4,
+        "same_as_identity": 2,
+        "not_mentioned": 12
+      }
+    },
+    {
+      "country": "Denmark",
+      "country_code": "DK",
+      "regional_cohorts": [
+        "Europe"
+      ],
+      "universities": 25,
+      "classified_manual_universities": 5,
+      "Android_onboarding_universities": 15,
+      "eligible_manual_including_holds_universities": 5,
+      "eligible_manual_and_onboarding": 5,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 10,
+      "manual_and_onboarding": 5,
+      "manual_only": 0,
+      "onboarding_only": 10,
+      "classified_manual_or_onboarding_union": 15,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 15,
+      "without_verified_eligible_route": 10,
+      "coverage_percent": 60.0,
+      "classified_guide_observation_records": 6,
+      "guide_observation_categories": {
+        "explicit_blank": 3,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 3
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 3,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 2
+      }
+    },
+    {
+      "country": "Djibouti",
+      "country_code": "DJ",
+      "regional_cohorts": [
+        "Africa"
+      ],
+      "universities": 1,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 1,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "East Timor",
+      "country_code": "TL",
+      "regional_cohorts": [
+        "Asia"
+      ],
+      "universities": 8,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 8,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Ecuador",
+      "country_code": "EC",
+      "regional_cohorts": [
+        "South America (7 countries)"
+      ],
+      "universities": 59,
+      "classified_manual_universities": 8,
+      "Android_onboarding_universities": 36,
+      "eligible_manual_including_holds_universities": 8,
+      "eligible_manual_and_onboarding": 8,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 28,
+      "manual_and_onboarding": 8,
+      "manual_only": 0,
+      "onboarding_only": 28,
+      "classified_manual_or_onboarding_union": 36,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 36,
+      "without_verified_eligible_route": 23,
+      "coverage_percent": 61.02,
+      "classified_guide_observation_records": 14,
+      "guide_observation_categories": {
+        "explicit_blank": 6,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 8
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 3,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 5
+      }
+    },
+    {
+      "country": "Egypt",
+      "country_code": "EG",
+      "regional_cohorts": [
+        "Africa"
+      ],
+      "universities": 60,
+      "classified_manual_universities": 2,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 2,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 2,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 2,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 2,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 2,
+      "without_verified_eligible_route": 58,
+      "coverage_percent": 3.33,
+      "classified_guide_observation_records": 2,
+      "guide_observation_categories": {
+        "explicit_blank": 1,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 1
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 1,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 1
+      }
+    },
+    {
+      "country": "Equatorial Guinea",
+      "country_code": "GQ",
+      "regional_cohorts": [
+        "Africa"
+      ],
+      "universities": 1,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 1,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Eritrea",
+      "country_code": "ER",
+      "regional_cohorts": [
+        "Africa"
+      ],
+      "universities": 7,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 7,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Estonia",
+      "country_code": "EE",
+      "regional_cohorts": [
+        "Europe"
+      ],
+      "universities": 15,
+      "classified_manual_universities": 2,
+      "Android_onboarding_universities": 6,
+      "eligible_manual_including_holds_universities": 2,
+      "eligible_manual_and_onboarding": 2,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 4,
+      "manual_and_onboarding": 2,
+      "manual_only": 0,
+      "onboarding_only": 4,
+      "classified_manual_or_onboarding_union": 6,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 6,
+      "without_verified_eligible_route": 9,
+      "coverage_percent": 40.0,
+      "classified_guide_observation_records": 2,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 2
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 2
+      }
+    },
+    {
+      "country": "Eswatini",
+      "country_code": "SZ",
+      "regional_cohorts": [
+        "Africa"
+      ],
+      "universities": 7,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 7,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Ethiopia",
+      "country_code": "ET",
+      "regional_cohorts": [
+        "Africa"
+      ],
+      "universities": 51,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 33,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 33,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 33,
+      "classified_manual_or_onboarding_union": 33,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 33,
+      "without_verified_eligible_route": 18,
+      "coverage_percent": 64.71,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Faroe Islands",
+      "country_code": "FO",
+      "regional_cohorts": [
+        "Europe"
+      ],
+      "universities": 1,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 1,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Finland",
+      "country_code": "FI",
+      "regional_cohorts": [
+        "Europe"
+      ],
+      "universities": 35,
+      "classified_manual_universities": 12,
+      "Android_onboarding_universities": 34,
+      "eligible_manual_including_holds_universities": 12,
+      "eligible_manual_and_onboarding": 12,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 22,
+      "manual_and_onboarding": 12,
+      "manual_only": 0,
+      "onboarding_only": 22,
+      "classified_manual_or_onboarding_union": 34,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 34,
+      "without_verified_eligible_route": 1,
+      "coverage_percent": 97.14,
+      "classified_guide_observation_records": 14,
+      "guide_observation_categories": {
+        "explicit_blank": 6,
+        "explicit_value": 1,
+        "same_as_identity": 0,
+        "not_mentioned": 7
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 4,
+        "explicit_value": 1,
+        "same_as_identity": 0,
+        "not_mentioned": 8
+      }
+    },
+    {
+      "country": "France",
+      "country_code": "FR",
+      "regional_cohorts": [
+        "Europe"
+      ],
+      "universities": 230,
+      "classified_manual_universities": 28,
+      "Android_onboarding_universities": 140,
+      "eligible_manual_including_holds_universities": 28,
+      "eligible_manual_and_onboarding": 24,
+      "eligible_manual_without_onboarding": 4,
+      "onboarding_without_any_eligible_manual": 116,
+      "manual_and_onboarding": 24,
+      "manual_only": 4,
+      "onboarding_only": 116,
+      "classified_manual_or_onboarding_union": 144,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 144,
+      "without_verified_eligible_route": 86,
+      "coverage_percent": 62.61,
+      "classified_guide_observation_records": 30,
+      "guide_observation_categories": {
+        "explicit_blank": 5,
+        "explicit_value": 13,
+        "same_as_identity": 3,
+        "not_mentioned": 9
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 5,
+        "explicit_value": 12,
+        "same_as_identity": 3,
+        "not_mentioned": 8
+      }
+    },
+    {
+      "country": "Gabon",
+      "country_code": "GA",
+      "regional_cohorts": [
+        "Africa"
+      ],
+      "universities": 23,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 23,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Gambia",
+      "country_code": "GM",
+      "regional_cohorts": [
+        "Africa"
+      ],
+      "universities": 2,
+      "classified_manual_universities": 1,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 1,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 1,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 1,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 1,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 1,
+      "without_verified_eligible_route": 1,
+      "coverage_percent": 50.0,
+      "classified_guide_observation_records": 1,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 1
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 1
+      }
+    },
+    {
+      "country": "Georgia",
+      "country_code": "GE",
+      "regional_cohorts": [
+        "Asia",
+        "Europe"
+      ],
+      "universities": 47,
+      "classified_manual_universities": 1,
+      "Android_onboarding_universities": 12,
+      "eligible_manual_including_holds_universities": 1,
+      "eligible_manual_and_onboarding": 1,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 11,
+      "manual_and_onboarding": 1,
+      "manual_only": 0,
+      "onboarding_only": 11,
+      "classified_manual_or_onboarding_union": 12,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 12,
+      "without_verified_eligible_route": 35,
+      "coverage_percent": 25.53,
+      "classified_guide_observation_records": 1,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 1
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 1
+      }
+    },
+    {
+      "country": "Germany",
+      "country_code": "DE",
+      "regional_cohorts": [
+        "Europe"
+      ],
+      "universities": 353,
+      "classified_manual_universities": 84,
+      "Android_onboarding_universities": 205,
+      "eligible_manual_including_holds_universities": 84,
+      "eligible_manual_and_onboarding": 44,
+      "eligible_manual_without_onboarding": 40,
+      "onboarding_without_any_eligible_manual": 161,
+      "manual_and_onboarding": 44,
+      "manual_only": 40,
+      "onboarding_only": 161,
+      "classified_manual_or_onboarding_union": 245,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 245,
+      "without_verified_eligible_route": 108,
+      "coverage_percent": 69.41,
+      "classified_guide_observation_records": 97,
+      "guide_observation_categories": {
+        "explicit_blank": 12,
+        "explicit_value": 41,
+        "same_as_identity": 4,
+        "not_mentioned": 40
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 11,
+        "explicit_value": 37,
+        "same_as_identity": 4,
+        "not_mentioned": 38
+      }
+    },
+    {
+      "country": "Ghana",
+      "country_code": "GH",
+      "regional_cohorts": [
+        "Africa"
+      ],
+      "universities": 68,
+      "classified_manual_universities": 4,
+      "Android_onboarding_universities": 19,
+      "eligible_manual_including_holds_universities": 4,
+      "eligible_manual_and_onboarding": 3,
+      "eligible_manual_without_onboarding": 1,
+      "onboarding_without_any_eligible_manual": 16,
+      "manual_and_onboarding": 3,
+      "manual_only": 1,
+      "onboarding_only": 16,
+      "classified_manual_or_onboarding_union": 20,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 20,
+      "without_verified_eligible_route": 48,
+      "coverage_percent": 29.41,
+      "classified_guide_observation_records": 4,
+      "guide_observation_categories": {
+        "explicit_blank": 2,
+        "explicit_value": 0,
+        "same_as_identity": 1,
+        "not_mentioned": 1
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 2,
+        "explicit_value": 0,
+        "same_as_identity": 1,
+        "not_mentioned": 1
+      }
+    },
+    {
+      "country": "Greece",
+      "country_code": "GR",
+      "regional_cohorts": [
+        "Europe"
+      ],
+      "universities": 26,
+      "classified_manual_universities": 13,
+      "Android_onboarding_universities": 21,
+      "eligible_manual_including_holds_universities": 13,
+      "eligible_manual_and_onboarding": 11,
+      "eligible_manual_without_onboarding": 2,
+      "onboarding_without_any_eligible_manual": 10,
+      "manual_and_onboarding": 11,
+      "manual_only": 2,
+      "onboarding_only": 10,
+      "classified_manual_or_onboarding_union": 23,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 23,
+      "without_verified_eligible_route": 3,
+      "coverage_percent": 88.46,
+      "classified_guide_observation_records": 15,
+      "guide_observation_categories": {
+        "explicit_blank": 3,
+        "explicit_value": 3,
+        "same_as_identity": 1,
+        "not_mentioned": 8
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 3,
+        "explicit_value": 3,
+        "same_as_identity": 1,
+        "not_mentioned": 6
+      }
+    },
+    {
+      "country": "Greenland",
+      "country_code": "GL",
+      "regional_cohorts": [
+        "Europe"
+      ],
+      "universities": 1,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 1,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Guinea",
+      "country_code": "GN",
+      "regional_cohorts": [
+        "Africa"
+      ],
+      "universities": 1,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 1,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Hong Kong",
+      "country_code": "HK",
+      "regional_cohorts": [
+        "Asia"
+      ],
+      "universities": 14,
+      "classified_manual_universities": 10,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 10,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 10,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 10,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 10,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 10,
+      "without_verified_eligible_route": 4,
+      "coverage_percent": 71.43,
+      "classified_guide_observation_records": 16,
+      "guide_observation_categories": {
+        "explicit_blank": 3,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 13
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 3,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 9
+      }
+    },
+    {
+      "country": "Hungary",
+      "country_code": "HU",
+      "regional_cohorts": [
+        "Europe"
+      ],
+      "universities": 41,
+      "classified_manual_universities": 14,
+      "Android_onboarding_universities": 18,
+      "eligible_manual_including_holds_universities": 14,
+      "eligible_manual_and_onboarding": 10,
+      "eligible_manual_without_onboarding": 4,
+      "onboarding_without_any_eligible_manual": 8,
+      "manual_and_onboarding": 10,
+      "manual_only": 4,
+      "onboarding_only": 8,
+      "classified_manual_or_onboarding_union": 22,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 22,
+      "without_verified_eligible_route": 19,
+      "coverage_percent": 53.66,
+      "classified_guide_observation_records": 18,
+      "guide_observation_categories": {
+        "explicit_blank": 6,
+        "explicit_value": 1,
+        "same_as_identity": 1,
+        "not_mentioned": 10
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 4,
+        "explicit_value": 1,
+        "same_as_identity": 1,
+        "not_mentioned": 9
+      }
+    },
+    {
+      "country": "Iceland",
+      "country_code": "IS",
+      "regional_cohorts": [
+        "Europe"
+      ],
+      "universities": 7,
+      "classified_manual_universities": 3,
+      "Android_onboarding_universities": 3,
+      "eligible_manual_including_holds_universities": 3,
+      "eligible_manual_and_onboarding": 2,
+      "eligible_manual_without_onboarding": 1,
+      "onboarding_without_any_eligible_manual": 1,
+      "manual_and_onboarding": 2,
+      "manual_only": 1,
+      "onboarding_only": 1,
+      "classified_manual_or_onboarding_union": 4,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 4,
+      "without_verified_eligible_route": 3,
+      "coverage_percent": 57.14,
+      "classified_guide_observation_records": 3,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 2,
+        "not_mentioned": 1
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 2,
+        "not_mentioned": 1
+      }
+    },
+    {
+      "country": "India",
+      "country_code": "IN",
+      "regional_cohorts": [
+        "Asia"
+      ],
+      "universities": 894,
+      "classified_manual_universities": 22,
+      "Android_onboarding_universities": 3,
+      "eligible_manual_including_holds_universities": 24,
+      "eligible_manual_and_onboarding": 1,
+      "eligible_manual_without_onboarding": 23,
+      "onboarding_without_any_eligible_manual": 2,
+      "manual_and_onboarding": 0,
+      "manual_only": 22,
+      "onboarding_only": 3,
+      "classified_manual_or_onboarding_union": 25,
+      "eligible_identity_unclassified_only": 1,
+      "inclusive_union": 26,
+      "without_verified_eligible_route": 868,
+      "coverage_percent": 2.91,
+      "classified_guide_observation_records": 29,
+      "guide_observation_categories": {
+        "explicit_blank": 13,
+        "explicit_value": 1,
+        "same_as_identity": 4,
+        "not_mentioned": 11
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 11,
+        "explicit_value": 1,
+        "same_as_identity": 3,
+        "not_mentioned": 9
+      }
+    },
+    {
+      "country": "Indonesia",
+      "country_code": "ID",
+      "regional_cohorts": [
+        "Asia"
+      ],
+      "universities": 611,
+      "classified_manual_universities": 34,
+      "Android_onboarding_universities": 1,
+      "eligible_manual_including_holds_universities": 35,
+      "eligible_manual_and_onboarding": 1,
+      "eligible_manual_without_onboarding": 34,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 1,
+      "manual_only": 33,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 34,
+      "eligible_identity_unclassified_only": 1,
+      "inclusive_union": 35,
+      "without_verified_eligible_route": 576,
+      "coverage_percent": 5.73,
+      "classified_guide_observation_records": 49,
+      "guide_observation_categories": {
+        "explicit_blank": 8,
+        "explicit_value": 3,
+        "same_as_identity": 3,
+        "not_mentioned": 35
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 6,
+        "explicit_value": 3,
+        "same_as_identity": 3,
+        "not_mentioned": 26
+      }
+    },
+    {
+      "country": "Iran",
+      "country_code": "IR",
+      "regional_cohorts": [
+        "Asia"
+      ],
+      "universities": 317,
+      "classified_manual_universities": 2,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 2,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 2,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 2,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 2,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 2,
+      "without_verified_eligible_route": 315,
+      "coverage_percent": 0.63,
+      "classified_guide_observation_records": 5,
+      "guide_observation_categories": {
+        "explicit_blank": 2,
+        "explicit_value": 2,
+        "same_as_identity": 0,
+        "not_mentioned": 1
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 1,
+        "explicit_value": 1,
+        "same_as_identity": 0,
+        "not_mentioned": 1
+      }
+    },
+    {
+      "country": "Iraq",
+      "country_code": "IQ",
+      "regional_cohorts": [
+        "Asia"
+      ],
+      "universities": 110,
+      "classified_manual_universities": 1,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 1,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 1,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 1,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 1,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 1,
+      "without_verified_eligible_route": 109,
+      "coverage_percent": 0.91,
+      "classified_guide_observation_records": 1,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 1
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 1
+      }
+    },
+    {
+      "country": "Ireland",
+      "country_code": "IE",
+      "regional_cohorts": [
+        "Europe"
+      ],
+      "universities": 23,
+      "classified_manual_universities": 8,
+      "Android_onboarding_universities": 17,
+      "eligible_manual_including_holds_universities": 8,
+      "eligible_manual_and_onboarding": 6,
+      "eligible_manual_without_onboarding": 2,
+      "onboarding_without_any_eligible_manual": 11,
+      "manual_and_onboarding": 6,
+      "manual_only": 2,
+      "onboarding_only": 11,
+      "classified_manual_or_onboarding_union": 19,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 19,
+      "without_verified_eligible_route": 4,
+      "coverage_percent": 82.61,
+      "classified_guide_observation_records": 9,
+      "guide_observation_categories": {
+        "explicit_blank": 6,
+        "explicit_value": 0,
+        "same_as_identity": 1,
+        "not_mentioned": 2
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 5,
+        "explicit_value": 0,
+        "same_as_identity": 1,
+        "not_mentioned": 2
+      }
+    },
+    {
+      "country": "Israel",
+      "country_code": "IL",
+      "regional_cohorts": [
+        "Asia",
+        "Europe"
+      ],
+      "universities": 38,
+      "classified_manual_universities": 4,
+      "Android_onboarding_universities": 7,
+      "eligible_manual_including_holds_universities": 4,
+      "eligible_manual_and_onboarding": 4,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 3,
+      "manual_and_onboarding": 4,
+      "manual_only": 0,
+      "onboarding_only": 3,
+      "classified_manual_or_onboarding_union": 7,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 7,
+      "without_verified_eligible_route": 31,
+      "coverage_percent": 18.42,
+      "classified_guide_observation_records": 7,
+      "guide_observation_categories": {
+        "explicit_blank": 3,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 4
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 2,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 3
+      }
+    },
+    {
+      "country": "Italy",
+      "country_code": "IT",
+      "regional_cohorts": [
+        "Europe"
+      ],
+      "universities": 86,
+      "classified_manual_universities": 31,
+      "Android_onboarding_universities": 64,
+      "eligible_manual_including_holds_universities": 31,
+      "eligible_manual_and_onboarding": 25,
+      "eligible_manual_without_onboarding": 6,
+      "onboarding_without_any_eligible_manual": 39,
+      "manual_and_onboarding": 25,
+      "manual_only": 6,
+      "onboarding_only": 39,
+      "classified_manual_or_onboarding_union": 70,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 70,
+      "without_verified_eligible_route": 16,
+      "coverage_percent": 81.4,
+      "classified_guide_observation_records": 46,
+      "guide_observation_categories": {
+        "explicit_blank": 13,
+        "explicit_value": 5,
+        "same_as_identity": 5,
+        "not_mentioned": 23
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 9,
+        "explicit_value": 4,
+        "same_as_identity": 4,
+        "not_mentioned": 18
+      }
+    },
+    {
+      "country": "Ivory Coast",
+      "country_code": "CI",
+      "regional_cohorts": [
+        "Africa"
+      ],
+      "universities": 15,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 15,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Japan",
+      "country_code": "JP",
+      "regional_cohorts": [
+        "Asia"
+      ],
+      "universities": 779,
+      "classified_manual_universities": 192,
+      "Android_onboarding_universities": 76,
+      "eligible_manual_including_holds_universities": 197,
+      "eligible_manual_and_onboarding": 45,
+      "eligible_manual_without_onboarding": 152,
+      "onboarding_without_any_eligible_manual": 31,
+      "manual_and_onboarding": 44,
+      "manual_only": 148,
+      "onboarding_only": 32,
+      "classified_manual_or_onboarding_union": 224,
+      "eligible_identity_unclassified_only": 4,
+      "inclusive_union": 228,
+      "without_verified_eligible_route": 551,
+      "coverage_percent": 29.27,
+      "classified_guide_observation_records": 277,
+      "guide_observation_categories": {
+        "explicit_blank": 173,
+        "explicit_value": 8,
+        "same_as_identity": 9,
+        "not_mentioned": 87
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 132,
+        "explicit_value": 7,
+        "same_as_identity": 9,
+        "not_mentioned": 71
+      }
+    },
+    {
+      "country": "Jordan",
+      "country_code": "JO",
+      "regional_cohorts": [
+        "Asia"
+      ],
+      "universities": 30,
+      "classified_manual_universities": 2,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 2,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 2,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 2,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 2,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 2,
+      "without_verified_eligible_route": 28,
+      "coverage_percent": 6.67,
+      "classified_guide_observation_records": 2,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 2
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 2
+      }
+    },
+    {
+      "country": "Kazakhstan",
+      "country_code": "KZ",
+      "regional_cohorts": [
+        "Asia",
+        "Europe"
+      ],
+      "universities": 103,
+      "classified_manual_universities": 1,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 2,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 2,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 1,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 1,
+      "eligible_identity_unclassified_only": 1,
+      "inclusive_union": 2,
+      "without_verified_eligible_route": 101,
+      "coverage_percent": 1.94,
+      "classified_guide_observation_records": 1,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 1
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 1
+      }
+    },
+    {
+      "country": "Kenya",
+      "country_code": "KE",
+      "regional_cohorts": [
+        "Africa"
+      ],
+      "universities": 69,
+      "classified_manual_universities": 7,
+      "Android_onboarding_universities": 16,
+      "eligible_manual_including_holds_universities": 7,
+      "eligible_manual_and_onboarding": 4,
+      "eligible_manual_without_onboarding": 3,
+      "onboarding_without_any_eligible_manual": 12,
+      "manual_and_onboarding": 4,
+      "manual_only": 3,
+      "onboarding_only": 12,
+      "classified_manual_or_onboarding_union": 19,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 19,
+      "without_verified_eligible_route": 50,
+      "coverage_percent": 27.54,
+      "classified_guide_observation_records": 7,
+      "guide_observation_categories": {
+        "explicit_blank": 3,
+        "explicit_value": 0,
+        "same_as_identity": 2,
+        "not_mentioned": 2
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 3,
+        "explicit_value": 0,
+        "same_as_identity": 2,
+        "not_mentioned": 2
+      }
+    },
+    {
+      "country": "Kosovo",
+      "country_code": "XK",
+      "regional_cohorts": [
+        "Europe"
+      ],
+      "universities": 7,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 7,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 7,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 7,
+      "classified_manual_or_onboarding_union": 7,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 7,
+      "without_verified_eligible_route": 0,
+      "coverage_percent": 100.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Kuwait",
+      "country_code": "KW",
+      "regional_cohorts": [
+        "Asia"
+      ],
+      "universities": 5,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 5,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Kyrgyzstan",
+      "country_code": "KG",
+      "regional_cohorts": [
+        "Asia",
+        "Europe"
+      ],
+      "universities": 69,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 69,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Laos",
+      "country_code": "LA",
+      "regional_cohorts": [
+        "Asia"
+      ],
+      "universities": 1,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 1,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Latvia",
+      "country_code": "LV",
+      "regional_cohorts": [
+        "Europe"
+      ],
+      "universities": 21,
+      "classified_manual_universities": 5,
+      "Android_onboarding_universities": 3,
+      "eligible_manual_including_holds_universities": 5,
+      "eligible_manual_and_onboarding": 2,
+      "eligible_manual_without_onboarding": 3,
+      "onboarding_without_any_eligible_manual": 1,
+      "manual_and_onboarding": 2,
+      "manual_only": 3,
+      "onboarding_only": 1,
+      "classified_manual_or_onboarding_union": 6,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 6,
+      "without_verified_eligible_route": 15,
+      "coverage_percent": 28.57,
+      "classified_guide_observation_records": 7,
+      "guide_observation_categories": {
+        "explicit_blank": 2,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 5
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 1,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 4
+      }
+    },
+    {
+      "country": "Lebanon",
+      "country_code": "LB",
+      "regional_cohorts": [
+        "Asia"
+      ],
+      "universities": 35,
+      "classified_manual_universities": 5,
+      "Android_onboarding_universities": 1,
+      "eligible_manual_including_holds_universities": 5,
+      "eligible_manual_and_onboarding": 1,
+      "eligible_manual_without_onboarding": 4,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 1,
+      "manual_only": 4,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 5,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 5,
+      "without_verified_eligible_route": 30,
+      "coverage_percent": 14.29,
+      "classified_guide_observation_records": 7,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 7
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 5
+      }
+    },
+    {
+      "country": "Lesotho",
+      "country_code": "LS",
+      "regional_cohorts": [
+        "Africa"
+      ],
+      "universities": 2,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 2,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Liberia",
+      "country_code": "LR",
+      "regional_cohorts": [
+        "Africa"
+      ],
+      "universities": 11,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 11,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Libya",
+      "country_code": "LY",
+      "regional_cohorts": [
+        "Africa"
+      ],
+      "universities": 45,
+      "classified_manual_universities": 1,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 1,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 1,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 1,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 1,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 1,
+      "without_verified_eligible_route": 44,
+      "coverage_percent": 2.22,
+      "classified_guide_observation_records": 1,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 1
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 1
+      }
+    },
+    {
+      "country": "Liechtenstein",
+      "country_code": "LI",
+      "regional_cohorts": [
+        "Europe"
+      ],
+      "universities": 2,
+      "classified_manual_universities": 1,
+      "Android_onboarding_universities": 1,
+      "eligible_manual_including_holds_universities": 1,
+      "eligible_manual_and_onboarding": 1,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 1,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 1,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 1,
+      "without_verified_eligible_route": 1,
+      "coverage_percent": 50.0,
+      "classified_guide_observation_records": 1,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 1
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 1
+      }
+    },
+    {
+      "country": "Lithuania",
+      "country_code": "LT",
+      "regional_cohorts": [
+        "Europe"
+      ],
+      "universities": 30,
+      "classified_manual_universities": 7,
+      "Android_onboarding_universities": 9,
+      "eligible_manual_including_holds_universities": 7,
+      "eligible_manual_and_onboarding": 2,
+      "eligible_manual_without_onboarding": 5,
+      "onboarding_without_any_eligible_manual": 7,
+      "manual_and_onboarding": 2,
+      "manual_only": 5,
+      "onboarding_only": 7,
+      "classified_manual_or_onboarding_union": 14,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 14,
+      "without_verified_eligible_route": 16,
+      "coverage_percent": 46.67,
+      "classified_guide_observation_records": 8,
+      "guide_observation_categories": {
+        "explicit_blank": 1,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 7
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 1,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 6
+      }
+    },
+    {
+      "country": "Luxembourg",
+      "country_code": "LU",
+      "regional_cohorts": [
+        "Europe"
+      ],
+      "universities": 1,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 1,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 1,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 1,
+      "classified_manual_or_onboarding_union": 1,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 1,
+      "without_verified_eligible_route": 0,
+      "coverage_percent": 100.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Macau",
+      "country_code": "MO",
+      "regional_cohorts": [
+        "Asia"
+      ],
+      "universities": 8,
+      "classified_manual_universities": 3,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 3,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 3,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 3,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 3,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 3,
+      "without_verified_eligible_route": 5,
+      "coverage_percent": 37.5,
+      "classified_guide_observation_records": 4,
+      "guide_observation_categories": {
+        "explicit_blank": 1,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 3
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 1,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 3
+      }
+    },
+    {
+      "country": "Madagascar",
+      "country_code": "MG",
+      "regional_cohorts": [
+        "Africa"
+      ],
+      "universities": 6,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 6,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Malawi",
+      "country_code": "MW",
+      "regional_cohorts": [
+        "Africa"
+      ],
+      "universities": 20,
+      "classified_manual_universities": 1,
+      "Android_onboarding_universities": 1,
+      "eligible_manual_including_holds_universities": 1,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 1,
+      "onboarding_without_any_eligible_manual": 1,
+      "manual_and_onboarding": 0,
+      "manual_only": 1,
+      "onboarding_only": 1,
+      "classified_manual_or_onboarding_union": 2,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 2,
+      "without_verified_eligible_route": 18,
+      "coverage_percent": 10.0,
+      "classified_guide_observation_records": 1,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 1,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 1,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Malaysia",
+      "country_code": "MY",
+      "regional_cohorts": [
+        "Asia"
+      ],
+      "universities": 88,
+      "classified_manual_universities": 19,
+      "Android_onboarding_universities": 28,
+      "eligible_manual_including_holds_universities": 20,
+      "eligible_manual_and_onboarding": 17,
+      "eligible_manual_without_onboarding": 3,
+      "onboarding_without_any_eligible_manual": 11,
+      "manual_and_onboarding": 16,
+      "manual_only": 3,
+      "onboarding_only": 12,
+      "classified_manual_or_onboarding_union": 31,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 31,
+      "without_verified_eligible_route": 57,
+      "coverage_percent": 35.23,
+      "classified_guide_observation_records": 25,
+      "guide_observation_categories": {
+        "explicit_blank": 9,
+        "explicit_value": 0,
+        "same_as_identity": 3,
+        "not_mentioned": 13
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 8,
+        "explicit_value": 0,
+        "same_as_identity": 3,
+        "not_mentioned": 11
+      }
+    },
+    {
+      "country": "Maldives",
+      "country_code": "MV",
+      "regional_cohorts": [
+        "Asia"
+      ],
+      "universities": 1,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 1,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Mali",
+      "country_code": "ML",
+      "regional_cohorts": [
+        "Africa"
+      ],
+      "universities": 10,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 10,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Malta",
+      "country_code": "MT",
+      "regional_cohorts": [
+        "Europe"
+      ],
+      "universities": 5,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 1,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 1,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 1,
+      "classified_manual_or_onboarding_union": 1,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 1,
+      "without_verified_eligible_route": 4,
+      "coverage_percent": 20.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Mauritania",
+      "country_code": "MR",
+      "regional_cohorts": [
+        "Africa"
+      ],
+      "universities": 4,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 4,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Mauritius",
+      "country_code": "MU",
+      "regional_cohorts": [
+        "Africa"
+      ],
+      "universities": 5,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 5,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Mexico",
+      "country_code": "MX",
+      "regional_cohorts": [
+        "North America (CA/US/MX)"
+      ],
+      "universities": 540,
+      "classified_manual_universities": 14,
+      "Android_onboarding_universities": 6,
+      "eligible_manual_including_holds_universities": 15,
+      "eligible_manual_and_onboarding": 3,
+      "eligible_manual_without_onboarding": 12,
+      "onboarding_without_any_eligible_manual": 3,
+      "manual_and_onboarding": 3,
+      "manual_only": 11,
+      "onboarding_only": 3,
+      "classified_manual_or_onboarding_union": 17,
+      "eligible_identity_unclassified_only": 1,
+      "inclusive_union": 18,
+      "without_verified_eligible_route": 522,
+      "coverage_percent": 3.33,
+      "classified_guide_observation_records": 18,
+      "guide_observation_categories": {
+        "explicit_blank": 9,
+        "explicit_value": 0,
+        "same_as_identity": 1,
+        "not_mentioned": 8
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 7,
+        "explicit_value": 0,
+        "same_as_identity": 1,
+        "not_mentioned": 7
+      }
+    },
+    {
+      "country": "Moldova",
+      "country_code": "MD",
+      "regional_cohorts": [
+        "Europe"
+      ],
+      "universities": 17,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 1,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 1,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 1,
+      "classified_manual_or_onboarding_union": 1,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 1,
+      "without_verified_eligible_route": 16,
+      "coverage_percent": 5.88,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Mongolia",
+      "country_code": "MN",
+      "regional_cohorts": [
+        "Asia"
+      ],
+      "universities": 58,
+      "classified_manual_universities": 1,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 1,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 1,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 1,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 1,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 1,
+      "without_verified_eligible_route": 57,
+      "coverage_percent": 1.72,
+      "classified_guide_observation_records": 1,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 1
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 1
+      }
+    },
+    {
+      "country": "Montenegro",
+      "country_code": "ME",
+      "regional_cohorts": [
+        "Europe"
+      ],
+      "universities": 1,
+      "classified_manual_universities": 1,
+      "Android_onboarding_universities": 1,
+      "eligible_manual_including_holds_universities": 1,
+      "eligible_manual_and_onboarding": 1,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 1,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 1,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 1,
+      "without_verified_eligible_route": 0,
+      "coverage_percent": 100.0,
+      "classified_guide_observation_records": 1,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 1
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 1
+      }
+    },
+    {
+      "country": "Morocco",
+      "country_code": "MA",
+      "regional_cohorts": [
+        "Africa"
+      ],
+      "universities": 37,
+      "classified_manual_universities": 12,
+      "Android_onboarding_universities": 1,
+      "eligible_manual_including_holds_universities": 12,
+      "eligible_manual_and_onboarding": 1,
+      "eligible_manual_without_onboarding": 11,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 1,
+      "manual_only": 11,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 12,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 12,
+      "without_verified_eligible_route": 25,
+      "coverage_percent": 32.43,
+      "classified_guide_observation_records": 12,
+      "guide_observation_categories": {
+        "explicit_blank": 2,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 10
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 2,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 10
+      }
+    },
+    {
+      "country": "Mozambique",
+      "country_code": "MZ",
+      "regional_cohorts": [
+        "Africa"
+      ],
+      "universities": 11,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 11,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Myanmar",
+      "country_code": "MM",
+      "regional_cohorts": [
+        "Asia"
+      ],
+      "universities": 96,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 96,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Namibia",
+      "country_code": "NA",
+      "regional_cohorts": [
+        "Africa"
+      ],
+      "universities": 3,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 3,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Nepal",
+      "country_code": "NP",
+      "regional_cohorts": [
+        "Asia"
+      ],
+      "universities": 9,
+      "classified_manual_universities": 2,
+      "Android_onboarding_universities": 5,
+      "eligible_manual_including_holds_universities": 2,
+      "eligible_manual_and_onboarding": 2,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 3,
+      "manual_and_onboarding": 2,
+      "manual_only": 0,
+      "onboarding_only": 3,
+      "classified_manual_or_onboarding_union": 5,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 5,
+      "without_verified_eligible_route": 4,
+      "coverage_percent": 55.56,
+      "classified_guide_observation_records": 3,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 3
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 2
+      }
+    },
+    {
+      "country": "Netherlands",
+      "country_code": "NL",
+      "regional_cohorts": [
+        "Europe"
+      ],
+      "universities": 55,
+      "classified_manual_universities": 11,
+      "Android_onboarding_universities": 32,
+      "eligible_manual_including_holds_universities": 11,
+      "eligible_manual_and_onboarding": 9,
+      "eligible_manual_without_onboarding": 2,
+      "onboarding_without_any_eligible_manual": 23,
+      "manual_and_onboarding": 9,
+      "manual_only": 2,
+      "onboarding_only": 23,
+      "classified_manual_or_onboarding_union": 34,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 34,
+      "without_verified_eligible_route": 21,
+      "coverage_percent": 61.82,
+      "classified_guide_observation_records": 12,
+      "guide_observation_categories": {
+        "explicit_blank": 4,
+        "explicit_value": 2,
+        "same_as_identity": 0,
+        "not_mentioned": 6
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 4,
+        "explicit_value": 2,
+        "same_as_identity": 0,
+        "not_mentioned": 5
+      }
+    },
+    {
+      "country": "Niger",
+      "country_code": "NE",
+      "regional_cohorts": [
+        "Africa"
+      ],
+      "universities": 3,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 3,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Nigeria",
+      "country_code": "NG",
+      "regional_cohorts": [
+        "Africa"
+      ],
+      "universities": 165,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 35,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 35,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 35,
+      "classified_manual_or_onboarding_union": 35,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 35,
+      "without_verified_eligible_route": 130,
+      "coverage_percent": 21.21,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "North Korea",
+      "country_code": "KP",
+      "regional_cohorts": [
+        "Asia"
+      ],
+      "universities": 25,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 25,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "North Macedonia",
+      "country_code": "MK",
+      "regional_cohorts": [
+        "Europe"
+      ],
+      "universities": 15,
+      "classified_manual_universities": 1,
+      "Android_onboarding_universities": 3,
+      "eligible_manual_including_holds_universities": 1,
+      "eligible_manual_and_onboarding": 1,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 2,
+      "manual_and_onboarding": 1,
+      "manual_only": 0,
+      "onboarding_only": 2,
+      "classified_manual_or_onboarding_union": 3,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 3,
+      "without_verified_eligible_route": 12,
+      "coverage_percent": 20.0,
+      "classified_guide_observation_records": 3,
+      "guide_observation_categories": {
+        "explicit_blank": 1,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 2
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 1,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 1
+      }
+    },
+    {
+      "country": "Norway",
+      "country_code": "NO",
+      "regional_cohorts": [
+        "Europe"
+      ],
+      "universities": 29,
+      "classified_manual_universities": 11,
+      "Android_onboarding_universities": 27,
+      "eligible_manual_including_holds_universities": 11,
+      "eligible_manual_and_onboarding": 10,
+      "eligible_manual_without_onboarding": 1,
+      "onboarding_without_any_eligible_manual": 17,
+      "manual_and_onboarding": 10,
+      "manual_only": 1,
+      "onboarding_only": 17,
+      "classified_manual_or_onboarding_union": 28,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 28,
+      "without_verified_eligible_route": 1,
+      "coverage_percent": 96.55,
+      "classified_guide_observation_records": 11,
+      "guide_observation_categories": {
+        "explicit_blank": 1,
+        "explicit_value": 1,
+        "same_as_identity": 0,
+        "not_mentioned": 9
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 1,
+        "explicit_value": 1,
+        "same_as_identity": 0,
+        "not_mentioned": 9
+      }
+    },
+    {
+      "country": "Oman",
+      "country_code": "OM",
+      "regional_cohorts": [
+        "Asia"
+      ],
+      "universities": 28,
+      "classified_manual_universities": 4,
+      "Android_onboarding_universities": 16,
+      "eligible_manual_including_holds_universities": 4,
+      "eligible_manual_and_onboarding": 4,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 12,
+      "manual_and_onboarding": 4,
+      "manual_only": 0,
+      "onboarding_only": 12,
+      "classified_manual_or_onboarding_union": 16,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 16,
+      "without_verified_eligible_route": 12,
+      "coverage_percent": 57.14,
+      "classified_guide_observation_records": 7,
+      "guide_observation_categories": {
+        "explicit_blank": 2,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 5
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 2,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 2
+      }
+    },
+    {
+      "country": "Pakistan",
+      "country_code": "PK",
+      "regional_cohorts": [
+        "Asia"
+      ],
+      "universities": 248,
+      "classified_manual_universities": 11,
+      "Android_onboarding_universities": 1,
+      "eligible_manual_including_holds_universities": 11,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 11,
+      "onboarding_without_any_eligible_manual": 1,
+      "manual_and_onboarding": 0,
+      "manual_only": 11,
+      "onboarding_only": 1,
+      "classified_manual_or_onboarding_union": 12,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 12,
+      "without_verified_eligible_route": 236,
+      "coverage_percent": 4.84,
+      "classified_guide_observation_records": 13,
+      "guide_observation_categories": {
+        "explicit_blank": 2,
+        "explicit_value": 4,
+        "same_as_identity": 1,
+        "not_mentioned": 6
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 2,
+        "explicit_value": 4,
+        "same_as_identity": 1,
+        "not_mentioned": 5
+      }
+    },
+    {
+      "country": "Palestinian Territory",
+      "country_code": "PS",
+      "regional_cohorts": [
+        "Asia"
+      ],
+      "universities": 25,
+      "classified_manual_universities": 1,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 1,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 1,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 1,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 1,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 1,
+      "without_verified_eligible_route": 24,
+      "coverage_percent": 4.0,
+      "classified_guide_observation_records": 1,
+      "guide_observation_categories": {
+        "explicit_blank": 1,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 1,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Peru",
+      "country_code": "PE",
+      "regional_cohorts": [
+        "South America (7 countries)"
+      ],
+      "universities": 118,
+      "classified_manual_universities": 2,
+      "Android_onboarding_universities": 2,
+      "eligible_manual_including_holds_universities": 2,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 2,
+      "onboarding_without_any_eligible_manual": 2,
+      "manual_and_onboarding": 0,
+      "manual_only": 2,
+      "onboarding_only": 2,
+      "classified_manual_or_onboarding_union": 4,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 4,
+      "without_verified_eligible_route": 114,
+      "coverage_percent": 3.39,
+      "classified_guide_observation_records": 2,
+      "guide_observation_categories": {
+        "explicit_blank": 1,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 1
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 1,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 1
+      }
+    },
+    {
+      "country": "Philippines",
+      "country_code": "PH",
+      "regional_cohorts": [
+        "Asia"
+      ],
+      "universities": 234,
+      "classified_manual_universities": 3,
+      "Android_onboarding_universities": 13,
+      "eligible_manual_including_holds_universities": 3,
+      "eligible_manual_and_onboarding": 3,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 10,
+      "manual_and_onboarding": 3,
+      "manual_only": 0,
+      "onboarding_only": 10,
+      "classified_manual_or_onboarding_union": 13,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 13,
+      "without_verified_eligible_route": 221,
+      "coverage_percent": 5.56,
+      "classified_guide_observation_records": 6,
+      "guide_observation_categories": {
+        "explicit_blank": 3,
+        "explicit_value": 1,
+        "same_as_identity": 0,
+        "not_mentioned": 2
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 2,
+        "explicit_value": 1,
+        "same_as_identity": 0,
+        "not_mentioned": 2
+      }
+    },
+    {
+      "country": "Poland",
+      "country_code": "PL",
+      "regional_cohorts": [
+        "Europe"
+      ],
+      "universities": 129,
+      "classified_manual_universities": 47,
+      "Android_onboarding_universities": 50,
+      "eligible_manual_including_holds_universities": 47,
+      "eligible_manual_and_onboarding": 26,
+      "eligible_manual_without_onboarding": 21,
+      "onboarding_without_any_eligible_manual": 24,
+      "manual_and_onboarding": 26,
+      "manual_only": 21,
+      "onboarding_only": 24,
+      "classified_manual_or_onboarding_union": 71,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 71,
+      "without_verified_eligible_route": 58,
+      "coverage_percent": 55.04,
+      "classified_guide_observation_records": 57,
+      "guide_observation_categories": {
+        "explicit_blank": 13,
+        "explicit_value": 4,
+        "same_as_identity": 7,
+        "not_mentioned": 33
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 12,
+        "explicit_value": 4,
+        "same_as_identity": 6,
+        "not_mentioned": 30
+      }
+    },
+    {
+      "country": "Portugal",
+      "country_code": "PT",
+      "regional_cohorts": [
+        "Europe"
+      ],
+      "universities": 82,
+      "classified_manual_universities": 31,
+      "Android_onboarding_universities": 28,
+      "eligible_manual_including_holds_universities": 32,
+      "eligible_manual_and_onboarding": 18,
+      "eligible_manual_without_onboarding": 14,
+      "onboarding_without_any_eligible_manual": 10,
+      "manual_and_onboarding": 18,
+      "manual_only": 13,
+      "onboarding_only": 10,
+      "classified_manual_or_onboarding_union": 41,
+      "eligible_identity_unclassified_only": 1,
+      "inclusive_union": 42,
+      "without_verified_eligible_route": 40,
+      "coverage_percent": 51.22,
+      "classified_guide_observation_records": 40,
+      "guide_observation_categories": {
+        "explicit_blank": 6,
+        "explicit_value": 1,
+        "same_as_identity": 4,
+        "not_mentioned": 29
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 5,
+        "explicit_value": 1,
+        "same_as_identity": 4,
+        "not_mentioned": 27
+      }
+    },
+    {
+      "country": "Qatar",
+      "country_code": "QA",
+      "regional_cohorts": [
+        "Asia"
+      ],
+      "universities": 13,
+      "classified_manual_universities": 4,
+      "Android_onboarding_universities": 1,
+      "eligible_manual_including_holds_universities": 4,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 4,
+      "onboarding_without_any_eligible_manual": 1,
+      "manual_and_onboarding": 0,
+      "manual_only": 4,
+      "onboarding_only": 1,
+      "classified_manual_or_onboarding_union": 5,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 5,
+      "without_verified_eligible_route": 8,
+      "coverage_percent": 38.46,
+      "classified_guide_observation_records": 6,
+      "guide_observation_categories": {
+        "explicit_blank": 1,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 5
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 1,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 3
+      }
+    },
+    {
+      "country": "Republic of the Congo",
+      "country_code": "CG",
+      "regional_cohorts": [
+        "Africa"
+      ],
+      "universities": 1,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 1,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Reunion",
+      "country_code": "RE",
+      "regional_cohorts": [
+        "Africa"
+      ],
+      "universities": 1,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 1,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 1,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 1,
+      "classified_manual_or_onboarding_union": 1,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 1,
+      "without_verified_eligible_route": 0,
+      "coverage_percent": 100.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Romania",
+      "country_code": "RO",
+      "regional_cohorts": [
+        "Europe"
+      ],
+      "universities": 72,
+      "classified_manual_universities": 10,
+      "Android_onboarding_universities": 5,
+      "eligible_manual_including_holds_universities": 10,
+      "eligible_manual_and_onboarding": 3,
+      "eligible_manual_without_onboarding": 7,
+      "onboarding_without_any_eligible_manual": 2,
+      "manual_and_onboarding": 3,
+      "manual_only": 7,
+      "onboarding_only": 2,
+      "classified_manual_or_onboarding_union": 12,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 12,
+      "without_verified_eligible_route": 60,
+      "coverage_percent": 16.67,
+      "classified_guide_observation_records": 10,
+      "guide_observation_categories": {
+        "explicit_blank": 2,
+        "explicit_value": 2,
+        "same_as_identity": 0,
+        "not_mentioned": 6
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 2,
+        "explicit_value": 2,
+        "same_as_identity": 0,
+        "not_mentioned": 6
+      }
+    },
+    {
+      "country": "Rwanda",
+      "country_code": "RW",
+      "regional_cohorts": [
+        "Africa"
+      ],
+      "universities": 19,
+      "classified_manual_universities": 1,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 1,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 1,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 1,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 1,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 1,
+      "without_verified_eligible_route": 18,
+      "coverage_percent": 5.26,
+      "classified_guide_observation_records": 1,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 1
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 1
+      }
+    },
+    {
+      "country": "Saudi Arabia",
+      "country_code": "SA",
+      "regional_cohorts": [
+        "Asia"
+      ],
+      "universities": 63,
+      "classified_manual_universities": 5,
+      "Android_onboarding_universities": 1,
+      "eligible_manual_including_holds_universities": 5,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 5,
+      "onboarding_without_any_eligible_manual": 1,
+      "manual_and_onboarding": 0,
+      "manual_only": 5,
+      "onboarding_only": 1,
+      "classified_manual_or_onboarding_union": 6,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 6,
+      "without_verified_eligible_route": 57,
+      "coverage_percent": 9.52,
+      "classified_guide_observation_records": 7,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 7
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 5
+      }
+    },
+    {
+      "country": "Senegal",
+      "country_code": "SN",
+      "regional_cohorts": [
+        "Africa"
+      ],
+      "universities": 28,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 28,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Serbia",
+      "country_code": "RS",
+      "regional_cohorts": [
+        "Europe"
+      ],
+      "universities": 15,
+      "classified_manual_universities": 4,
+      "Android_onboarding_universities": 5,
+      "eligible_manual_including_holds_universities": 4,
+      "eligible_manual_and_onboarding": 3,
+      "eligible_manual_without_onboarding": 1,
+      "onboarding_without_any_eligible_manual": 2,
+      "manual_and_onboarding": 3,
+      "manual_only": 1,
+      "onboarding_only": 2,
+      "classified_manual_or_onboarding_union": 6,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 6,
+      "without_verified_eligible_route": 9,
+      "coverage_percent": 40.0,
+      "classified_guide_observation_records": 12,
+      "guide_observation_categories": {
+        "explicit_blank": 4,
+        "explicit_value": 3,
+        "same_as_identity": 0,
+        "not_mentioned": 5
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 2,
+        "explicit_value": 3,
+        "same_as_identity": 0,
+        "not_mentioned": 2
+      }
+    },
+    {
+      "country": "Seychelles",
+      "country_code": "SC",
+      "regional_cohorts": [
+        "Africa"
+      ],
+      "universities": 1,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 1,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Sierra Leone",
+      "country_code": "SL",
+      "regional_cohorts": [
+        "Africa"
+      ],
+      "universities": 7,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 7,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Singapore",
+      "country_code": "SG",
+      "regional_cohorts": [
+        "Asia"
+      ],
+      "universities": 8,
+      "classified_manual_universities": 4,
+      "Android_onboarding_universities": 1,
+      "eligible_manual_including_holds_universities": 5,
+      "eligible_manual_and_onboarding": 1,
+      "eligible_manual_without_onboarding": 4,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 1,
+      "manual_only": 3,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 4,
+      "eligible_identity_unclassified_only": 1,
+      "inclusive_union": 5,
+      "without_verified_eligible_route": 3,
+      "coverage_percent": 62.5,
+      "classified_guide_observation_records": 5,
+      "guide_observation_categories": {
+        "explicit_blank": 3,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 2
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 2,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 2
+      }
+    },
+    {
+      "country": "Slovakia",
+      "country_code": "SK",
+      "regional_cohorts": [
+        "Europe"
+      ],
+      "universities": 31,
+      "classified_manual_universities": 11,
+      "Android_onboarding_universities": 12,
+      "eligible_manual_including_holds_universities": 11,
+      "eligible_manual_and_onboarding": 7,
+      "eligible_manual_without_onboarding": 4,
+      "onboarding_without_any_eligible_manual": 5,
+      "manual_and_onboarding": 7,
+      "manual_only": 4,
+      "onboarding_only": 5,
+      "classified_manual_or_onboarding_union": 16,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 16,
+      "without_verified_eligible_route": 15,
+      "coverage_percent": 51.61,
+      "classified_guide_observation_records": 13,
+      "guide_observation_categories": {
+        "explicit_blank": 1,
+        "explicit_value": 0,
+        "same_as_identity": 1,
+        "not_mentioned": 11
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 1,
+        "explicit_value": 0,
+        "same_as_identity": 1,
+        "not_mentioned": 9
+      }
+    },
+    {
+      "country": "Slovenia",
+      "country_code": "SI",
+      "regional_cohorts": [
+        "Europe"
+      ],
+      "universities": 29,
+      "classified_manual_universities": 2,
+      "Android_onboarding_universities": 6,
+      "eligible_manual_including_holds_universities": 2,
+      "eligible_manual_and_onboarding": 2,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 4,
+      "manual_and_onboarding": 2,
+      "manual_only": 0,
+      "onboarding_only": 4,
+      "classified_manual_or_onboarding_union": 6,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 6,
+      "without_verified_eligible_route": 23,
+      "coverage_percent": 20.69,
+      "classified_guide_observation_records": 5,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 3,
+        "same_as_identity": 0,
+        "not_mentioned": 2
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 1,
+        "same_as_identity": 0,
+        "not_mentioned": 2
+      }
+    },
+    {
+      "country": "Somalia",
+      "country_code": "SO",
+      "regional_cohorts": [
+        "Africa"
+      ],
+      "universities": 54,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 54,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "South Africa",
+      "country_code": "ZA",
+      "regional_cohorts": [
+        "Africa"
+      ],
+      "universities": 25,
+      "classified_manual_universities": 17,
+      "Android_onboarding_universities": 16,
+      "eligible_manual_including_holds_universities": 17,
+      "eligible_manual_and_onboarding": 12,
+      "eligible_manual_without_onboarding": 5,
+      "onboarding_without_any_eligible_manual": 4,
+      "manual_and_onboarding": 12,
+      "manual_only": 5,
+      "onboarding_only": 4,
+      "classified_manual_or_onboarding_union": 21,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 21,
+      "without_verified_eligible_route": 4,
+      "coverage_percent": 84.0,
+      "classified_guide_observation_records": 17,
+      "guide_observation_categories": {
+        "explicit_blank": 4,
+        "explicit_value": 1,
+        "same_as_identity": 1,
+        "not_mentioned": 11
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 4,
+        "explicit_value": 1,
+        "same_as_identity": 1,
+        "not_mentioned": 11
+      }
+    },
+    {
+      "country": "South Korea",
+      "country_code": "KR",
+      "regional_cohorts": [
+        "Asia"
+      ],
+      "universities": 185,
+      "classified_manual_universities": 95,
+      "Android_onboarding_universities": 1,
+      "eligible_manual_including_holds_universities": 100,
+      "eligible_manual_and_onboarding": 1,
+      "eligible_manual_without_onboarding": 99,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 1,
+      "manual_only": 94,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 95,
+      "eligible_identity_unclassified_only": 5,
+      "inclusive_union": 100,
+      "without_verified_eligible_route": 85,
+      "coverage_percent": 54.05,
+      "classified_guide_observation_records": 134,
+      "guide_observation_categories": {
+        "explicit_blank": 25,
+        "explicit_value": 0,
+        "same_as_identity": 1,
+        "not_mentioned": 108
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 20,
+        "explicit_value": 0,
+        "same_as_identity": 1,
+        "not_mentioned": 79
+      }
+    },
+    {
+      "country": "South Sudan",
+      "country_code": "SS",
+      "regional_cohorts": [
+        "Africa"
+      ],
+      "universities": 12,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 12,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Spain",
+      "country_code": "ES",
+      "regional_cohorts": [
+        "Europe"
+      ],
+      "universities": 76,
+      "classified_manual_universities": 34,
+      "Android_onboarding_universities": 67,
+      "eligible_manual_including_holds_universities": 34,
+      "eligible_manual_and_onboarding": 32,
+      "eligible_manual_without_onboarding": 2,
+      "onboarding_without_any_eligible_manual": 35,
+      "manual_and_onboarding": 32,
+      "manual_only": 2,
+      "onboarding_only": 35,
+      "classified_manual_or_onboarding_union": 69,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 69,
+      "without_verified_eligible_route": 7,
+      "coverage_percent": 90.79,
+      "classified_guide_observation_records": 42,
+      "guide_observation_categories": {
+        "explicit_blank": 10,
+        "explicit_value": 14,
+        "same_as_identity": 6,
+        "not_mentioned": 12
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 8,
+        "explicit_value": 13,
+        "same_as_identity": 5,
+        "not_mentioned": 10
+      }
+    },
+    {
+      "country": "Sri Lanka",
+      "country_code": "LK",
+      "regional_cohorts": [
+        "Asia"
+      ],
+      "universities": 20,
+      "classified_manual_universities": 4,
+      "Android_onboarding_universities": 1,
+      "eligible_manual_including_holds_universities": 4,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 4,
+      "onboarding_without_any_eligible_manual": 1,
+      "manual_and_onboarding": 0,
+      "manual_only": 4,
+      "onboarding_only": 1,
+      "classified_manual_or_onboarding_union": 5,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 5,
+      "without_verified_eligible_route": 15,
+      "coverage_percent": 25.0,
+      "classified_guide_observation_records": 5,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 5
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 4
+      }
+    },
+    {
+      "country": "Sudan",
+      "country_code": "SD",
+      "regional_cohorts": [
+        "Africa"
+      ],
+      "universities": 52,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 52,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Sweden",
+      "country_code": "SE",
+      "regional_cohorts": [
+        "Europe"
+      ],
+      "universities": 39,
+      "classified_manual_universities": 15,
+      "Android_onboarding_universities": 27,
+      "eligible_manual_including_holds_universities": 15,
+      "eligible_manual_and_onboarding": 10,
+      "eligible_manual_without_onboarding": 5,
+      "onboarding_without_any_eligible_manual": 17,
+      "manual_and_onboarding": 10,
+      "manual_only": 5,
+      "onboarding_only": 17,
+      "classified_manual_or_onboarding_union": 32,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 32,
+      "without_verified_eligible_route": 7,
+      "coverage_percent": 82.05,
+      "classified_guide_observation_records": 15,
+      "guide_observation_categories": {
+        "explicit_blank": 7,
+        "explicit_value": 1,
+        "same_as_identity": 1,
+        "not_mentioned": 6
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 7,
+        "explicit_value": 1,
+        "same_as_identity": 1,
+        "not_mentioned": 6
+      }
+    },
+    {
+      "country": "Switzerland",
+      "country_code": "CH",
+      "regional_cohorts": [
+        "Europe"
+      ],
+      "universities": 23,
+      "classified_manual_universities": 9,
+      "Android_onboarding_universities": 19,
+      "eligible_manual_including_holds_universities": 9,
+      "eligible_manual_and_onboarding": 8,
+      "eligible_manual_without_onboarding": 1,
+      "onboarding_without_any_eligible_manual": 11,
+      "manual_and_onboarding": 8,
+      "manual_only": 1,
+      "onboarding_only": 11,
+      "classified_manual_or_onboarding_union": 20,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 20,
+      "without_verified_eligible_route": 3,
+      "coverage_percent": 86.96,
+      "classified_guide_observation_records": 15,
+      "guide_observation_categories": {
+        "explicit_blank": 4,
+        "explicit_value": 3,
+        "same_as_identity": 3,
+        "not_mentioned": 5
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 2,
+        "explicit_value": 2,
+        "same_as_identity": 2,
+        "not_mentioned": 5
+      }
+    },
+    {
+      "country": "Syria",
+      "country_code": "SY",
+      "regional_cohorts": [
+        "Asia"
+      ],
+      "universities": 39,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 39,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Taiwan",
+      "country_code": "TW",
+      "regional_cohorts": [
+        "Asia"
+      ],
+      "universities": 132,
+      "classified_manual_universities": 61,
+      "Android_onboarding_universities": 10,
+      "eligible_manual_including_holds_universities": 62,
+      "eligible_manual_and_onboarding": 6,
+      "eligible_manual_without_onboarding": 56,
+      "onboarding_without_any_eligible_manual": 4,
+      "manual_and_onboarding": 6,
+      "manual_only": 55,
+      "onboarding_only": 4,
+      "classified_manual_or_onboarding_union": 65,
+      "eligible_identity_unclassified_only": 1,
+      "inclusive_union": 66,
+      "without_verified_eligible_route": 66,
+      "coverage_percent": 50.0,
+      "classified_guide_observation_records": 85,
+      "guide_observation_categories": {
+        "explicit_blank": 29,
+        "explicit_value": 0,
+        "same_as_identity": 7,
+        "not_mentioned": 49
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 24,
+        "explicit_value": 0,
+        "same_as_identity": 5,
+        "not_mentioned": 37
+      }
+    },
+    {
+      "country": "Tajikistan",
+      "country_code": "TJ",
+      "regional_cohorts": [
+        "Asia",
+        "Europe"
+      ],
+      "universities": 26,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 26,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Tanzania",
+      "country_code": "TZ",
+      "regional_cohorts": [
+        "Africa"
+      ],
+      "universities": 28,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 10,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 10,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 10,
+      "classified_manual_or_onboarding_union": 10,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 10,
+      "without_verified_eligible_route": 18,
+      "coverage_percent": 35.71,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Thailand",
+      "country_code": "TH",
+      "regional_cohorts": [
+        "Asia"
+      ],
+      "universities": 124,
+      "classified_manual_universities": 53,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 57,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 57,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 53,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 53,
+      "eligible_identity_unclassified_only": 4,
+      "inclusive_union": 57,
+      "without_verified_eligible_route": 67,
+      "coverage_percent": 45.97,
+      "classified_guide_observation_records": 73,
+      "guide_observation_categories": {
+        "explicit_blank": 13,
+        "explicit_value": 1,
+        "same_as_identity": 9,
+        "not_mentioned": 50
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 11,
+        "explicit_value": 1,
+        "same_as_identity": 9,
+        "not_mentioned": 40
+      }
+    },
+    {
+      "country": "Togo",
+      "country_code": "TG",
+      "regional_cohorts": [
+        "Africa"
+      ],
+      "universities": 4,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 4,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Trinidad and Tobago",
+      "country_code": "TT",
+      "regional_cohorts": [
+        "Central America and Caribbean (CR/TT)"
+      ],
+      "universities": 7,
+      "classified_manual_universities": 2,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 2,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 2,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 2,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 2,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 2,
+      "without_verified_eligible_route": 5,
+      "coverage_percent": 28.57,
+      "classified_guide_observation_records": 2,
+      "guide_observation_categories": {
+        "explicit_blank": 1,
+        "explicit_value": 1,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 1,
+        "explicit_value": 1,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Tunisia",
+      "country_code": "TN",
+      "regional_cohorts": [
+        "Africa"
+      ],
+      "universities": 68,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 68,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Turkey",
+      "country_code": "TR",
+      "regional_cohorts": [
+        "Asia",
+        "Europe"
+      ],
+      "universities": 174,
+      "classified_manual_universities": 110,
+      "Android_onboarding_universities": 77,
+      "eligible_manual_including_holds_universities": 112,
+      "eligible_manual_and_onboarding": 54,
+      "eligible_manual_without_onboarding": 58,
+      "onboarding_without_any_eligible_manual": 23,
+      "manual_and_onboarding": 54,
+      "manual_only": 56,
+      "onboarding_only": 23,
+      "classified_manual_or_onboarding_union": 133,
+      "eligible_identity_unclassified_only": 2,
+      "inclusive_union": 135,
+      "without_verified_eligible_route": 39,
+      "coverage_percent": 77.59,
+      "classified_guide_observation_records": 130,
+      "guide_observation_categories": {
+        "explicit_blank": 45,
+        "explicit_value": 6,
+        "same_as_identity": 18,
+        "not_mentioned": 61
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 43,
+        "explicit_value": 6,
+        "same_as_identity": 18,
+        "not_mentioned": 52
+      }
+    },
+    {
+      "country": "Turkmenistan",
+      "country_code": "TM",
+      "regional_cohorts": [
+        "Asia"
+      ],
+      "universities": 19,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 19,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Uganda",
+      "country_code": "UG",
+      "regional_cohorts": [
+        "Africa"
+      ],
+      "universities": 43,
+      "classified_manual_universities": 8,
+      "Android_onboarding_universities": 26,
+      "eligible_manual_including_holds_universities": 8,
+      "eligible_manual_and_onboarding": 7,
+      "eligible_manual_without_onboarding": 1,
+      "onboarding_without_any_eligible_manual": 19,
+      "manual_and_onboarding": 7,
+      "manual_only": 1,
+      "onboarding_only": 19,
+      "classified_manual_or_onboarding_union": 27,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 27,
+      "without_verified_eligible_route": 16,
+      "coverage_percent": 62.79,
+      "classified_guide_observation_records": 8,
+      "guide_observation_categories": {
+        "explicit_blank": 7,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 1
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 7,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 1
+      }
+    },
+    {
+      "country": "Ukraine",
+      "country_code": "UA",
+      "regional_cohorts": [
+        "Europe"
+      ],
+      "universities": 187,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 15,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 15,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 15,
+      "classified_manual_or_onboarding_union": 15,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 15,
+      "without_verified_eligible_route": 172,
+      "coverage_percent": 8.02,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "United Arab Emirates",
+      "country_code": "AE",
+      "regional_cohorts": [
+        "Asia"
+      ],
+      "universities": 54,
+      "classified_manual_universities": 7,
+      "Android_onboarding_universities": 4,
+      "eligible_manual_including_holds_universities": 7,
+      "eligible_manual_and_onboarding": 2,
+      "eligible_manual_without_onboarding": 5,
+      "onboarding_without_any_eligible_manual": 2,
+      "manual_and_onboarding": 2,
+      "manual_only": 5,
+      "onboarding_only": 2,
+      "classified_manual_or_onboarding_union": 9,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 9,
+      "without_verified_eligible_route": 45,
+      "coverage_percent": 16.67,
+      "classified_guide_observation_records": 7,
+      "guide_observation_categories": {
+        "explicit_blank": 2,
+        "explicit_value": 1,
+        "same_as_identity": 0,
+        "not_mentioned": 4
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 2,
+        "explicit_value": 1,
+        "same_as_identity": 0,
+        "not_mentioned": 4
+      }
+    },
+    {
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "regional_cohorts": [
+        "Europe"
+      ],
+      "universities": 164,
+      "classified_manual_universities": 55,
+      "Android_onboarding_universities": 151,
+      "eligible_manual_including_holds_universities": 55,
+      "eligible_manual_and_onboarding": 49,
+      "eligible_manual_without_onboarding": 6,
+      "onboarding_without_any_eligible_manual": 102,
+      "manual_and_onboarding": 49,
+      "manual_only": 6,
+      "onboarding_only": 102,
+      "classified_manual_or_onboarding_union": 157,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 157,
+      "without_verified_eligible_route": 7,
+      "coverage_percent": 95.73,
+      "classified_guide_observation_records": 65,
+      "guide_observation_categories": {
+        "explicit_blank": 31,
+        "explicit_value": 12,
+        "same_as_identity": 8,
+        "not_mentioned": 14
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 31,
+        "explicit_value": 12,
+        "same_as_identity": 7,
+        "not_mentioned": 13
+      }
+    },
+    {
+      "country": "United States",
+      "country_code": "US",
+      "regional_cohorts": [
+        "North America (CA/US/MX)"
+      ],
+      "universities": 1704,
+      "classified_manual_universities": 588,
+      "Android_onboarding_universities": 245,
+      "eligible_manual_including_holds_universities": 603,
+      "eligible_manual_and_onboarding": 44,
+      "eligible_manual_without_onboarding": 559,
+      "onboarding_without_any_eligible_manual": 201,
+      "manual_and_onboarding": 40,
+      "manual_only": 548,
+      "onboarding_only": 205,
+      "classified_manual_or_onboarding_union": 793,
+      "eligible_identity_unclassified_only": 11,
+      "inclusive_union": 804,
+      "without_verified_eligible_route": 900,
+      "coverage_percent": 47.18,
+      "classified_guide_observation_records": 683,
+      "guide_observation_categories": {
+        "explicit_blank": 371,
+        "explicit_value": 32,
+        "same_as_identity": 54,
+        "not_mentioned": 226
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 337,
+        "explicit_value": 30,
+        "same_as_identity": 50,
+        "not_mentioned": 202
+      }
+    },
+    {
+      "country": "Uruguay",
+      "country_code": "UY",
+      "regional_cohorts": [
+        "South America (7 countries)"
+      ],
+      "universities": 15,
+      "classified_manual_universities": 1,
+      "Android_onboarding_universities": 1,
+      "eligible_manual_including_holds_universities": 1,
+      "eligible_manual_and_onboarding": 1,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 1,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 1,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 1,
+      "without_verified_eligible_route": 14,
+      "coverage_percent": 6.67,
+      "classified_guide_observation_records": 2,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 1,
+        "same_as_identity": 0,
+        "not_mentioned": 1
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 1,
+        "same_as_identity": 0,
+        "not_mentioned": 1
+      }
+    },
+    {
+      "country": "Uzbekistan",
+      "country_code": "UZ",
+      "regional_cohorts": [
+        "Asia"
+      ],
+      "universities": 77,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 77,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Vietnam",
+      "country_code": "VN",
+      "regional_cohorts": [
+        "Asia"
+      ],
+      "universities": 78,
+      "classified_manual_universities": 4,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 4,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 4,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 4,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 4,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 4,
+      "without_verified_eligible_route": 74,
+      "coverage_percent": 5.13,
+      "classified_guide_observation_records": 5,
+      "guide_observation_categories": {
+        "explicit_blank": 3,
+        "explicit_value": 0,
+        "same_as_identity": 1,
+        "not_mentioned": 1
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 3,
+        "explicit_value": 0,
+        "same_as_identity": 1,
+        "not_mentioned": 1
+      }
+    },
+    {
+      "country": "Yemen",
+      "country_code": "YE",
+      "regional_cohorts": [
+        "Asia"
+      ],
+      "universities": 45,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 45,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    },
+    {
+      "country": "Zambia",
+      "country_code": "ZM",
+      "regional_cohorts": [
+        "Africa"
+      ],
+      "universities": 52,
+      "classified_manual_universities": 3,
+      "Android_onboarding_universities": 13,
+      "eligible_manual_including_holds_universities": 3,
+      "eligible_manual_and_onboarding": 3,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 10,
+      "manual_and_onboarding": 3,
+      "manual_only": 0,
+      "onboarding_only": 10,
+      "classified_manual_or_onboarding_union": 13,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 13,
+      "without_verified_eligible_route": 39,
+      "coverage_percent": 25.0,
+      "classified_guide_observation_records": 3,
+      "guide_observation_categories": {
+        "explicit_blank": 1,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 2
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 1,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 2
+      }
+    },
+    {
+      "country": "Zimbabwe",
+      "country_code": "ZW",
+      "regional_cohorts": [
+        "Africa"
+      ],
+      "universities": 18,
+      "classified_manual_universities": 0,
+      "Android_onboarding_universities": 0,
+      "eligible_manual_including_holds_universities": 0,
+      "eligible_manual_and_onboarding": 0,
+      "eligible_manual_without_onboarding": 0,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 0,
+      "manual_only": 0,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 0,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 0,
+      "without_verified_eligible_route": 18,
+      "coverage_percent": 0.0,
+      "classified_guide_observation_records": 0,
+      "guide_observation_categories": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 0,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 0
+      }
+    }
+  ]
+}

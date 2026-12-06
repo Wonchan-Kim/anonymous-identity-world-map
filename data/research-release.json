@@ -1,0 +1,19 @@
+{
+  "release": "2026-12-06",
+  "countries": 157,
+  "roster_institutions": 13067,
+  "eligible_union": 3593,
+  "classified_guide_records": 2682,
+  "easyroam_included_institutions": 67,
+  "easyroam_reconciliation_holds": 1,
+  "sources_are_saved_research": true,
+  "profile_assets_sha256": {
+    "securew2/data/cat_country_percentages.csv": "294a545d7552f2fc6d324ccaf7f0ea2f51a02292c7effc2eb72206806c8e27ec",
+    "securew2/data/geteduroam_country_percentages.csv": "521163c544589adf3d25d5d517d5c209cd61ecce65a854dfd4926169bde4b289",
+    "securew2/data/securew2.js": "0275e2811679f2f9bd0c09e55fb82656ffa9f0b5e1ef4bc55b03345b02fbd9ed",
+    "securew2/data/securew2.json": "7d598b8050b4fd3af0905efc1cea9de78fdca396a4b5041eef8acb18c8bc87bf",
+    "securew2/data/securew2_country_assignments.csv": "a0b0cc961fde3f5d79bb964c8aa1780895c1dfc6319065cd8493a4323746f241",
+    "securew2/data/securew2_eap_scopes_2026-09-11.csv": "fde1eeb7e54397f539bcec00325248605fefa0fd9e713aa6337774456dc3afe1",
+    "securew2/data/securew2_reviewed_2026-09-11.csv": "68b10a61802f5f94bb7efe6dd593fa73dfa3b4c20635fbc9ed85d6d48916bd32"
+  }
+}
