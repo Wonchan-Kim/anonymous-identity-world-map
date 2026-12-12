@@ -1,12 +1,33 @@
 {
-  "release": "2026-12-06",
+  "release": "2026-12-12",
   "countries": 157,
   "roster_institutions": 13067,
-  "eligible_union": 3594,
-  "classified_guide_records": 2682,
+  "eligible_union": 3700,
+  "classified_guide_records": 2763,
   "easyroam_included_institutions": 68,
   "easyroam_reconciliation_holds": 0,
   "sources_are_saved_research": true,
+  "follow_up": {
+    "institutions": 2299,
+    "eligible_union": 41,
+    "portal_mentioned": 99,
+    "document_login_required": 39,
+    "source_review": {
+      "schools": 365,
+      "countries": 68,
+      "verified": 260,
+      "partial": 103,
+      "blocked": 2,
+      "visual_pdf_pages": 8566,
+      "separate_images": 1290,
+      "rendered_pdf_documents": 137,
+      "schools_with_visual_material": 254,
+      "new_official_manual": 0,
+      "new_official_app_profile": 0,
+      "new_captive_portal": 0,
+      "new_login_required": 1
+    }
+  },
   "profile_assets_sha256": {
     "securew2/data/cat_country_percentages.csv": "294a545d7552f2fc6d324ccaf7f0ea2f51a02292c7effc2eb72206806c8e27ec",
     "securew2/data/geteduroam_country_percentages.csv": "521163c544589adf3d25d5d517d5c209cd61ecce65a854dfd4926169bde4b289",

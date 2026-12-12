@@ -3,12 +3,18 @@
 Interactive country-level visualization of anonymous-identity guidance for
 eduroam and institution-operated school Wi-Fi networks.
 
-The 6 December 2026 release integrates the saved research for 157 country and
-territory cohorts: 13,067 canonical frozen-roster institutions, 2,140 with
-classified manual evidence, 2,107 with Android onboarding evidence, and 3,594
-with any eligible route including manual classification holds. The counts
-overlap. The 2,682 classified guide observations are not unique universities or
-PDFs. This is a saved research cohort, not a current worldwide census.
+The 12 December 2026 release covers 13,067 institutions in 157 country and
+territory cohorts. We identified eligible Android routes at 3,700 institutions
+(28.32%). We classified 2,763 guide observations across 2,211 institutions.
+The 2,228 institutions with Android onboarding overlap with the manual sample.
+Coverage includes eligible guides awaiting identity classification.
+
+[Search the final 365-school review](research/recheck-365/) (한국어).
+The team checked the selected materials at 260 institutions, obtained partial
+evidence at 103 and could not retrieve original sources at two. The review
+identified one restricted document and no additional eligible Android routes.
+The public page contains editorial notes and selected source links. Captures,
+internal files and raw worksheets remain outside this release.
 
 Both sites link to [`research/`](research/) for global and country counts.
 The profile site at [`securew2/`](securew2/) retains its CAT, geteduroam and
