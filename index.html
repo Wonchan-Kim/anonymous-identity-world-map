@@ -10,9 +10,9 @@
 </head>
 <body>
 <section id="global-review-update" style="margin:0 0 .8rem;font:14px/1.5 system-ui">
-  <strong>Global research · 12 Dec 2026</strong> — 157 cohorts · 13,067 institutions · 3,700 with an eligible route (28.32%).
+  <strong>Global research · 14 Dec 2026</strong> — 157 cohorts · 13,067 institutions · 3,700 with an eligible route (28.32%).
   <span>2,211 classified manual · 2,228 Android onboarding · 2,763 classified guide records. Counts overlap.</span><br>
-  <a href="research/">Global results &amp; country counts</a> · <a href="research/recheck-365/">365-school review (한국어)</a> · <a href="securew2/">CAT / geteduroam / SecureW2 profiles</a> · <a href="securew2/#easyroam">easyroam · 68 included institutions · no pending holds</a>
+  <a href="research/">Global results &amp; country counts</a> · <a href="research/recheck-365/">365-school review (한국어)</a> · <a href="research/africa-134/">Africa review · 134 schools (한국어)</a> · <a href="securew2/">CAT / geteduroam / SecureW2 profiles</a> · <a href="securew2/#easyroam">easyroam · 68 included institutions · no pending holds</a>
 </section>
 <iframe sandbox="allow-scripts" referrerpolicy="no-referrer" title="University Wi-Fi Anonymous Identity Globe" srcdoc="&lt;!doctype html&gt;
 &lt;html lang=&quot;en&quot;&gt;
@@ -971,7 +971,7 @@ html&gt;body{padding:0}&lt;/style&gt;
 
   &lt;dialog class=&quot;card about-dialog&quot; id=&quot;about-data&quot; aria-labelledby=&quot;about-title&quot;&gt;
     &lt;div class=&quot;dialog-header&quot;&gt;&lt;h3 id=&quot;about-title&quot;&gt;About this data&lt;/h3&gt;&lt;button class=&quot;btn btn-ghost&quot; type=&quot;button&quot; onclick=&quot;this.closest(&#x27;dialog&#x27;).close()&quot;&gt;Close&lt;/button&gt;&lt;/div&gt;
-    &lt;h4&gt;Saved research, integrated 12 December 2026&lt;/h4&gt;
+    &lt;h4&gt;Saved research, integrated 14 December 2026&lt;/h4&gt;
     &lt;p&gt;157 country/territory cohorts; 13,067 canonical frozen-roster institutions. This is the saved research scope, not a current world census. Original review dates vary. Oceania has no comparable manual-roster cohort in this integration; its profile observations remain on the profile site.&lt;/p&gt;
     &lt;h4&gt;Four guide categories&lt;/h4&gt;
     &lt;p&gt;Explicit blank: the inspected guide explicitly prescribes a blank field. Explicit value: it supplies a distinct value or rule. Same as Identity: it explicitly reuses the normal Identity value. Not mentioned: an inspected eligible EAP guide gives no value instruction; a field shown without an instruction is included here. Missing guides, access errors, credential gates and classification holds never become Not mentioned.&lt;/p&gt;
@@ -1436,8 +1436,8 @@ html&gt;body{padding:0}&lt;/style&gt;
       credentialRequired: 0, credentialInAnonymousIdentity: 0, securew2Profiles: 0,
       anonymousShare: row.profileTotal ? row.explicitValue / row.profileTotal : 0,
       reviewComplete: true, identityUnit: &quot;guide records&quot;, taxonomy: &quot;current-four-category&quot;,
-      reviewedOn: &quot;2026-12-12&quot;,
-      methodNote: &quot;Saved research integrated 12 December 2026; original review dates vary. The pie counts classified Android EAP guide observations for this network, not universities or distinct PDFs. Coverage uses unique frozen-roster institutions. Not mentioned requires an inspected, eligible guide; absent, inaccessible and unclassified sources are excluded. Android onboarding, identity holds and the combined coverage cards are countrywide across both networks and must not be added to either pie. Combined guides can appear in both network views. easyroam is an onboarding subset, not a manual identity or XML result. Public-guide evidence is not a participation census or a runtime transmission test.&quot;
+      reviewedOn: &quot;2026-12-14&quot;,
+      methodNote: &quot;Saved research integrated 14 December 2026; original review dates vary. The pie counts classified Android EAP guide observations for this network, not universities or distinct PDFs. Coverage uses unique frozen-roster institutions. Not mentioned requires an inspected, eligible guide; absent, inaccessible and unclassified sources are excluded. Android onboarding, identity holds and the combined coverage cards are countrywide across both networks and must not be added to either pie. Combined guides can appear in both network views. easyroam is an onboarding subset, not a manual identity or XML result. Public-guide evidence is not a participation census or a runtime transmission test.&quot;
     });
   }
   // END GENERATED GLOBAL RESEARCH DATA
@@ -1651,7 +1651,7 @@ html&gt;body{padding:0}&lt;/style&gt;
   }
 
   function tooltipText(row) {
-    const review = `${row.total} frozen-roster institutions · integrated 12 Dec 2026`;
+    const review = `${row.total} frozen-roster institutions · integrated 14 Dec 2026`;
     return `${row.country}\n${modeInfo[activeMode].label}\nExplicit value share: ${rateLabel(row)}\n${review}`;
   }
 
@@ -1919,7 +1919,7 @@ html&gt;body{padding:0}&lt;/style&gt;
     root.querySelector(&quot;#dialog-country-name&quot;).textContent = row.country;
     const status = root.querySelector(&quot;#dialog-status&quot;);
     status.classList.toggle(&quot;in-progress&quot;, !row.reviewComplete);
-    status.textContent = `Saved evidence · integrated 12 Dec 2026 · ${row.total} frozen-roster institutions`;
+    status.textContent = `Saved evidence · integrated 14 Dec 2026 · ${row.total} frozen-roster institutions`;
 
     drawPie(row);
     root.querySelector(&quot;#country-method-note&quot;).textContent = row.methodNote || &quot;The pie includes only institutions with a valid public guide. Missing, inaccessible, or inconclusive guides are reported separately.&quot;;

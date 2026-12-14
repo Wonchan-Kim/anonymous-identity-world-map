@@ -24,11 +24,11 @@ assert.equal(countries.reduce((n, c) => n + c.Android_onboarding_universities, 0
 assert.equal(countries.reduce((n, c) => n + c.without_verified_eligible_route, 0), 9367);
 assert.equal(countries.reduce((n, c) => n + c.classified_guide_observation_records, 0), 2763);
 assert.equal(summary.global_university_counts.inclusive_union, 3700);
-assert.equal(release.release, '2026-12-12');
+assert.equal(release.release, '2026-12-14');
 assert.equal(summary.compiled_on, release.release);
 assert.deepEqual(summary.follow_up, release.follow_up);
 assert.equal(summary.follow_up.document_login_required, 39);
-assert.equal(summary.follow_up.portal_mentioned, 99);
+assert.equal(summary.follow_up.portal_mentioned, 100);
 assert.equal(summary.follow_up.eligible_union, 41);
 assert.deepEqual(summary.classified_guide_observations.categories.map(x=>x.guide_observation_records), [1100,190,177,1296]);
 for (const [mode, guides, institutions] of [['eduroam',1404,1304],['schoolWifi',1367,1252]]) {
@@ -39,7 +39,7 @@ const review=read('research/recheck-365/index.html');
 const records=JSON.parse(review.split('id="data">')[1].split('</script>')[0]);
 assert.equal(new Set(records.map(r=>r.k)).size,365);
 assert.equal(records.length,365);
-for(const [status,n] of Object.entries({verified:260,partial:103,blocked:2})) {
+for(const [status,n] of Object.entries({verified:293,partial:72,blocked:0})) {
   assert.equal(records.filter(r=>r.s===status).length,n);
 }
 assert.equal(records.reduce((n,r)=>n+r.p,0),8566);
@@ -49,8 +49,48 @@ assert.equal(records.filter(r=>r.t.includes('문서 로그인 필요')).length,1
 assert(records.every(r=>r.u.every(u=>['http:','https:'].includes(new URL(u).protocol))));
 assert(!review.includes('research_work/') && !review.includes('/Users/'));
 assert.equal(spawnSync(process.execPath,['--check'],{input:review.split('<script>')[1].split('</script>')[0]}).status,0);
+assert.equal(records.filter(r=>r.f).length,105);
+assert.equal(records.filter(r=>r.portal).length,1);
+assert.equal(records.filter(r=>r.login).length,1);
+assert.equal(records.filter(r=>r.fp+r.fm>0).length,73);
+assert.equal(records.reduce((n,r)=>n+r.fp,0),3249);
+assert.equal(records.reduce((n,r)=>n+r.fm,0),583);
+const africa = json('data/africa-review-summary.json');
+const africaPage = read('research/africa-134/index.html');
+const selection = JSON.parse(africaPage.split('id="data">')[1].split('</script>')[0]);
+assert.equal(africa.reviewDate, release.release);
+assert.equal(africa.countries.length,52);
+assert.equal(africa.countries.reduce((s,c)=>s+c.union,0),202);
+assert.equal(africa.counts.manual_and_profile_overlap,33);
+assert.equal(africa.counts.universities_in_analysis_denominator,1331);
+assert.equal(africa.coveragePercent,15.18);
+assert.equal(africa.countries.reduce((s,c)=>s+c.followUp.institutions,0),134);
+assert.equal(new Set(selection.map(r=>r.k)).size,134);
+assert.equal(new Set(selection.map(r=>r.c)).size,34);
+assert.equal(selection.filter(r=>records.some(a=>a.f && a.k===r.k)).length,17);
+assert.equal(selection.reduce((s,r)=>s+r.p,0),280);
+assert.equal(selection.reduce((s,r)=>s+r.m,0),236);
+assert.equal(release.follow_up.source_review.verified,293);
+assert.equal(release.follow_up.source_review.partial,72);
+assert.equal(release.follow_up.source_review.blocked,0);
+for (const [s,n] of Object.entries({read:21,partial:67,missing:46})) {
+  assert.equal(africa.followUp[s],n);
+  assert.equal(selection.filter(r=>r.s===s).length,n);
+}
+for (const content of [review,africaPage]){
+  assert(!/@@|\/Users\/|research_work\/|local_evidence|\"queries\"|\/var\/folders\/|\"read_urls\"|turn\d+(?:view|search)\d+/.test(content));
+  assert.equal(spawnSync(process.execPath,['--check'],{input:content.split('<script>')[1].split('</script>')[0]}).status,0);
+}
+for(const row of [...selection,...records]){
+  if (row.s!=='missing') assert(row.u.length>0);
+  for (const u of row.u){
+    const url = new URL(u);
+    assert(['https:','http:'].includes(url.protocol) && !url.username && !url.password);
+    assert(![...url.searchParams.keys()].some(k=>/^(auth|token|state|key|access_token|signature|session|password|api_key|user|nonce|redirect)$/i.test(k)));
+  }
+}
 for(const html of [outer,read('research/index.html'),read('securew2/index.html')]) {
-  assert(html.includes('recheck-365/'));
+  assert(html.includes('recheck-365/') && html.includes('africa-134/'));
   assert(html.includes('3,700') && html.includes('28.32%'));
   assert(!html.includes('3,594') && !html.includes('27.50%'));
 }

@@ -3,18 +3,25 @@
 Interactive country-level visualization of anonymous-identity guidance for
 eduroam and institution-operated school Wi-Fi networks.
 
-The 12 December 2026 release covers 13,067 institutions in 157 country and
+The 14 December 2026 release covers 13,067 institutions in 157 country and
 territory cohorts. We identified eligible Android routes at 3,700 institutions
 (28.32%). We classified 2,763 guide observations across 2,211 institutions.
 The 2,228 institutions with Android onboarding overlap with the manual sample.
 Coverage includes eligible guides awaiting identity classification.
 
-[Search the final 365-school review](research/recheck-365/) (한국어).
-The team checked the selected materials at 260 institutions, obtained partial
-evidence at 103 and could not retrieve original sources at two. The review
-identified one restricted document and no additional eligible Android routes.
-The public page contains editorial notes and selected source links. Captures,
-internal files and raw worksheets remain outside this release.
+[Search the 365-school review](research/recheck-365/) (한국어).
+After checking 105 institutions again, the team verified the selected material at
+293 institutions and obtained partial evidence at 72. One additional web sign-in
+brought the portal count in the 2,299-institution follow-up to 100. Restricted
+documents remain a separate count of 39.
+
+[Browse the Africa review](research/africa-134/) (한국어).
+This selection of 134 institutions overlaps the group of 105 at 17 schools.
+The team checked selected material at 21, obtained partial evidence at 67 and
+could not verify relevant source text at 46. Neither follow-up added an eligible
+Android route. The [African country summary](data/africa-review-summary.json)
+now reflects the 202 covered institutions already included in the global totals.
+Only selected editorial notes and public citations are included.
 
 Both sites link to [`research/`](research/) for global and country counts.
 The profile site at [`securew2/`](securew2/) retains its CAT, geteduroam and
