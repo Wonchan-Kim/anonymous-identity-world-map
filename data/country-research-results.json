@@ -1,5 +1,5 @@
 {
-  "compiled_on": "2026-12-14",
+  "compiled_on": "2026-12-16",
   "countries": [
     {
       "country": "Afghanistan",
@@ -34,6 +34,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 95,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -69,6 +76,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 35,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -104,6 +118,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 93,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -139,6 +160,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 1,
+        "with_guide": 1,
+        "eduroam": 1,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -174,6 +202,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 20,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -209,6 +244,13 @@
         "explicit_value": 1,
         "same_as_identity": 0,
         "not_mentioned": 3
+      },
+      "public_guides": {
+        "institutions": 126,
+        "with_guide": 8,
+        "eduroam": 4,
+        "campus": 5,
+        "both_networks": 1
       }
     },
     {
@@ -245,6 +287,55 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 1
+      },
+      "public_guides": {
+        "institutions": 39,
+        "with_guide": 2,
+        "eduroam": 1,
+        "campus": 1,
+        "both_networks": 0
+      }
+    },
+    {
+      "country": "Australia",
+      "country_code": "AU",
+      "regional_cohorts": [
+        "Oceania"
+      ],
+      "universities": 40,
+      "classified_manual_universities": 24,
+      "Android_onboarding_universities": 10,
+      "eligible_manual_including_holds_universities": 26,
+      "eligible_manual_and_onboarding": 7,
+      "eligible_manual_without_onboarding": 19,
+      "onboarding_without_any_eligible_manual": 3,
+      "manual_and_onboarding": 7,
+      "manual_only": 17,
+      "onboarding_only": 3,
+      "classified_manual_or_onboarding_union": 27,
+      "eligible_identity_unclassified_only": 2,
+      "inclusive_union": 29,
+      "without_verified_eligible_route": 11,
+      "coverage_percent": 72.5,
+      "classified_guide_observation_records": 29,
+      "guide_observation_categories": {
+        "explicit_blank": 13,
+        "explicit_value": 1,
+        "same_as_identity": 2,
+        "not_mentioned": 13
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 9,
+        "explicit_value": 1,
+        "same_as_identity": 2,
+        "not_mentioned": 13
+      },
+      "public_guides": {
+        "institutions": 40,
+        "with_guide": 40,
+        "eduroam": 37,
+        "campus": 23,
+        "both_networks": 20
       }
     },
     {
@@ -280,6 +371,13 @@
         "explicit_value": 3,
         "same_as_identity": 1,
         "not_mentioned": 12
+      },
+      "public_guides": {
+        "institutions": 73,
+        "with_guide": 36,
+        "eduroam": 35,
+        "campus": 6,
+        "both_networks": 5
       }
     },
     {
@@ -316,6 +414,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 39,
+        "with_guide": 1,
+        "eduroam": 1,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -351,6 +456,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 11,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -386,6 +498,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 3
+      },
+      "public_guides": {
+        "institutions": 160,
+        "with_guide": 5,
+        "eduroam": 3,
+        "campus": 2,
+        "both_networks": 0
       }
     },
     {
@@ -421,6 +540,13 @@
         "explicit_value": 1,
         "same_as_identity": 1,
         "not_mentioned": 5
+      },
+      "public_guides": {
+        "institutions": 63,
+        "with_guide": 26,
+        "eduroam": 24,
+        "campus": 10,
+        "both_networks": 8
       }
     },
     {
@@ -456,6 +582,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 24,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -491,6 +624,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 2,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -526,6 +666,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 2
+      },
+      "public_guides": {
+        "institutions": 40,
+        "with_guide": 3,
+        "eduroam": 3,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -561,6 +708,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 15,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -596,6 +750,13 @@
         "explicit_value": 0,
         "same_as_identity": 1,
         "not_mentioned": 30
+      },
+      "public_guides": {
+        "institutions": 203,
+        "with_guide": 83,
+        "eduroam": 59,
+        "campus": 37,
+        "both_networks": 13
       }
     },
     {
@@ -631,6 +792,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 4,
+        "with_guide": 1,
+        "eduroam": 0,
+        "campus": 1,
+        "both_networks": 0
       }
     },
     {
@@ -666,6 +834,13 @@
         "explicit_value": 1,
         "same_as_identity": 0,
         "not_mentioned": 5
+      },
+      "public_guides": {
+        "institutions": 47,
+        "with_guide": 7,
+        "eduroam": 7,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -701,6 +876,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 16,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -736,6 +918,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 20,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -771,6 +960,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 49,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -806,6 +1002,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 16,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -841,6 +1044,13 @@
         "explicit_value": 1,
         "same_as_identity": 0,
         "not_mentioned": 5
+      },
+      "public_guides": {
+        "institutions": 101,
+        "with_guide": 19,
+        "eduroam": 9,
+        "campus": 15,
+        "both_networks": 5
       }
     },
     {
@@ -876,6 +1086,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 9,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -911,6 +1128,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 1,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -946,6 +1170,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 9,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -981,6 +1212,13 @@
         "explicit_value": 0,
         "same_as_identity": 2,
         "not_mentioned": 7
+      },
+      "public_guides": {
+        "institutions": 55,
+        "with_guide": 15,
+        "eduroam": 13,
+        "campus": 2,
+        "both_networks": 0
       }
     },
     {
@@ -1016,6 +1254,13 @@
         "explicit_value": 0,
         "same_as_identity": 3,
         "not_mentioned": 109
+      },
+      "public_guides": {
+        "institutions": 933,
+        "with_guide": 198,
+        "eduroam": 121,
+        "campus": 108,
+        "both_networks": 31
       }
     },
     {
@@ -1051,6 +1296,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 3
+      },
+      "public_guides": {
+        "institutions": 207,
+        "with_guide": 9,
+        "eduroam": 2,
+        "campus": 7,
+        "both_networks": 0
       }
     },
     {
@@ -1086,6 +1338,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 68,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -1121,6 +1380,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 2
+      },
+      "public_guides": {
+        "institutions": 55,
+        "with_guide": 3,
+        "eduroam": 3,
+        "campus": 1,
+        "both_networks": 1
       }
     },
     {
@@ -1156,6 +1422,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 4
+      },
+      "public_guides": {
+        "institutions": 40,
+        "with_guide": 19,
+        "eduroam": 18,
+        "campus": 1,
+        "both_networks": 0
       }
     },
     {
@@ -1192,6 +1465,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 3
+      },
+      "public_guides": {
+        "institutions": 50,
+        "with_guide": 5,
+        "eduroam": 2,
+        "campus": 3,
+        "both_networks": 0
       }
     },
     {
@@ -1227,6 +1507,13 @@
         "explicit_value": 4,
         "same_as_identity": 2,
         "not_mentioned": 12
+      },
+      "public_guides": {
+        "institutions": 54,
+        "with_guide": 26,
+        "eduroam": 26,
+        "campus": 4,
+        "both_networks": 4
       }
     },
     {
@@ -1262,6 +1549,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 2
+      },
+      "public_guides": {
+        "institutions": 25,
+        "with_guide": 12,
+        "eduroam": 8,
+        "campus": 5,
+        "both_networks": 1
       }
     },
     {
@@ -1297,6 +1591,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 1,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -1332,6 +1633,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 8,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -1367,6 +1675,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 5
+      },
+      "public_guides": {
+        "institutions": 59,
+        "with_guide": 13,
+        "eduroam": 10,
+        "campus": 5,
+        "both_networks": 2
       }
     },
     {
@@ -1402,6 +1717,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 1
+      },
+      "public_guides": {
+        "institutions": 60,
+        "with_guide": 3,
+        "eduroam": 0,
+        "campus": 3,
+        "both_networks": 0
       }
     },
     {
@@ -1437,6 +1759,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 1,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -1472,6 +1801,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 7,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -1507,6 +1843,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 2
+      },
+      "public_guides": {
+        "institutions": 15,
+        "with_guide": 6,
+        "eduroam": 6,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -1542,6 +1885,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 7,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -1577,6 +1927,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 51,
+        "with_guide": 2,
+        "eduroam": 0,
+        "campus": 2,
+        "both_networks": 0
       }
     },
     {
@@ -1612,6 +1969,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 1,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -1647,6 +2011,13 @@
         "explicit_value": 1,
         "same_as_identity": 0,
         "not_mentioned": 8
+      },
+      "public_guides": {
+        "institutions": 35,
+        "with_guide": 28,
+        "eduroam": 27,
+        "campus": 3,
+        "both_networks": 2
       }
     },
     {
@@ -1682,6 +2053,13 @@
         "explicit_value": 12,
         "same_as_identity": 3,
         "not_mentioned": 8
+      },
+      "public_guides": {
+        "institutions": 230,
+        "with_guide": 79,
+        "eduroam": 77,
+        "campus": 5,
+        "both_networks": 3
       }
     },
     {
@@ -1717,6 +2095,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 23,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -1752,6 +2137,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 1
+      },
+      "public_guides": {
+        "institutions": 2,
+        "with_guide": 1,
+        "eduroam": 0,
+        "campus": 1,
+        "both_networks": 0
       }
     },
     {
@@ -1788,6 +2180,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 1
+      },
+      "public_guides": {
+        "institutions": 47,
+        "with_guide": 1,
+        "eduroam": 1,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -1823,6 +2222,13 @@
         "explicit_value": 37,
         "same_as_identity": 4,
         "not_mentioned": 38
+      },
+      "public_guides": {
+        "institutions": 353,
+        "with_guide": 170,
+        "eduroam": 154,
+        "campus": 22,
+        "both_networks": 6
       }
     },
     {
@@ -1858,6 +2264,13 @@
         "explicit_value": 0,
         "same_as_identity": 1,
         "not_mentioned": 1
+      },
+      "public_guides": {
+        "institutions": 68,
+        "with_guide": 8,
+        "eduroam": 6,
+        "campus": 3,
+        "both_networks": 1
       }
     },
     {
@@ -1893,6 +2306,13 @@
         "explicit_value": 3,
         "same_as_identity": 1,
         "not_mentioned": 6
+      },
+      "public_guides": {
+        "institutions": 26,
+        "with_guide": 19,
+        "eduroam": 18,
+        "campus": 3,
+        "both_networks": 2
       }
     },
     {
@@ -1928,6 +2348,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 1,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -1963,6 +2390,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 1,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -1998,6 +2432,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 10
+      },
+      "public_guides": {
+        "institutions": 14,
+        "with_guide": 13,
+        "eduroam": 11,
+        "campus": 10,
+        "both_networks": 8
       }
     },
     {
@@ -2033,6 +2474,13 @@
         "explicit_value": 1,
         "same_as_identity": 1,
         "not_mentioned": 9
+      },
+      "public_guides": {
+        "institutions": 41,
+        "with_guide": 19,
+        "eduroam": 17,
+        "campus": 5,
+        "both_networks": 3
       }
     },
     {
@@ -2068,6 +2516,13 @@
         "explicit_value": 0,
         "same_as_identity": 2,
         "not_mentioned": 1
+      },
+      "public_guides": {
+        "institutions": 7,
+        "with_guide": 4,
+        "eduroam": 4,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -2103,6 +2558,13 @@
         "explicit_value": 1,
         "same_as_identity": 3,
         "not_mentioned": 10
+      },
+      "public_guides": {
+        "institutions": 894,
+        "with_guide": 31,
+        "eduroam": 13,
+        "campus": 23,
+        "both_networks": 5
       }
     },
     {
@@ -2138,6 +2600,13 @@
         "explicit_value": 3,
         "same_as_identity": 3,
         "not_mentioned": 27
+      },
+      "public_guides": {
+        "institutions": 611,
+        "with_guide": 41,
+        "eduroam": 28,
+        "campus": 26,
+        "both_networks": 13
       }
     },
     {
@@ -2173,6 +2642,13 @@
         "explicit_value": 1,
         "same_as_identity": 0,
         "not_mentioned": 1
+      },
+      "public_guides": {
+        "institutions": 317,
+        "with_guide": 3,
+        "eduroam": 2,
+        "campus": 2,
+        "both_networks": 1
       }
     },
     {
@@ -2208,6 +2684,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 1
+      },
+      "public_guides": {
+        "institutions": 110,
+        "with_guide": 1,
+        "eduroam": 0,
+        "campus": 1,
+        "both_networks": 0
       }
     },
     {
@@ -2243,6 +2726,13 @@
         "explicit_value": 0,
         "same_as_identity": 1,
         "not_mentioned": 2
+      },
+      "public_guides": {
+        "institutions": 23,
+        "with_guide": 19,
+        "eduroam": 19,
+        "campus": 1,
+        "both_networks": 1
       }
     },
     {
@@ -2279,6 +2769,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 3
+      },
+      "public_guides": {
+        "institutions": 38,
+        "with_guide": 9,
+        "eduroam": 7,
+        "campus": 4,
+        "both_networks": 2
       }
     },
     {
@@ -2314,6 +2811,13 @@
         "explicit_value": 4,
         "same_as_identity": 4,
         "not_mentioned": 18
+      },
+      "public_guides": {
+        "institutions": 86,
+        "with_guide": 61,
+        "eduroam": 48,
+        "campus": 24,
+        "both_networks": 11
       }
     },
     {
@@ -2349,6 +2853,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 15,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -2384,6 +2895,13 @@
         "explicit_value": 7,
         "same_as_identity": 9,
         "not_mentioned": 83
+      },
+      "public_guides": {
+        "institutions": 779,
+        "with_guide": 228,
+        "eduroam": 119,
+        "campus": 171,
+        "both_networks": 62
       }
     },
     {
@@ -2419,6 +2937,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 2
+      },
+      "public_guides": {
+        "institutions": 30,
+        "with_guide": 2,
+        "eduroam": 0,
+        "campus": 2,
+        "both_networks": 0
       }
     },
     {
@@ -2455,6 +2980,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 1
+      },
+      "public_guides": {
+        "institutions": 103,
+        "with_guide": 1,
+        "eduroam": 0,
+        "campus": 1,
+        "both_networks": 0
       }
     },
     {
@@ -2490,6 +3022,13 @@
         "explicit_value": 0,
         "same_as_identity": 2,
         "not_mentioned": 2
+      },
+      "public_guides": {
+        "institutions": 69,
+        "with_guide": 7,
+        "eduroam": 7,
+        "campus": 2,
+        "both_networks": 2
       }
     },
     {
@@ -2525,6 +3064,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 7,
+        "with_guide": 7,
+        "eduroam": 7,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -2560,6 +3106,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 5,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -2596,6 +3149,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 69,
+        "with_guide": 1,
+        "eduroam": 1,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -2631,6 +3191,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 1,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -2666,6 +3233,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 4
+      },
+      "public_guides": {
+        "institutions": 21,
+        "with_guide": 7,
+        "eduroam": 6,
+        "campus": 2,
+        "both_networks": 1
       }
     },
     {
@@ -2701,6 +3275,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 5
+      },
+      "public_guides": {
+        "institutions": 35,
+        "with_guide": 6,
+        "eduroam": 4,
+        "campus": 4,
+        "both_networks": 2
       }
     },
     {
@@ -2736,6 +3317,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 2,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -2771,6 +3359,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 11,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -2806,6 +3401,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 1
+      },
+      "public_guides": {
+        "institutions": 45,
+        "with_guide": 1,
+        "eduroam": 0,
+        "campus": 1,
+        "both_networks": 0
       }
     },
     {
@@ -2841,6 +3443,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 1
+      },
+      "public_guides": {
+        "institutions": 2,
+        "with_guide": 1,
+        "eduroam": 0,
+        "campus": 1,
+        "both_networks": 0
       }
     },
     {
@@ -2876,6 +3485,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 6
+      },
+      "public_guides": {
+        "institutions": 30,
+        "with_guide": 12,
+        "eduroam": 10,
+        "campus": 3,
+        "both_networks": 1
       }
     },
     {
@@ -2911,6 +3527,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 1,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -2946,6 +3569,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 3
+      },
+      "public_guides": {
+        "institutions": 8,
+        "with_guide": 3,
+        "eduroam": 1,
+        "campus": 2,
+        "both_networks": 0
       }
     },
     {
@@ -2981,6 +3611,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 6,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -3016,6 +3653,13 @@
         "explicit_value": 1,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 20,
+        "with_guide": 1,
+        "eduroam": 1,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -3051,6 +3695,13 @@
         "explicit_value": 0,
         "same_as_identity": 3,
         "not_mentioned": 11
+      },
+      "public_guides": {
+        "institutions": 88,
+        "with_guide": 21,
+        "eduroam": 10,
+        "campus": 12,
+        "both_networks": 1
       }
     },
     {
@@ -3086,6 +3737,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 1,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -3121,6 +3779,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 10,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -3156,6 +3821,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 5,
+        "with_guide": 1,
+        "eduroam": 1,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -3191,6 +3863,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 4,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -3226,6 +3905,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 5,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -3261,6 +3947,13 @@
         "explicit_value": 0,
         "same_as_identity": 1,
         "not_mentioned": 7
+      },
+      "public_guides": {
+        "institutions": 540,
+        "with_guide": 15,
+        "eduroam": 3,
+        "campus": 12,
+        "both_networks": 0
       }
     },
     {
@@ -3296,6 +3989,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 17,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -3331,6 +4031,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 1
+      },
+      "public_guides": {
+        "institutions": 58,
+        "with_guide": 1,
+        "eduroam": 0,
+        "campus": 1,
+        "both_networks": 0
       }
     },
     {
@@ -3366,6 +4073,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 1
+      },
+      "public_guides": {
+        "institutions": 1,
+        "with_guide": 1,
+        "eduroam": 1,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -3401,6 +4115,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 10
+      },
+      "public_guides": {
+        "institutions": 37,
+        "with_guide": 13,
+        "eduroam": 0,
+        "campus": 13,
+        "both_networks": 0
       }
     },
     {
@@ -3436,6 +4157,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 11,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -3471,6 +4199,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 96,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -3506,6 +4241,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 3,
+        "with_guide": 1,
+        "eduroam": 0,
+        "campus": 1,
+        "both_networks": 0
       }
     },
     {
@@ -3541,6 +4283,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 2
+      },
+      "public_guides": {
+        "institutions": 9,
+        "with_guide": 3,
+        "eduroam": 2,
+        "campus": 2,
+        "both_networks": 1
       }
     },
     {
@@ -3576,6 +4325,55 @@
         "explicit_value": 2,
         "same_as_identity": 0,
         "not_mentioned": 5
+      },
+      "public_guides": {
+        "institutions": 55,
+        "with_guide": 38,
+        "eduroam": 38,
+        "campus": 1,
+        "both_networks": 1
+      }
+    },
+    {
+      "country": "New Zealand",
+      "country_code": "NZ",
+      "regional_cohorts": [
+        "Oceania"
+      ],
+      "universities": 8,
+      "classified_manual_universities": 4,
+      "Android_onboarding_universities": 2,
+      "eligible_manual_including_holds_universities": 4,
+      "eligible_manual_and_onboarding": 2,
+      "eligible_manual_without_onboarding": 2,
+      "onboarding_without_any_eligible_manual": 0,
+      "manual_and_onboarding": 2,
+      "manual_only": 2,
+      "onboarding_only": 0,
+      "classified_manual_or_onboarding_union": 4,
+      "eligible_identity_unclassified_only": 0,
+      "inclusive_union": 4,
+      "without_verified_eligible_route": 4,
+      "coverage_percent": 50.0,
+      "classified_guide_observation_records": 8,
+      "guide_observation_categories": {
+        "explicit_blank": 2,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 6
+      },
+      "university_categories_nonexclusive": {
+        "explicit_blank": 2,
+        "explicit_value": 0,
+        "same_as_identity": 0,
+        "not_mentioned": 4
+      },
+      "public_guides": {
+        "institutions": 8,
+        "with_guide": 8,
+        "eduroam": 7,
+        "campus": 5,
+        "both_networks": 4
       }
     },
     {
@@ -3611,6 +4409,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 3,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -3646,6 +4451,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 165,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -3681,6 +4493,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 25,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -3716,6 +4535,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 1
+      },
+      "public_guides": {
+        "institutions": 15,
+        "with_guide": 2,
+        "eduroam": 2,
+        "campus": 2,
+        "both_networks": 2
       }
     },
     {
@@ -3751,6 +4577,13 @@
         "explicit_value": 1,
         "same_as_identity": 0,
         "not_mentioned": 9
+      },
+      "public_guides": {
+        "institutions": 29,
+        "with_guide": 23,
+        "eduroam": 21,
+        "campus": 2,
+        "both_networks": 0
       }
     },
     {
@@ -3786,6 +4619,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 2
+      },
+      "public_guides": {
+        "institutions": 28,
+        "with_guide": 4,
+        "eduroam": 3,
+        "campus": 2,
+        "both_networks": 1
       }
     },
     {
@@ -3821,6 +4661,13 @@
         "explicit_value": 5,
         "same_as_identity": 1,
         "not_mentioned": 5
+      },
+      "public_guides": {
+        "institutions": 248,
+        "with_guide": 12,
+        "eduroam": 8,
+        "campus": 4,
+        "both_networks": 0
       }
     },
     {
@@ -3856,6 +4703,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 25,
+        "with_guide": 1,
+        "eduroam": 1,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -3891,6 +4745,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 1
+      },
+      "public_guides": {
+        "institutions": 118,
+        "with_guide": 2,
+        "eduroam": 0,
+        "campus": 2,
+        "both_networks": 0
       }
     },
     {
@@ -3926,6 +4787,13 @@
         "explicit_value": 1,
         "same_as_identity": 0,
         "not_mentioned": 2
+      },
+      "public_guides": {
+        "institutions": 234,
+        "with_guide": 3,
+        "eduroam": 3,
+        "campus": 1,
+        "both_networks": 1
       }
     },
     {
@@ -3961,6 +4829,13 @@
         "explicit_value": 5,
         "same_as_identity": 6,
         "not_mentioned": 30
+      },
+      "public_guides": {
+        "institutions": 129,
+        "with_guide": 61,
+        "eduroam": 52,
+        "campus": 13,
+        "both_networks": 4
       }
     },
     {
@@ -3996,6 +4871,13 @@
         "explicit_value": 2,
         "same_as_identity": 4,
         "not_mentioned": 28
+      },
+      "public_guides": {
+        "institutions": 82,
+        "with_guide": 36,
+        "eduroam": 34,
+        "campus": 3,
+        "both_networks": 1
       }
     },
     {
@@ -4031,6 +4913,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 3
+      },
+      "public_guides": {
+        "institutions": 13,
+        "with_guide": 5,
+        "eduroam": 5,
+        "campus": 1,
+        "both_networks": 1
       }
     },
     {
@@ -4066,6 +4955,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 1,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -4101,6 +4997,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 1,
+        "with_guide": 1,
+        "eduroam": 1,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -4136,6 +5039,13 @@
         "explicit_value": 2,
         "same_as_identity": 0,
         "not_mentioned": 6
+      },
+      "public_guides": {
+        "institutions": 72,
+        "with_guide": 12,
+        "eduroam": 10,
+        "campus": 2,
+        "both_networks": 0
       }
     },
     {
@@ -4171,6 +5081,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 1
+      },
+      "public_guides": {
+        "institutions": 19,
+        "with_guide": 1,
+        "eduroam": 0,
+        "campus": 1,
+        "both_networks": 0
       }
     },
     {
@@ -4206,6 +5123,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 6
+      },
+      "public_guides": {
+        "institutions": 63,
+        "with_guide": 6,
+        "eduroam": 1,
+        "campus": 6,
+        "both_networks": 1
       }
     },
     {
@@ -4241,6 +5165,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 28,
+        "with_guide": 1,
+        "eduroam": 1,
+        "campus": 1,
+        "both_networks": 1
       }
     },
     {
@@ -4276,6 +5207,13 @@
         "explicit_value": 3,
         "same_as_identity": 0,
         "not_mentioned": 2
+      },
+      "public_guides": {
+        "institutions": 15,
+        "with_guide": 5,
+        "eduroam": 5,
+        "campus": 1,
+        "both_networks": 1
       }
     },
     {
@@ -4311,6 +5249,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 1,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -4346,6 +5291,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 7,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -4381,6 +5333,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 3
+      },
+      "public_guides": {
+        "institutions": 8,
+        "with_guide": 6,
+        "eduroam": 4,
+        "campus": 5,
+        "both_networks": 3
       }
     },
     {
@@ -4416,6 +5375,13 @@
         "explicit_value": 0,
         "same_as_identity": 1,
         "not_mentioned": 9
+      },
+      "public_guides": {
+        "institutions": 31,
+        "with_guide": 17,
+        "eduroam": 15,
+        "campus": 4,
+        "both_networks": 2
       }
     },
     {
@@ -4451,6 +5417,13 @@
         "explicit_value": 1,
         "same_as_identity": 0,
         "not_mentioned": 2
+      },
+      "public_guides": {
+        "institutions": 29,
+        "with_guide": 4,
+        "eduroam": 4,
+        "campus": 1,
+        "both_networks": 1
       }
     },
     {
@@ -4486,6 +5459,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 54,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -4521,6 +5501,13 @@
         "explicit_value": 1,
         "same_as_identity": 1,
         "not_mentioned": 11
+      },
+      "public_guides": {
+        "institutions": 25,
+        "with_guide": 19,
+        "eduroam": 9,
+        "campus": 12,
+        "both_networks": 2
       }
     },
     {
@@ -4556,6 +5543,13 @@
         "explicit_value": 0,
         "same_as_identity": 1,
         "not_mentioned": 82
+      },
+      "public_guides": {
+        "institutions": 185,
+        "with_guide": 105,
+        "eduroam": 46,
+        "campus": 94,
+        "both_networks": 35
       }
     },
     {
@@ -4591,6 +5585,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 12,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -4626,6 +5627,13 @@
         "explicit_value": 13,
         "same_as_identity": 5,
         "not_mentioned": 10
+      },
+      "public_guides": {
+        "institutions": 76,
+        "with_guide": 51,
+        "eduroam": 49,
+        "campus": 7,
+        "both_networks": 5
       }
     },
     {
@@ -4661,6 +5669,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 4
+      },
+      "public_guides": {
+        "institutions": 20,
+        "with_guide": 5,
+        "eduroam": 1,
+        "campus": 4,
+        "both_networks": 0
       }
     },
     {
@@ -4696,6 +5711,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 52,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -4731,6 +5753,13 @@
         "explicit_value": 1,
         "same_as_identity": 1,
         "not_mentioned": 6
+      },
+      "public_guides": {
+        "institutions": 39,
+        "with_guide": 25,
+        "eduroam": 24,
+        "campus": 1,
+        "both_networks": 0
       }
     },
     {
@@ -4766,6 +5795,13 @@
         "explicit_value": 2,
         "same_as_identity": 2,
         "not_mentioned": 5
+      },
+      "public_guides": {
+        "institutions": 23,
+        "with_guide": 14,
+        "eduroam": 12,
+        "campus": 6,
+        "both_networks": 4
       }
     },
     {
@@ -4801,6 +5837,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 39,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -4836,6 +5879,13 @@
         "explicit_value": 1,
         "same_as_identity": 6,
         "not_mentioned": 45
+      },
+      "public_guides": {
+        "institutions": 132,
+        "with_guide": 76,
+        "eduroam": 48,
+        "campus": 44,
+        "both_networks": 16
       }
     },
     {
@@ -4872,6 +5922,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 26,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -4907,6 +5964,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 28,
+        "with_guide": 1,
+        "eduroam": 0,
+        "campus": 1,
+        "both_networks": 0
       }
     },
     {
@@ -4942,6 +6006,13 @@
         "explicit_value": 2,
         "same_as_identity": 10,
         "not_mentioned": 40
+      },
+      "public_guides": {
+        "institutions": 124,
+        "with_guide": 63,
+        "eduroam": 38,
+        "campus": 42,
+        "both_networks": 17
       }
     },
     {
@@ -4977,6 +6048,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 4,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -5012,6 +6090,13 @@
         "explicit_value": 1,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 7,
+        "with_guide": 2,
+        "eduroam": 1,
+        "campus": 1,
+        "both_networks": 0
       }
     },
     {
@@ -5047,6 +6132,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 68,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -5083,6 +6175,13 @@
         "explicit_value": 6,
         "same_as_identity": 18,
         "not_mentioned": 52
+      },
+      "public_guides": {
+        "institutions": 174,
+        "with_guide": 122,
+        "eduroam": 104,
+        "campus": 27,
+        "both_networks": 9
       }
     },
     {
@@ -5118,6 +6217,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 19,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -5153,6 +6259,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 1
+      },
+      "public_guides": {
+        "institutions": 43,
+        "with_guide": 9,
+        "eduroam": 9,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -5188,6 +6301,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 187,
+        "with_guide": 8,
+        "eduroam": 8,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -5223,6 +6343,13 @@
         "explicit_value": 1,
         "same_as_identity": 0,
         "not_mentioned": 5
+      },
+      "public_guides": {
+        "institutions": 54,
+        "with_guide": 9,
+        "eduroam": 2,
+        "campus": 7,
+        "both_networks": 0
       }
     },
     {
@@ -5258,6 +6385,13 @@
         "explicit_value": 12,
         "same_as_identity": 7,
         "not_mentioned": 13
+      },
+      "public_guides": {
+        "institutions": 164,
+        "with_guide": 86,
+        "eduroam": 82,
+        "campus": 5,
+        "both_networks": 1
       }
     },
     {
@@ -5293,6 +6427,13 @@
         "explicit_value": 30,
         "same_as_identity": 50,
         "not_mentioned": 204
+      },
+      "public_guides": {
+        "institutions": 1704,
+        "with_guide": 865,
+        "eduroam": 371,
+        "campus": 560,
+        "both_networks": 66
       }
     },
     {
@@ -5328,6 +6469,13 @@
         "explicit_value": 1,
         "same_as_identity": 0,
         "not_mentioned": 1
+      },
+      "public_guides": {
+        "institutions": 15,
+        "with_guide": 1,
+        "eduroam": 1,
+        "campus": 1,
+        "both_networks": 1
       }
     },
     {
@@ -5363,6 +6511,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 77,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -5398,6 +6553,13 @@
         "explicit_value": 0,
         "same_as_identity": 1,
         "not_mentioned": 1
+      },
+      "public_guides": {
+        "institutions": 78,
+        "with_guide": 4,
+        "eduroam": 0,
+        "campus": 4,
+        "both_networks": 0
       }
     },
     {
@@ -5433,6 +6595,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 45,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -5468,6 +6637,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 2
+      },
+      "public_guides": {
+        "institutions": 52,
+        "with_guide": 4,
+        "eduroam": 4,
+        "campus": 0,
+        "both_networks": 0
       }
     },
     {
@@ -5503,6 +6679,13 @@
         "explicit_value": 0,
         "same_as_identity": 0,
         "not_mentioned": 0
+      },
+      "public_guides": {
+        "institutions": 18,
+        "with_guide": 0,
+        "eduroam": 0,
+        "campus": 0,
+        "both_networks": 0
       }
     }
   ]

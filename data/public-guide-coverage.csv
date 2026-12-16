@@ -1,0 +1,160 @@
+﻿country_code,country,institutions,with_guide,eduroam,campus,both_networks
+AF,Afghanistan,95,0,0,0,0
+AL,Albania,35,0,0,0,0
+DZ,Algeria,93,0,0,0,0
+AD,Andorra,1,1,1,0,0
+AO,Angola,20,0,0,0,0
+AR,Argentina,126,8,4,5,1
+AM,Armenia,39,2,1,1,0
+AU,Australia,40,40,37,23,20
+AT,Austria,73,36,35,6,5
+AZ,Azerbaijan,39,1,1,0,0
+BH,Bahrain,11,0,0,0,0
+BD,Bangladesh,160,5,3,2,0
+BE,Belgium,63,26,24,10,8
+BJ,Benin,24,0,0,0,0
+BT,Bhutan,2,0,0,0,0
+BA,Bosnia and Herzegovina,40,3,3,0,0
+BW,Botswana,15,0,0,0,0
+BR,Brazil,203,83,59,37,13
+BN,Brunei,4,1,0,1,0
+BG,Bulgaria,47,7,7,0,0
+BF,Burkina Faso,16,0,0,0,0
+BI,Burundi,20,0,0,0,0
+KH,Cambodia,49,0,0,0,0
+CM,Cameroon,16,0,0,0,0
+CA,Canada,101,19,9,15,5
+CV,Cape Verde,9,0,0,0,0
+CF,Central African Republic,1,0,0,0,0
+TD,Chad,9,0,0,0,0
+CL,Chile,55,15,13,2,0
+CN,China,933,198,121,108,31
+CO,Colombia,207,9,2,7,0
+CD,Congo DR,68,0,0,0,0
+CR,Costa Rica,55,3,3,1,1
+HR,Croatia,40,19,18,1,0
+CY,Cyprus,50,5,2,3,0
+CZ,Czech Republic,54,26,26,4,4
+DK,Denmark,25,12,8,5,1
+DJ,Djibouti,1,0,0,0,0
+TL,East Timor,8,0,0,0,0
+EC,Ecuador,59,13,10,5,2
+EG,Egypt,60,3,0,3,0
+GQ,Equatorial Guinea,1,0,0,0,0
+ER,Eritrea,7,0,0,0,0
+EE,Estonia,15,6,6,0,0
+SZ,Eswatini,7,0,0,0,0
+ET,Ethiopia,51,2,0,2,0
+FO,Faroe Islands,1,0,0,0,0
+FI,Finland,35,28,27,3,2
+FR,France,230,79,77,5,3
+GA,Gabon,23,0,0,0,0
+GM,Gambia,2,1,0,1,0
+GE,Georgia,47,1,1,0,0
+DE,Germany,353,170,154,22,6
+GH,Ghana,68,8,6,3,1
+GR,Greece,26,19,18,3,2
+GL,Greenland,1,0,0,0,0
+GN,Guinea,1,0,0,0,0
+HK,Hong Kong,14,13,11,10,8
+HU,Hungary,41,19,17,5,3
+IS,Iceland,7,4,4,0,0
+IN,India,894,31,13,23,5
+ID,Indonesia,611,41,28,26,13
+IR,Iran,317,3,2,2,1
+IQ,Iraq,110,1,0,1,0
+IE,Ireland,23,19,19,1,1
+IL,Israel,38,9,7,4,2
+IT,Italy,86,61,48,24,11
+CI,Ivory Coast,15,0,0,0,0
+JP,Japan,779,228,119,171,62
+JO,Jordan,30,2,0,2,0
+KZ,Kazakhstan,103,1,0,1,0
+KE,Kenya,69,7,7,2,2
+XK,Kosovo,7,7,7,0,0
+KW,Kuwait,5,0,0,0,0
+KG,Kyrgyzstan,69,1,1,0,0
+LA,Laos,1,0,0,0,0
+LV,Latvia,21,7,6,2,1
+LB,Lebanon,35,6,4,4,2
+LS,Lesotho,2,0,0,0,0
+LR,Liberia,11,0,0,0,0
+LY,Libya,45,1,0,1,0
+LI,Liechtenstein,2,1,0,1,0
+LT,Lithuania,30,12,10,3,1
+LU,Luxembourg,1,0,0,0,0
+MO,Macau,8,3,1,2,0
+MG,Madagascar,6,0,0,0,0
+MW,Malawi,20,1,1,0,0
+MY,Malaysia,88,21,10,12,1
+MV,Maldives,1,0,0,0,0
+ML,Mali,10,0,0,0,0
+MT,Malta,5,1,1,0,0
+MR,Mauritania,4,0,0,0,0
+MU,Mauritius,5,0,0,0,0
+MX,Mexico,540,15,3,12,0
+MD,Moldova,17,0,0,0,0
+MN,Mongolia,58,1,0,1,0
+ME,Montenegro,1,1,1,0,0
+MA,Morocco,37,13,0,13,0
+MZ,Mozambique,11,0,0,0,0
+MM,Myanmar,96,0,0,0,0
+NA,Namibia,3,1,0,1,0
+NP,Nepal,9,3,2,2,1
+NL,Netherlands,55,38,38,1,1
+NZ,New Zealand,8,8,7,5,4
+NE,Niger,3,0,0,0,0
+NG,Nigeria,165,0,0,0,0
+KP,North Korea,25,0,0,0,0
+MK,North Macedonia,15,2,2,2,2
+NO,Norway,29,23,21,2,0
+OM,Oman,28,4,3,2,1
+PK,Pakistan,248,12,8,4,0
+PS,Palestinian Territory,25,1,1,0,0
+PE,Peru,118,2,0,2,0
+PH,Philippines,234,3,3,1,1
+PL,Poland,129,61,52,13,4
+PT,Portugal,82,36,34,3,1
+QA,Qatar,13,5,5,1,1
+CG,Republic of the Congo,1,0,0,0,0
+RE,Reunion,1,1,1,0,0
+RO,Romania,72,12,10,2,0
+RW,Rwanda,19,1,0,1,0
+SA,Saudi Arabia,63,6,1,6,1
+SN,Senegal,28,1,1,1,1
+RS,Serbia,15,5,5,1,1
+SC,Seychelles,1,0,0,0,0
+SL,Sierra Leone,7,0,0,0,0
+SG,Singapore,8,6,4,5,3
+SK,Slovakia,31,17,15,4,2
+SI,Slovenia,29,4,4,1,1
+SO,Somalia,54,0,0,0,0
+ZA,South Africa,25,19,9,12,2
+KR,South Korea,185,105,46,94,35
+SS,South Sudan,12,0,0,0,0
+ES,Spain,76,51,49,7,5
+LK,Sri Lanka,20,5,1,4,0
+SD,Sudan,52,0,0,0,0
+SE,Sweden,39,25,24,1,0
+CH,Switzerland,23,14,12,6,4
+SY,Syria,39,0,0,0,0
+TW,Taiwan,132,76,48,44,16
+TJ,Tajikistan,26,0,0,0,0
+TZ,Tanzania,28,1,0,1,0
+TH,Thailand,124,63,38,42,17
+TG,Togo,4,0,0,0,0
+TT,Trinidad and Tobago,7,2,1,1,0
+TN,Tunisia,68,0,0,0,0
+TR,Turkey,174,122,104,27,9
+TM,Turkmenistan,19,0,0,0,0
+UG,Uganda,43,9,9,0,0
+UA,Ukraine,187,8,8,0,0
+AE,United Arab Emirates,54,9,2,7,0
+GB,United Kingdom,164,86,82,5,1
+US,United States,1704,865,371,560,66
+UY,Uruguay,15,1,1,1,1
+UZ,Uzbekistan,77,0,0,0,0
+VN,Vietnam,78,4,0,4,0
+YE,Yemen,45,0,0,0,0
+ZM,Zambia,52,4,4,0,0
+ZW,Zimbabwe,18,0,0,0,0

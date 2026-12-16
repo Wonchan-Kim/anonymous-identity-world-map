@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Explore the December 2026 review of public eduroam and campus Wi-Fi guides at 40 Australian and eight New Zealand universities.">
+<title>Australia and New Zealand · University Wi-Fi guide review</title>
+<style>
+:root{--ink:#142d43;--muted:#516579;--line:#d7e1e8;--teal:#08675d;--accent:#97efda;--navy:#102f46;--blue:#165888}
+*{box-sizing:border-box}
+body{background:#f5f8fa;margin:0;color:var(--ink);font:16px/1.55 system-ui,-apple-system,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1170px;margin:auto;padding:0 26px 48px}
+nav,footer,.spread,.links,.filters,.tabs,.tools{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+nav,.spread{justify-content:space-between}
+nav{padding:20px 0}
+a{color:var(--blue);text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+nav a,.links a,footer a{font-size:14px;font-weight:550}
+nav a{text-decoration:none}
+nav a:hover{text-decoration:underline}
+nav .brand{color:var(--ink);font-weight:750;display:flex;align-items:center;gap:9px}
+nav svg{color:var(--teal)}
+.links{gap:18px}
+h1,h2,p,h3{margin:0}
+h1,h2,h3{line-height:1.16;letter-spacing:-.035em;text-wrap:balance}
+h1{font-size:clamp(33px,4.2vw,53px);max-width:19ch;margin:13px 0}
+h2{font-size:clamp(22px,3vw,29px)}
+h3{font-size:18px}
+header{background:var(--navy);color:white;border-radius:17px;padding:clamp(22px,3.2vw,42px);display:grid;grid-template-columns:1.25fr 1fr;gap:40px;align-items:center}
+header p{color:#deebf0;max-width:55ch}
+.eyebrow{font-size:12px;font-weight:750;letter-spacing:.09em;text-transform:uppercase;color:var(--teal)}
+header .eyebrow{color:var(--accent)}
+.meters{display:grid;gap:15px;align-content:center}
+.meters .spread{font-size:14px;gap:3px}
+.meters strong{font-size:19px}
+.track{background:#345468;border-radius:8px;margin-top:5px;overflow:hidden}
+.track span{display:block;background:var(--accent);height:9px;border-radius:8px}
+.tabs,.filters{gap:5px}
+.tabs{padding:4px;background:#e4ecf1;border-radius:11px}
+button,input,select{font:inherit;color:var(--ink);border-radius:8px;border:1px solid #c4d2dd;padding:9px 13px;background:white;max-width:100%;min-width:0}
+button,select,summary{cursor:pointer}
+button{font-size:14px;font-weight:600}
+button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:white}
+button:hover{border-color:var(--teal)}
+.tabs button:not([aria-pressed=true]){background:transparent;border-color:transparent}
+.tabs button:hover:not([aria-pressed=true]){background:#f5f8fa}
+:focus-visible{outline:3px solid #dc8516;outline-offset:2px}
+.scope{margin:19px 0}
+.subtle,small,footer{color:var(--muted);font-size:14px}
+.grid{display:grid;grid-template-columns:1.4fr 1fr;gap:18px}
+section,.note{background:white;border:1px solid var(--line);border-radius:14px;padding:clamp(17px,2.2vw,27px);margin-bottom:18px;min-width:0}
+section p,.note p{margin-top:11px}
+section>.eyebrow{margin:0 0 7px}
+.tablebox{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14px;margin:13px 0 8px}
+td,th{padding:10px 8px;border-bottom:1px solid #e2eaf0;text-align:right;white-space:nowrap}
+thead th{font-size:12px;font-weight:700;color:var(--muted)}
+th:first-child{text-align:left;padding-left:0}
+tbody th{font-weight:550}
+th:last-child,td:last-child{padding-right:0}
+.emphasis{background:#e8f6f2;color:var(--teal)}
+.emphasis th{padding-left:7px}
+.emphasis :last-child{padding-right:7px}
+.emphasis td,.emphasis th{font-weight:730}
+summary{color:var(--blue);font-size:14px;font-weight:630}
+details{margin-top:12px}
+details p{font-size:14px;color:var(--muted)}
+summary:hover{text-decoration:underline}
+.strip{display:flex;border-radius:7px;overflow:hidden;height:14px;margin:18px 0 13px}
+.key{display:grid;gap:8px;font-size:14px}
+.key .spread{justify-content:normal;gap:9px}
+.key strong{margin-left:auto}
+.dot{width:11px;height:11px;display:inline-block;border-radius:3px}
+.note{background:#eaf2f7;border:none;color:#284c66}
+.note p{font-size:14px}
+.tools{margin:17px 0 10px;gap:8px}
+input[type=search]{flex:auto;width:200px}
+.directory{margin-top:18px}
+.directory table{margin-top:6px}
+.directory th,.directory td{text-align:left;vertical-align:middle;padding:13px 8px;white-space:normal;overflow-wrap:anywhere}
+.directory th:first-child{width:42%;padding-left:0}
+.directory td{width:29%}
+.directory small{display:block;font-weight:400;font-size:12px;margin-top:3px}
+.badge{font-size:12px;font-weight:730;border-radius:4px;display:inline-block;min-width:30px;padding:2px 4px;text-align:center;background:#e8eef2;color:#365467;margin-inline-end:7px}
+.TP{background:#dff4ed;color:var(--teal)}.FP{background:#ffeddc;color:#8c410e}.FN{background:#e7ecff;color:#344e92}
+[hidden]{display:none!important}
+#downloads{scroll-margin-top:16px}
+footer{gap:10px 20px;padding-top:5px}
+@media(max-width:1000px){.grid{grid-template-columns:1fr}header{gap:24px}}
+@media(max-width:730px){main{padding:0 14px 28px}header{grid-template-columns:1fr;gap:20px}nav{padding:14px 0}.meters{gap:9px}.tabs{width:100%;gap:2px}.tabs button{flex:auto;padding:10px 6px;font-size:13px}.scope{gap:8px}th,td{padding:9px 5px}.tools input{flex-basis:100%}.filters{gap:4px;flex-wrap:wrap}.filters button{padding:9px 10px}select{font-size:14px}.directory table,.directory tbody,.directory tr,.directory th,.directory td{display:block;width:100%!important}.directory tr{border-top:1px solid var(--line);padding:11px 0}.directory tbody th,.directory td{border:none;padding:5px 0}.directory td:before{content:attr(data-net);display:inline-block;font-size:12px;font-weight:650;color:var(--muted);min-width:76px}.directory thead{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}}
+@media print{body{background:white;font-size:10pt}main{padding:0}nav,.tools,.filters,footer{display:none}section,header,.note{break-inside:avoid}section.directory{break-inside:auto}tr{break-inside:avoid}header{background:white;color:var(--ink);border:1px solid var(--line)}header p,header .eyebrow{color:var(--ink)}}
+</style>
+</head>
+<body>
+<main>
+<nav aria-label="Research">
+<a class="brand" href="../../"><svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20M4 6.4c5 2 11 2 16 0M4 17.6c5-2 11-2 16 0"/></svg>University Wi-Fi map</a>
+<div class="links"><a href="../">Global results</a><a href="#directory">Universities</a><a href="#downloads">Downloads</a></div>
+</nav>
+<header>
+<div>
+<div class="eyebrow">Oceania review · 16 December 2026</div>
+<h1>Wi-Fi guides in Australia and New Zealand</h1>
+<p>We found at least one public connection guide for all 48 universities on the June roster. Half had instructions for both networks.</p>
+</div>
+<div id="meters" class="meters" aria-live="polite">
+<div><div class="spread">eduroam <strong>44 / 48</strong></div><div class="track"><span style="width:91.67%"></span></div></div>
+<div><div class="spread">Campus Wi-Fi <strong>28 / 48</strong></div><div class="track"><span style="width:58.33%"></span></div></div>
+<div><div class="spread">Both networks <strong>24 / 48</strong></div><div class="track"><span style="width:50%"></span></div></div>
+</div>
+</header>
+<p id="loading" role="status"></p>
+<noscript>Enable JavaScript to filter the results, or download the tables below.</noscript>
+<div id="report" hidden>
+<div class="spread scope">
+<div class="tabs" role="group" aria-label="Filter the report by country">
+<button data-country="Oceania" aria-pressed="true">Both countries</button>
+<button data-country="AU" aria-pressed="false">Australia</button>
+<button data-country="NZ" aria-pressed="false">New Zealand</button>
+</div>
+<span class="subtle" id="scope" aria-live="polite"></span>
+</div>
+<div class="grid">
+<section>
+<p class="eyebrow">Guide discovery</p>
+<h2>June compared with December</h2>
+<p class="subtle">We compared the June crawler output and the subsequent June review with our December search. A university counts once if either network had a guide. A pair counts one university on one network.</p>
+<div class="tablebox" tabindex="0" role="region" aria-label="June comparisons against December">
+<table>
+<thead><tr><th scope="col">Unit · June stage</th><th scope="col">TP</th><th scope="col">FP</th><th scope="col">FN</th><th scope="col">TN</th><th scope="col">FPR</th><th scope="col">Recall</th></tr></thead>
+<tbody id="rates"></tbody>
+</table>
+</div>
+<p class="subtle" id="explanation"></p>
+<details><summary>How to read the comparison</summary>
+<p>TP means both reviews found a guide. FP means only June found one, FN means only December did, and TN means neither did. December is the reference for this comparison. Eligibility changes and updated pages can affect the results.</p>
+<p>The false positive rate (FPR) is FP / (FP + TN). Recall is TP / (TP + FN). A dash marks an undefined rate. Every university had qualifying guidance in December, so university-level FPR has a zero denominator.</p>
+<p>Public instructions for members include account directions, joining steps and setup tools. A service listing, visitor-only advice, shared keys, open access or web sign-in alone did not qualify. A negative finding means we could not verify a qualifying public guide.</p>
+</details>
+</section>
+<section>
+<p class="eyebrow">Manual Android setup</p>
+<h2>Anonymous identity</h2>
+<p id="manual" class="subtle"></p>
+<div class="strip" id="strip" aria-hidden="true"></div>
+<div class="key" id="categories"></div>
+<p class="subtle" id="mix"></p>
+<details><summary>How we classified guidance</summary>
+<p>Only readable manual Android procedures enter the distribution. An empty field without directions counts as no instruction. Explicit blank includes an instruction that allows leaving it empty. A separate value differs from the account identity. The findings describe published instructions, without measuring device behaviour.</p>
+</details>
+</section>
+</div>
+<section class="note">
+<h3>What changes under a stricter definition?</h3>
+<p>Across both countries, excluding the 2009 Queensland University of Technology notice leaves 47 of 48 universities with guides. The notice qualifies because it tells members which account to use when travelling. Keeping the original roster also preserves two entries for the predecessor universities now covered by one Adelaide University guide.</p>
+<details><summary>Additional checks across both countries</summary>
+<p>Removing the seven universities with provisional June decisions changes the reviewed pair FPR from 8.33% (2/24) to 9.52% (2/21). Removing the four restricted pairs instead gives 10.00% (2/20). The 40 classified pairs represent 37 procedures on the global map. One Adelaide procedure covers both networks for two predecessor institutions.</p>
+<p>In the combined comparison with the earlier 100 institutions in Asia and Europe, the 148 roster entries yield 100 TP, 7 FP, 24 FN and 17 TN. The original sample accounts for all 24 reference negatives. Pooled university-level FPR is 29.17% and recall is 80.65%.</p>
+</details>
+</section>
+<section id="directory" class="directory">
+<div class="spread"><h2>University evidence</h2><span class="subtle" id="count" role="status"></span></div>
+<p class="subtle">Each link leads to a public source for the December decision. Some sources explain why an item was excluded. The filter matches either network and shows both decisions for context.</p>
+<p class="subtle"><b>TP</b> Both found a guide · <b>FP</b> June only · <b>FN</b> December only · <b>TN</b> Neither found a guide</p>
+<div class="tools">
+<input id="query" type="search" placeholder="Search universities" aria-label="Search university names">
+<select id="stage" aria-label="Choose June comparison"><option value="reviewed_cell">June review</option><option value="raw_cell">June crawler</option></select>
+<div class="filters" role="group" aria-label="Filter network outcomes">
+<button data-outcome="all" aria-pressed="true">All</button>
+<button data-outcome="TP" aria-pressed="false">TP</button>
+<button data-outcome="FP" aria-pressed="false">FP</button>
+<button data-outcome="FN" aria-pressed="false">FN</button>
+<button data-outcome="TN" aria-pressed="false">TN</button>
+</div>
+</div>
+<table aria-label="University evidence by network">
+<thead><tr><th scope="col">University</th><th scope="col">eduroam</th><th scope="col">Campus Wi-Fi</th></tr></thead>
+<tbody id="schools"></tbody>
+</table>
+<p id="empty" hidden>No universities matched. <button id="reset">Clear filters</button></p>
+</section>
+</div>
+<section id="downloads">
+<h2>Download the review</h2>
+<p class="subtle">All files cover both countries. The coverage file also includes the global public guide totals.</p>
+<p class="links">
+<a href="../../data/oceania-decisions.csv" download>Decisions CSV</a>
+<a href="../../data/oceania-rates.csv" download>Rates CSV</a>
+<a href="../../data/oceania-coverage.csv" download>Coverage CSV</a>
+<a href="../../data/oceania-android.csv" download>Android CSV</a>
+<a href="../../data/oceania-sensitivity.csv" download>Sensitivity CSV</a>
+<a href="../../data/oceania-pooled.csv" download>Pooled results CSV</a>
+<a href="../../data/oceania-review.json" download>Full JSON</a>
+</p>
+</section>
+<footer><a href="../">Global results</a><a href="../../">Guide map</a><a href="../../securew2/">Profile maps</a><a href="#">Back to top ↑</a></footer>
+</main>
+<script>
+'use strict';
+const $ = id => document.getElementById(id);
+const countryNames={AU:'Australia',NZ:'New Zealand',Oceania:'Both countries'};
+const labels={manual:'Manual Android',general:'General guide',installer:'App or profile',restricted:'Restricted',service_only:'Service only',excluded:'Excluded',not_found:'No guide found',access_error:'Access error'};
+const cells={TP:'True positive',FP:'False positive',FN:'False negative',TN:'True negative'};
+const colours=[
+  ['no_instruction','No instruction','#849aae'],
+  ['explicit_blank','Explicit blank','#1a6b94'],
+  ['same_identity','Same as identity','#895587'],
+  ['separate_value','Separate value','#118875']
+];
+function el(tag,text,cls){
+  const node=document.createElement(tag);
+  if(text!=null) node.textContent=text;
+  if(cls) node.className=cls;
+  return node;
+}
+function rate(n){return n==null||n==='NA'?'—':Number(n).toFixed(2)+'%'}
+function pressed(attribute,selected){
+  document.querySelectorAll('[data-'+attribute+']').forEach(btn=>btn.setAttribute('aria-pressed',String(btn.dataset[attribute]===selected)));
+}
+function source(r,stage){
+  const td=el('td');
+  td.dataset.net=r.network==='eduroam'?'eduroam':'Campus';
+  const result=r[stage];
+  const mark=el('span',result,'badge '+result);
+  mark.title=cells[result];
+  td.append(mark);
+  const label=labels[r.status]||'Unconfirmed';
+  if(/^https?:\/\//i.test(r.url)){
+    const link=el('a',label);
+    link.href=r.url;
+    link.target='_blank';
+    link.rel='noopener noreferrer';
+    link.setAttribute('aria-label',r.institution+' · '+td.dataset.net+' · '+label+' (opens in a new tab)');
+    td.append(link);
+  }else td.append(label);
+  return td;
+}
+function start(data){
+  if(data.decisions.length!==96) throw Error('Incomplete dataset');
+  let country='Oceania',outcome='all',universities=[];
+  function directory(){
+    const search=$('query').value.trim().toLowerCase(), stage=$('stage').value;
+    const shown=universities.filter(s=>s.institution.toLowerCase().includes(search)&&(outcome==='all'||s.eduroam[stage]===outcome||s.school_wifi[stage]===outcome));
+    $('schools').replaceChildren(...shown.map(s=>{
+      const tr=el('tr'),th=el('th',s.institution);
+      th.scope='row';
+      th.append(el('small',countryNames[s.country]+(s.eduroam.provisional||s.school_wifi.provisional?' · Provisional June evidence':'')));
+      tr.append(th,source(s.eduroam,stage),source(s.school_wifi,stage));
+      return tr;
+    }));
+    $('count').textContent=shown.length+' of '+universities.length+' universities';
+    $('empty').hidden=shown.length!==0;
+    pressed('outcome',outcome);
+  }
+  function render(){
+    pressed('country',country);
+    const rows=data.decisions.filter(r=>country==='Oceania'||r.country===country);
+    const grouped=new Map();
+    for(const r of rows){
+      if(!grouped.has(r.institution)) grouped.set(r.institution,{country:r.country,institution:r.institution});
+      grouped.get(r.institution)[r.network]=r;
+    }
+    universities=Array.from(grouped.values());
+    const total=universities.length;
+    const positive=rows.filter(x=>x.reference===1).length;
+    const ed=rows.filter(x=>x.network==='eduroam'&&x.reference===1).length;
+    const both=universities.filter(s=>s.eduroam.reference&&s.school_wifi.reference).length;
+    $('scope').textContent=total+' universities · '+positive+' of '+rows.length+' pairs with a guide';
+    const meters=$('meters');
+    meters.replaceChildren(el('span',countryNames[country],'eyebrow'));
+    for(const [title,n] of [['eduroam',ed],['Campus Wi-Fi',positive-ed],['Both networks',both]]){
+      const row=el('div'),head=el('div',title,'spread'),track=el('div',null,'track'),bar=el('span');
+      head.append(el('strong',n+' / '+total));
+      bar.style.width=100*n/total+'%';
+      track.append(bar);
+      row.append(head,track);
+      meters.append(row);
+    }
+    const matched=data.rates.filter(r=>r.group===country), body=$('rates');
+    body.replaceChildren();
+    for(const [scope,unit] of [['institution','University'],['eduroam','eduroam'],['campus','Campus'],['pairs','Pairs']]){
+      for(const stage of ['raw','reviewed']){
+        const r=matched.find(x=>x.scope===scope&&x.stage===stage);
+        const tr=el('tr'),th=el('th',unit+' · '+(stage==='raw'?'crawler':'review'));
+        th.scope='row';
+        tr.append(th);
+        for(const n of [r.TP,r.FP,r.FN,r.TN,rate(r.FPR_pct),rate(r.recall_pct)])tr.append(el('td',n));
+        if(scope==='pairs'&&stage==='reviewed'){
+          tr.className='emphasis';
+          $('explanation').textContent='For the reviewed pairs, the false positive rate was '+rate(r.FPR_pct)+' ('+r.FP+' of '+(r.FP+r.TN)+' December negatives). The false discovery rate was '+rate(r.FDR_pct)+' ('+r.FP+' of '+(r.TP+r.FP)+' June positives).';
+        }
+        body.append(tr);
+      }
+    }
+    const manual=rows.filter(x=>x.status==='manual');
+    const classified=manual.filter(x=>x.identity&&x.identity!=='unresolved');
+    const schools=new Set(classified.map(x=>x.institution)).size;
+    const unresolved=manual.length-classified.length;
+    $('manual').textContent='We classified '+classified.length+' of '+manual.length+' manual pairs, covering '+schools+' universities.'+(unresolved?' The remaining '+unresolved+' pairs had conflicting or conditional instructions.':'');
+    $('strip').replaceChildren();
+    $('categories').replaceChildren();
+    for(const [key,title,colour] of colours){
+      const n=classified.filter(r=>r.identity===key).length;
+      const segment=el('span'),line=el('div',null,'spread'),dot=el('span',null,'dot');
+      dot.style.background=segment.style.background=colour;
+      segment.style.width=100*n/classified.length+'%';
+      line.append(dot,title,el('strong',n));
+      $('strip').append(segment);
+      $('categories').append(line);
+    }
+    const general=rows.filter(x=>x.status==='general').length;
+    const installers=rows.filter(x=>x.status==='installer').length;
+    $('mix').textContent='Of the '+positive+' pairs with guides, '+general+' had general instructions'+(installers?' and '+installers+' had only app or profile instructions':'')+'. These do not enter the manual identity distribution.';
+    directory();
+  }
+  document.querySelectorAll('[data-country]').forEach(btn=>btn.onclick=()=>{country=btn.dataset.country;render()});
+  document.querySelectorAll('[data-outcome]').forEach(btn=>btn.onclick=()=>{outcome=btn.dataset.outcome;directory()});
+  $('query').oninput=directory;
+  $('stage').onchange=directory;
+  $('reset').onclick=()=>{outcome='all';$('query').value='';directory();$('query').focus()};
+  render();
+  $('loading').hidden=true;
+  $('report').hidden=false;
+}
+$('loading').textContent='Loading the research tables…';
+fetch('../../data/oceania-review.json')
+  .then(r=>{if(!r.ok)throw Error('No data');return r.json()})
+  .then(start)
+  .catch(()=>{$('loading').textContent='The interactive review could not load. Open this page on GitHub Pages or use the tables below.'});
+</script>
+</body>
+</html>

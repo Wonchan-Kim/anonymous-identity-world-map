@@ -3,11 +3,24 @@
 Interactive country-level visualization of anonymous-identity guidance for
 eduroam and institution-operated school Wi-Fi networks.
 
-The 14 December 2026 release covers 13,067 institutions in 157 country and
-territory cohorts. We identified eligible Android routes at 3,700 institutions
-(28.32%). We classified 2,763 guide observations across 2,211 institutions.
-The 2,228 institutions with Android onboarding overlap with the manual sample.
-Coverage includes eligible guides awaiting identity classification.
+The 16 December 2026 release covers 13,115 roster entries in 159 countries and
+territories. We found [public guide instructions](data/public-guide-coverage.csv)
+at 3,100 institutions (23.64%), including general instructions and installation
+guides. We independently tracked Android routes at 3,733 institutions (28.46%).
+The 2,239 institutions with classified manual instructions and 2,240 with
+Android onboarding overlap. Another 37 institutions had only a manual guide
+awaiting classification. The map covers 2,800 classified procedures.
+
+[Explore the Australia and New Zealand review](research/oceania/) or download
+the [96 decisions](data/oceania-decisions.csv) and [comparison rates](data/oceania-rates.csv).
+We compared both June stages with the December review. All 48 historical
+roster entries had public guidance for at least one network. The 40 classified
+university–network pairs correspond to 37 procedures because one set of Adelaide
+instructions covers two predecessor institutions on both networks.
+Across the 96 pairs the reviewed stage had 55 TP, 2 FP, 17 FN and 22 TN.
+The institution-level false positive rate has a zero denominator.
+[See the sensitivity checks](data/oceania-sensitivity.csv) and
+[pooled comparison](data/oceania-pooled.csv) for the expanded study.
 
 [Search the 365-school review](research/recheck-365/) (한국어).
 After checking 105 institutions again, the team verified the selected material at
@@ -40,7 +53,7 @@ local evidence paths and access credentials are not part of the release.
 To rebuild within the local USRA workspace, run
 `python3 tools/build_global_release.py [USRA-project-directory]` (the legacy
 `node tools/build_research_overrides.mjs` entry point forwards to it).
-Validate with `node tools/verify_site.mjs`. The builder reads reconciled saved
+Validate with `node tools/verify_site.mjs`. The builder requires the December ledgers, Appendix C country totals and the Oceania review CSVs in the USRA workspace. It reads reconciled saved
 inputs and does not run web searches or modify research source ledgers.
 
 The main visualization contains aggregated country-level values. The separate
