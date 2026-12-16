@@ -2,8 +2,7 @@
 from pathlib import Path
 from collections import Counter, defaultdict
 import hashlib
-from reconcile_release import reconcile, publish_review
-from africa_summary import write_africa_summary
+from reconcile_release import reconcile
 from oceania_release import integrate
 import html
 import json
@@ -30,9 +29,7 @@ def write_json(name, value):
 summary = read(BRIEF / 'summary.json')
 countries = read(BRIEF / 'country_results.json')['countries']
 assert read(BRIEF / 'validation.json')['valid']
-universities, observations, sample = reconcile(ROOT / 'research_work', summary, countries, CATS, BASE_DATE)
-publish_review(ROOT / 'research_work', REPO, sample)
-write_africa_summary(ROOT / 'research_work', REPO, countries, summary, sample[1], BASE_DATE)
+universities, observations = reconcile(ROOT / 'research_work', summary, countries, CATS, BASE_DATE)
 totals = integrate(ROOT, REPO, DATE, summary, countries, universities, observations, CATS)
 
 # Reconcile the dated effective ledger with the source-verified KHSB decision.
@@ -249,7 +246,7 @@ inner = inner.replace('label: "Explicit value", color: "var(--privacy-review)"',
 about = '''  <dialog class="card about-dialog" id="about-data" aria-labelledby="about-title">
     <div class="dialog-header"><h3 id="about-title">About this data</h3><button class="btn btn-ghost" type="button" onclick="this.closest('dialog').close()">Close</button></div>
     <h4>Saved research, integrated 16 December 2026</h4>
-    <p>The study covers 13,115 roster entries across 159 countries and territories, including Australia and New Zealand. We found public connection or installation guidance for 3,100 entries. The charts below use the subset with classified Android procedures.</p>
+    <p>The study covers 13,115 roster entries across 159 countries and territories. We found public connection or installation guidance for 3,100 entries. The charts below use the subset with classified Android procedures.</p>
     <h4>Four guide categories</h4>
     <p>Explicit blank: the inspected guide directs or explicitly permits a blank field. Explicit value: it supplies a distinct value or rule. Same as Identity: it explicitly reuses the normal Identity value. Not mentioned: an inspected eligible EAP guide gives no value instruction; a field shown without an instruction is included here. Missing guides, access errors, credential gates and classification holds never become Not mentioned.</p>
     <h4>Counts and overlap</h4>
@@ -266,7 +263,7 @@ updated_outer = outer[:frame.start(1)] + html.escape(inner, quote=True) + outer[
 banner = '''<section id="global-review-update" style="margin:0 0 .8rem;font:14px/1.5 system-ui">
   <strong>Global research · 16 Dec 2026</strong> — 159 countries and territories · 13,115 roster entries · 3,100 with public guides (23.64%).
   <span>3,733 with an eligible Android route (28.46%) · 2,239 with classified instructions · 2,800 classified procedures.</span><br>
-  <a href="research/oceania/">Australia &amp; New Zealand · 48 universities</a> · <a href="research/">Global results &amp; country counts</a> · <a href="research/recheck-365/">365-school review (한국어)</a> · <a href="research/africa-134/">Africa review · 134 schools (한국어)</a> · <a href="securew2/">CAT / geteduroam / SecureW2 profiles</a> · <a href="securew2/#easyroam">easyroam · 68 included institutions · no pending holds</a>
+  <a href="research/">Global results &amp; country counts</a> · <a href="securew2/">CAT / geteduroam / SecureW2 profiles</a> · <a href="securew2/#easyroam">easyroam · 68 included institutions · no pending holds</a>
 </section>'''
 updated_outer = re.sub(r'<p id="africa-review-update"[\s\S]*?</p>', lambda _: banner, updated_outer, count=1)
 updated_outer = re.sub(r'<section id="global-review-update"[\s\S]*?</section>', lambda _: banner, updated_outer, count=1)
@@ -276,7 +273,7 @@ guide_path.write_text(updated_outer)
 # is a separate adoption view and never receives a fabricated YES/NO result.
 profile_path = REPO / 'securew2/index.html'
 profile = profile_path.read_text()
-profile_banner = '''<p id="global-review-update" class="note" style="margin:0 24px 16px">Global guide research · 16 Dec 2026 · 159 countries and territories · 13,115 roster entries · 3,100 with public guides (23.64%). 3,733 with an eligible Android route (28.46%). <a href="../research/oceania/">Australia &amp; New Zealand</a> · <a href="../index.html">Guide map</a> · <a href="../research/">Global results &amp; country counts</a> · <a href="../research/recheck-365/">365-school review (한국어)</a> · <a href="../research/africa-134/">Africa review · 134 schools (한국어)</a> · <a href="#easyroam" onclick="setDataset('easyroam');return false">Separate easyroam adoption view</a>. Manual guides, onboarding institutions and the retained configuration snapshots below have different units.</p>'''
+profile_banner = '''<p id="global-review-update" class="note" style="margin:0 24px 16px">Global guide research · 16 Dec 2026 · 159 countries and territories · 13,115 roster entries · 3,100 with public guides (23.64%). 3,733 with an eligible Android route (28.46%). <a href="../index.html">Guide map</a> · <a href="../research/">Global results &amp; country counts</a> · <a href="#easyroam" onclick="setDataset('easyroam');return false">Separate easyroam adoption view</a>. Manual guides, onboarding institutions and the retained configuration snapshots below have different units.</p>'''
 profile = re.sub(r'<p id="(?:africa-review-update|global-review-update)"[\s\S]*?</p>', lambda _: profile_banner, profile, count=1)
 if 'id="btn-easyroam"' not in profile:
     profile = profile.replace('<button id="btn-securew2" onclick="setDataset(\'securew2\')">SecureW2</button>', '<button id="btn-securew2" onclick="setDataset(\'securew2\')">SecureW2</button>\n    <button id="btn-easyroam" onclick="setDataset(\'easyroam\')">easyroam · Germany</button>')
@@ -346,25 +343,20 @@ report = '''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta nam
 <nav><a href="../">Guide map</a><a href="../securew2/">Profile maps</a><a href="../securew2/#easyroam">Separate easyroam view</a></nav>
 <h1>Global Android Wi-Fi research results</h1><p class="muted">Updated 16 December 2026. The sample covers 159 countries and territories. Review dates vary by institution.</p>
 <div class="cards"><div class="card"><strong>13,115</strong>Roster entries<br><small>159 countries and territories</small></div><div class="card"><strong>3,100</strong>Public guides<br><small>23.64% · all platforms</small></div><div class="card"><strong>3,733</strong>Eligible Android route<br><small>28.46% · unique union</small></div><div class="card"><strong>2,239</strong>Classified manual institutions</div><div class="card"><strong>2,240</strong>Android onboarding institutions</div><div class="card"><strong>9,382</strong>No verified Android route<br><small>No claim that Wi-Fi is absent</small></div></div>
-<h2><a href="oceania/">Australia and New Zealand</a></h2>
-<p>We found public instructions at all 48 universities. Of the 96 university and network pairs, 44 had eduroam guides and 28 had campus guides. The <a href="oceania/">Oceania review</a> compares these findings with the June crawler and subsequent review. Forty classified pairs represent 37 distinct Android procedures because one Adelaide procedure covers both networks and both predecessor institutions.</p>
 <h2>Public guides and Android coverage</h2>
 <p>Public guides include manual steps, device-neutral connection instructions and app or profile setup. We found eduroam guides at 2,022 institutions, campus guides at 1,477 and both at 399. Android coverage also includes verified onboarding routes without published guides. These groups overlap. <a href="../data/public-guide-coverage.csv">Download guide counts by country (CSV)</a>.</p>
 <h2>Earlier follow-ups through 14 December</h2>
 <p>The China and global follow-ups added 106 institutions with an eligible route and 81 classified guide observations. Each institution counts once toward global coverage, even when it offers several ways to connect.</p>
 <p>Of the 2,299 institutions selected for follow-up, 41 had an eligible route. Reviewers also recorded 100 institutions with captive portal evidence and 39 with restricted documents. These groups can overlap.</p>
-<h2>Follow-up on public guides</h2>
-<p>Of 365 institutions, 105 needed additional checks. We found other official material for all 105 and resolved 33 cases. In total, we checked the selected material for 293 institutions and could verify only part of it for 72. One Thai university documented a web sign-in, bringing the portal count above to 100. No additional Android setup route qualified. <a href="recheck-365/">Search the 365 institutions (한국어)</a>.</p>
-<p>In Africa, we reviewed 134 institutions in 34 countries, including 17 from the group of 105. We checked the selected materials at 21, obtained partial evidence at 67 and could not verify relevant source text at 46. The review added no eligible routes. Across 52 African countries, 202 of 1,331 institutions have an eligible route (15.18%). The 57 manual and 178 onboarding institutions overlap at 33 schools. <a href="africa-134/">Browse the Africa review (한국어)</a> · <a href="../data/africa-review-summary.json">Africa summary JSON</a>.</p>
 <h2>How to read these counts</h2><p>2,288 institutions have an eligible manual Android guide and 2,240 have Android onboarding. The two groups share 795 institutions, giving 3,733 in total. For 37 institutions the only eligible route is a manual guide awaiting identity classification. They count toward coverage and stay outside the category charts.</p>
-<p>Of 2,800 classified observations, 1,115 direct or allow a blank field, 191 specify a separate value, 179 reuse Identity and 1,315 give no instruction. The units vary by region. Asia and Europe track procedure families, the Americas track network routes Africa retains institution-level records and Oceania counts distinct procedures. A guide covering both networks appears in both map views but counts once in this total. The review excludes captive portals, shared keys and other non-EAP connections.</p>
+<p>Of 2,800 classified observations, 1,115 direct or allow a blank field, 191 specify a separate value, 179 reuse Identity and 1,315 give no instruction. The units vary by region. Asia and Europe track procedure families, the Americas track network routes, Africa retains institution-level records and Oceania counts distinct procedures. A guide covering both networks appears in both map views but counts once in this total. The review excludes captive portals, shared keys and other non-EAP connections.</p>
 <h2>easyroam is separate</h2><p>Germany has <strong>68 easyroam institutions included in the effective onboarding cohort</strong>, already inside its 207 onboarding institutions and the global 2,240. All 68 saved adoption records are included. The KHSB Berlin hold was resolved on 6 December 2026 using the university original and its explicitly adopted DFN Android instructions. These are institution adoption records, not XML field-presence results or runtime identity tests. <a href="../securew2/#easyroam">Browse institutions and sources</a>.</p>
 <h2>Configuration snapshots</h2><p>The retained profile samples are separate: geteduroam 3,237 observations (1,264 field present, 1,973 missing); CAT 1,626 (622 present, 1,004 missing); SecureW2 160 (15 present, 145 missing). An explicit empty element counts as present. Missing does not prove real-identity transmission. Samples overlap and must not be summed as institutions.</p>
 <h2>Regional cohorts</h2><p class="muted">Regional rows retain overlaps. The global total removes 583 duplicated roster units across nine Asia/Europe countries and 143 identical guide-observation copies. Regional rows must not be added directly.</p>
 <div class="table-wrap"><table><thead><tr><th>Cohort</th><th>Roster</th><th>Classified manual</th><th>Onboarding</th><th>Eligible union</th><th>No eligible evidence</th></tr></thead><tbody>REGION_ROWS</tbody></table></div>
 <h2>Country and territory results</h2><label for="country-search">Find a country or territory</label><br><input id="country-search" type="search" placeholder="Search saved cohorts"><p id="country-count" class="muted" aria-live="polite">159 cohorts</p>
 <div class="table-wrap"><table><thead><tr><th>Country / territory</th><th>Roster</th><th>Public guides</th><th>Classified manual</th><th>Onboarding</th><th>Eligible union</th><th>No eligible evidence</th><th>Android coverage</th></tr></thead><tbody id="country-results">COUNTRY_ROWS</tbody></table></div>
-<h2>Scope and downloads</h2><p>The cohort is the saved project sampling frame, not every world university or a current census. The <a href="oceania/">Oceania supplement</a> includes both network reviews, public sources and comparison tables. Coverage records available evidence, not Wi-Fi availability or tested security.</p>
+<h2>Scope and downloads</h2><p>The cohort is the saved project sampling frame, not every world university or a current census. Coverage records available evidence, not Wi-Fi availability or tested security.</p>
 <p><a href="../data/global-research-summary.json">Global summary JSON</a> · <a href="../data/country-research-results.json">159 country results JSON</a> · <a href="../data/germany-easyroam.json">easyroam evidence JSON</a></p>
 <script>document.getElementById('country-search').addEventListener('input',event=>{let count=0;for(const row of document.querySelectorAll('#country-results tr')){row.hidden=!row.dataset.country.includes(event.target.value.toLocaleLowerCase().trim());if(!row.hidden)count++;}document.getElementById('country-count').textContent=count+' of 159 cohorts';});</script></body></html>
 '''.replace('REGION_ROWS', region_rows).replace('COUNTRY_ROWS', country_rows)
@@ -373,7 +365,7 @@ report = '''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta nam
 write_json('data/research-release.json', {
     'release': DATE, 'countries': len(countries), 'roster_institutions':len(universities),
     'eligible_union': totals['inclusive_union'], 'classified_guide_records': len(observations),
-    'public_guides':summary['public_guides'], 'oceania':'research/oceania/',
+    'public_guides':summary['public_guides'],
     'easyroam_included_institutions': 68, 'easyroam_reconciliation_holds': 0,
     'sources_are_saved_research': True, 'follow_up': summary['follow_up'],
     'profile_assets_sha256': {str(p.relative_to(REPO)): hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted((REPO / 'securew2/data').glob('*')) if p.is_file()},

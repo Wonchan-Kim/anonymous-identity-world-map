@@ -35,106 +35,41 @@ for (const [mode, guides, institutions] of [['eduroam',1426,1327],['schoolWifi',
   assert.equal(rows[mode].reduce((n,r)=>n+r.profileTotal,0),guides);
   assert.equal(rows[mode].reduce((n,r)=>n+r.guideFound,0),institutions);
 }
-const oz = json('data/oceania-review.json');
-assert.equal(oz.date,release.release);
-assert.equal(oz.decisions.length,96);
-assert.equal(new Set(oz.decisions.map(r=>[r.institution,r.network].join('|'))).size,96);
-assert.equal(oz.decisions.filter(r=>r.identity && r.identity!=='unresolved').length,40);
-assert.equal(oz.decisions.filter(r=>r.provisional).length,10);
-for(const row of oz.decisions){
-  const u=new URL(row.url);
-  assert(u.protocol==='https:' && !u.username && !u.password);
-  assert(![...u.searchParams.keys()].some(k=>/^(auth|token|state|key|access_token|signature|session|password|api_key|user|nonce|redirect)$/i.test(k)));
-}
-for(const record of oz.rates){
-  const chosen=oz.decisions.filter(x=>(record.group==='Oceania'||x.country===record.group)
-    && (record.scope==='pairs'||record.scope==='institution'||x.network===(record.scope==='campus'?'school_wifi':record.scope)));
-  let cases=chosen;
-  if(record.scope==='institution'){
-    cases=Array.from(new Set(chosen.map(x=>x.institution)),i=>{
-      const school=chosen.filter(x=>x.institution===i);
-      assert.equal(school.length,2);
-      return Object.fromEntries(['reference','reviewed','raw'].map(k=>[k,Math.max(...school.map(x=>x[k]))]));
-    });
-  }
-  const cells={TP:0,FP:0,FN:0,TN:0};
-  for(const x of cases) cells[x[record.stage] ? (x.reference?'TP':'FP') : (x.reference?'FN':'TN')]++;
-  for(const k of Object.keys(cells)) assert.equal(cells[k],record[k]);
-  assert.equal(cases.length,record.n);
-  assert.equal(record.FPR_pct,cells.FP+cells.TN?Number((100*cells.FP/(cells.FP+cells.TN)).toFixed(2)):null);
-}
 assert.deepEqual(summary.public_guides,release.public_guides);
 for(const [key,expected] of Object.entries({institutions:13115,with_guide:3100,eduroam:2022,campus:1477,both_networks:399})){
   assert.equal(countries.reduce((s,c)=>s+c.public_guides[key],0),expected);
   assert.equal(summary.public_guides[key],expected);
 }
-assert.equal(summary.oceania.classified_procedures,37);
-for(const [code,name,n] of [['AUS','Australia',40],['NZL','New Zealand',8]]){
+const region = name => summary.regions.find(r=>r.region===name);
+assert.equal(region('Oceania').universities,48);
+assert.equal(region('Oceania').inclusive_union,33);
+assert.equal(region('Africa').universities,1331);
+assert.equal(region('Africa').inclusive_union,202);
+assert.equal(region('Africa').manual_and_onboarding,33);
+assert.equal(region('Africa').coverage_percent,15.18);
+assert.equal(countries.filter(c=>c.regional_cohorts.includes('Africa')).length,52);
+assert.deepEqual(Object.keys(summary.follow_up).sort(),['document_login_required','eligible_union','institutions','portal_mentioned']);
+for(const [code,name,n,edu,campus,both] of [['AUS','Australia',40,37,23,20],['NZL','New Zealand',8,7,5,4]]){
+  const country=countryByName.get(name);
+  assert.deepEqual(country.public_guides,{institutions:n,with_guide:n,eduroam:edu,campus,both_networks:both});
   for(const [view,key] of [['eduroam','eduroam'],['schoolWifi','campus']]){
     const row=rows[view].find(r=>r.iso3===code);
     assert.equal(row.country,name);
     assert.equal(row.total,n);
-    assert.equal(row.publicGuideInstitutions,countryByName.get(name).public_guides[key]);
+    assert.equal(row.publicGuideInstitutions,country.public_guides[key]);
   }
 }
-const review=read('research/recheck-365/index.html');
-const records=JSON.parse(review.split('id="data">')[1].split('</script>')[0]);
-assert.equal(new Set(records.map(r=>r.k)).size,365);
-assert.equal(records.length,365);
-for(const [status,n] of Object.entries({verified:293,partial:72,blocked:0})) {
-  assert.equal(records.filter(r=>r.s===status).length,n);
-}
-assert.equal(records.reduce((n,r)=>n+r.p,0),8566);
-assert.equal(records.reduce((n,r)=>n+r.m,0),1290);
-assert.equal(records.filter(r=>r.p+r.m>0).length,254);
-assert.equal(records.filter(r=>r.t.includes('문서 로그인 필요')).length,1);
-assert(records.every(r=>r.u.every(u=>['http:','https:'].includes(new URL(u).protocol))));
-assert(!review.includes('research_work/') && !review.includes('/Users/'));
-assert.equal(spawnSync(process.execPath,['--check'],{input:review.split('<script>')[1].split('</script>')[0]}).status,0);
-assert.equal(records.filter(r=>r.f).length,105);
-assert.equal(records.filter(r=>r.portal).length,1);
-assert.equal(records.filter(r=>r.login).length,1);
-assert.equal(records.filter(r=>r.fp+r.fm>0).length,73);
-assert.equal(records.reduce((n,r)=>n+r.fp,0),3249);
-assert.equal(records.reduce((n,r)=>n+r.fm,0),583);
-const africa = json('data/africa-review-summary.json');
-const africaPage = read('research/africa-134/index.html');
-const selection = JSON.parse(africaPage.split('id="data">')[1].split('</script>')[0]);
-assert.equal(africa.reviewDate, '2026-12-14');
-assert.equal(africa.reviewDate,release.follow_up.africa_review.date);
-assert.equal(africa.countries.length,52);
-assert.equal(africa.countries.reduce((s,c)=>s+c.union,0),202);
-assert.equal(africa.counts.manual_and_profile_overlap,33);
-assert.equal(africa.counts.universities_in_analysis_denominator,1331);
-assert.equal(africa.coveragePercent,15.18);
-assert.equal(africa.countries.reduce((s,c)=>s+c.followUp.institutions,0),134);
-assert.equal(new Set(selection.map(r=>r.k)).size,134);
-assert.equal(new Set(selection.map(r=>r.c)).size,34);
-assert.equal(selection.filter(r=>records.some(a=>a.f && a.k===r.k)).length,17);
-assert.equal(selection.reduce((s,r)=>s+r.p,0),280);
-assert.equal(selection.reduce((s,r)=>s+r.m,0),236);
-assert.equal(release.follow_up.source_review.verified,293);
-assert.equal(release.follow_up.source_review.partial,72);
-assert.equal(release.follow_up.source_review.blocked,0);
-for (const [s,n] of Object.entries({read:21,partial:67,missing:46})) {
-  assert.equal(africa.followUp[s],n);
-  assert.equal(selection.filter(r=>r.s===s).length,n);
-}
-for (const content of [review,africaPage]){
-  assert(!/@@|\/Users\/|research_work\/|local_evidence|\"queries\"|\/var\/folders\/|\"read_urls\"|turn\d+(?:view|search)\d+/.test(content));
-  assert.equal(spawnSync(process.execPath,['--check'],{input:content.split('<script>')[1].split('</script>')[0]}).status,0);
-}
-for(const row of [...selection,...records]){
-  if (row.s!=='missing') assert(row.u.length>0);
-  for (const u of row.u){
-    const url = new URL(u);
-    assert(['https:','http:'].includes(url.protocol) && !url.username && !url.password);
-    assert(![...url.searchParams.keys()].some(k=>/^(auth|token|state|key|access_token|signature|session|password|api_key|user|nonce|redirect)$/i.test(k)));
-  }
-}
+assert.equal(countries.filter(c=>c.regional_cohorts.includes('Oceania')).reduce((s,c)=>s+c.classified_guide_observation_records,0),37);
+assert.deepEqual(fs.readdirSync(path.join(repo,'research')).filter(f=>!f.startsWith('.')),['index.html']);
+assert.deepEqual(fs.readdirSync(path.join(repo,'data')).filter(f=>!f.startsWith('.')).sort(),[
+  'country-research-results.json','germany-easyroam.js','germany-easyroam.json',
+  'global-research-summary.json','public-guide-coverage.csv','research-release.json'
+]);
+assert(!Object.hasOwn(summary, 'oceania') && !Object.hasOwn(release, 'oceania'));
 for(const html of [outer,read('research/index.html'),read('securew2/index.html')]) {
-  assert(html.includes('recheck-365/') && html.includes('africa-134/'));
-  assert(html.includes('3,733') && html.includes('28.46%') && html.includes('3,100') && html.includes('oceania/'));
+  assert(!/[\uac00-\ud7a3]/u.test(html));
+  assert(!/href="(?:\.\.\/)?research\/[^"#]+/.test(html));
+  assert(html.includes('3,733') && html.includes('28.46%') && html.includes('3,100'));
   assert(!html.includes('3,594') && !html.includes('27.50%'));
 }
 assert(!inner.includes('integrated 6 Dec 2026'));
@@ -192,7 +127,7 @@ for (const [name, expected] of Object.entries(release.profile_assets_sha256)) {
   const hash = crypto.createHash('sha256').update(fs.readFileSync(path.join(repo, name))).digest('hex');
   assert.equal(hash, expected, name);
 }
-for (const [name, text] of [['guide', inner], ['profile', profile], ['results', read('research/index.html')], ['oceania',read('research/oceania/index.html')]]) {
+for (const [name, text] of [['guide', inner], ['profile', profile], ['results', read('research/index.html')]]) {
   let scripts = 0;
   for (const match of text.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/g)) {
     if (!match[2].trim()) continue;

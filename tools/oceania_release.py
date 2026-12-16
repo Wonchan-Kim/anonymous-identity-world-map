@@ -1,10 +1,8 @@
 """Join the December guide audit and Oceania supplement without modifying archived inputs."""
 import csv
 import json
-import re
 from collections import Counter, defaultdict
-from pathlib import Path
-from reconcile_release import counts, csv_rows, public_link
+from reconcile_release import counts, csv_rows
 
 COUNTRIES = {'AU': 'Australia', 'NZ': 'New Zealand'}
 CATEGORIES = {'explicit_blank': 'explicit_blank', 'separate_value': 'explicit_value',
@@ -17,19 +15,6 @@ ONBOARDING = {
     'AU26': 'geteduroam', 'AU32': 'UNSW Android installer', 'AU33': 'Adelaide University Onboard',
     'NZ05': 'geteduroam', 'NZ06': 'geteduroam',
 }
-TABLES = {'rates':'rates', 'coverage':'coverage', 'sensitivity':'sensitivity',
-          'android':'android-and-other-decisions', 'pooled':'extended-comparison'}
-FIELDS = ('country','institution','network','status','identity','url','raw','reviewed',
-          'reference','provisional','raw_cell','reviewed_cell')
-
-def number(value):
-    if value == 'NA':
-        return None
-    if re.fullmatch(r'[0-9]+',value):
-        return int(value)
-    if re.fullmatch(r'[0-9]+\.[0-9]+', value):
-        return float(value)
-    return value
 
 def save_csv(path, rows):
     with path.open('w', encoding='utf-8-sig', newline='') as f:
@@ -39,35 +24,12 @@ def save_csv(path, rows):
             assert not any(isinstance(v,str) and v.startswith(('=', '+', '-', '@')) for v in r.values())
             w.writerow({k:'NA' if v is None else v for k,v in r.items()})
 
-def publish(workspace, destination, date):
-    path = workspace / 'output/overleaf/Oceania'
-    rows = csv_rows(path/'network-decisions.csv')
-    assert len(rows) == len({(r['id'],r['network']) for r in rows}) == 96
-    output = {'date':date, 'decisions':[]}
-    for r in rows:
-        assert r['country'] in COUNTRIES
-        assert r['network'] in ('eduroam','school_wifi')
-        assert int(r['reference']) == (r['status'] in ('manual','general','installer'))
-        for stage in ('raw','reviewed'):
-            assert r[stage+'_cell'] == (('TN','FN'),('FP','TP'))[int(r[stage])][int(r['reference'])]
-        item = {k:number(r[k]) for k in FIELDS}
-        # Prefer a public landing page over a keyed PDF URL or restricted link.
-        links = [r['url'],r['extra']]
-        if r['status']=='restricted':
-            links.reverse()
-        item['url'] = next((u for u in links if public_link(u) and u.startswith('https://')
-                            and 'service-now.com' not in u and 'auth_redirect' not in u), '')
-        assert item['url'] or not item['reference'], r['id']
-        output['decisions'].append(item)
-    for key, filename in TABLES.items():
-        output[key] = [{k:number(v) for k,v in row.items()} for row in csv_rows(path/(filename+'.csv'))]
-    for key in ('decisions', *TABLES):
-        save_csv(destination/('oceania-'+key+'.csv'), output[key])
-    (destination/'oceania-review.json').write_text(json.dumps(output,ensure_ascii=False,indent=2)+'\n')
-    return rows,output
-
 def integrate(root, repo, date, summary, countries, universities, observations, cats):
-    rows, export = publish(root, repo/'data', date)
+    # Only the country aggregates enter the map. Keep institution records local.
+    fields = ('id', 'country', 'institution', 'network', 'identity', 'status', 'url')
+    rows = [{k:r[k] for k in fields} for r in csv_rows(root/'output/overleaf/Oceania/network-decisions.csv')]
+    assert len(rows) == len({(r['id'], r['network']) for r in rows}) == 96
+    assert all(r['country'] in COUNTRIES and r['network'] in ('eduroam', 'school_wifi') for r in rows)
     assert len(countries)==157 and len(universities)==13067 and len(observations)==2763
     assert not any(r['country_code'] in COUNTRIES for r in countries)
     schools = defaultdict(list)
@@ -115,15 +77,10 @@ def integrate(root, repo, date, summary, countries, universities, observations, 
         categories=[dict(category=k,guide_observation_records=freq[k],observation_percent=round(100*freq[k]/len(observations),2),
             universities_nonexclusive=sum(k in u['identity_categories'] for u in universities)) for k in cats],
         universities_with_multiple_categories=sum(len(u['identity_categories'])>1 for u in universities))
-    summary['review_dates']['Oceania']='16 December 2026, matched to June decisions for 40 Australian and eight New Zealand universities'
+    summary['review_dates']['Oceania']='16 December 2026'
     summary['limitations'][0]='The sample includes 159 countries and territories. The roster preserves historical institutions.'
     summary['limitations'][4]=f"Coverage includes {summary['global_university_counts']['eligible_identity_unclassified_only']} institutions whose only eligible Android route awaits identity classification."
     summary['limitations'].append('Discovery counts public instructions across platforms. Android coverage also includes documented provisioning routes. The two totals overlap.')
-    summary['oceania']=dict(review_date=date,network_decisions=len(rows), classified_pairs=sum(r['identity'] in CATEGORIES for r in rows),
-        classified_procedures=len(procedures), guide_entry='research/oceania/', evidence='data/oceania-review.json',
-        shared_procedure='One Adelaide procedure covers both networks and both predecessor rosters.',
-        provisioning='Only institution-adopted Android workflows with supporting evidence count. Unspecified installers are excluded from Android totals.',
-        review_rates=[m for m in export['rates'] if m['group']=='Oceania'], pooled_rates=export['pooled'])
     # Broad guide discovery is a separate measure from the Android union.
     supplement=root/'tmp/fpr_review/replication/Appendix_C'
     prior={r['country_code']:r for r in csv_rows(supplement/'countries.csv')}
@@ -131,12 +88,16 @@ def integrate(root, repo, date, summary, countries, universities, observations, 
     for country in countries:
         code=country['country_code']
         if code in COUNTRIES:
-            src=next(r for r in export['coverage'] if r['sample']==code)
-            n,yes=src['roster_entries'],src['with_guide']
+            cohort = [r for r in rows if r['country']==code]
+            found = [r for r in cohort if r['status'] in ('manual', 'general', 'installer')]
+            eduroam = {r['id'] for r in found if r['network']=='eduroam'}
+            campus = {r['id'] for r in found if r['network']=='school_wifi'}
+            n, yes = len({r['id'] for r in cohort}), len(eduroam | campus)
+            e, w, b = len(eduroam), len(campus), len(eduroam & campus)
         else:
             src=prior[code]
             n,yes=int(src['universities']),int(src['guides'])
-        e,w,b=map(int,(src['eduroam'],src['campus'],src['both' if code in COUNTRIES else 'both_networks']))
+            e,w,b=map(int,(src['eduroam'],src['campus'],src['both_networks']))
         assert n==country['universities'] and e+w-b==yes and yes<=n
         detail=dict(institutions=n,with_guide=yes,eduroam=e,campus=w,both_networks=b)
         country['public_guides']=detail
