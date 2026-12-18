@@ -1,0 +1,15 @@
+﻿sample,label,eduroam,eduroam_n,campus,campus_n,ed_pct,ca_pct,gap,both,ed_only,ca_only,neither
+full,not_mentioned,633,1327,622,1266,47.70,49.13,-1.43,154,479,468,1140
+matched,not_mentioned,190,352,174,352,53.98,49.43,4.55,154,36,20,142
+full,explicit_blank,493,1327,577,1266,37.15,45.58,-8.43,120,373,457,1291
+matched,explicit_blank,134,352,162,352,38.07,46.02,-7.95,120,14,42,176
+full,explicit_value,144,1327,39,1266,10.85,3.08,7.77,11,133,28,2069
+matched,explicit_value,19,352,16,352,5.40,4.55,0.85,11,8,5,328
+full,same_as_identity,104,1327,70,1266,7.84,5.53,2.31,12,92,58,2079
+matched,same_as_identity,21,352,17,352,5.97,4.83,1.14,12,9,5,326
+full,multiple_options,17,1327,7,1266,1.28,0.55,0.73,1,16,6,2218
+matched,multiple_options,2,352,1,352,0.57,0.28,0.28,1,1,0,350
+full,free_choice,1,1327,1,1266,0.08,0.08,0.00,0,1,1,2239
+matched,free_choice,1,352,0,352,0.28,0.00,0.28,0,1,0,351
+full,no_account_name,156,1327,38,1266,11.76,3.00,8.75,11,145,27,2058
+matched,no_account_name,19,352,14,352,5.40,3.98,1.42,11,8,3,330

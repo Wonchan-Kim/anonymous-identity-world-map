@@ -1,0 +1,8 @@
+﻿label,procedures,total,pct,equal_weight_pct,change_pp
+not_mentioned,1295,2784,46.52,46.38,-0.13
+explicit_blank,1102,2784,39.58,39.67,0.09
+explicit_value,187,2784,6.72,6.74,0.03
+same_as_identity,176,2784,6.32,6.23,-0.09
+multiple_options,22,2784,0.79,0.91,0.12
+free_choice,2,2784,0.07,0.07,0.00
+no_account_name,198,2784,7.11,7.28,0.17

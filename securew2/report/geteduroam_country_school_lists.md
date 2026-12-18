@@ -732,8 +732,8 @@
 
 ## France
 
-- YES / outer identity exists: 109
-- NO / outer identity missing: 45
+- YES / outer identity exists: 110
+- NO / outer identity missing: 44
 
 ### YES: outer identity exists
 
@@ -809,6 +809,7 @@
 - Université Claude Bernard Lyon1
 - Université Côte d'Azur
 - Université Evry - Val d'Essonne
+- Université Gustave Eiffel
 - Université Le Havre
 - Université Paris 3 - Sorbonne Nouvelle
 - Université Paris Cité
@@ -876,7 +877,6 @@
 - Université Clermont Auvergne
 - Université Grenoble Alpes
 - Université Grenoble Alpes - Université Grenoble Alpes
-- Université Gustave Eiffel
 - Université Paris-Est Créteil Val de Marne (UPEC)
 - Université Paris-Est Créteil Val de Marne (UPEC) - Employees
 - Université Paris-Est Créteil Val de Marne (UPEC) - Students

@@ -1,42 +1,61 @@
-# University Wi-Fi Anonymous Identity Globe
+# University Wi-Fi and anonymous identity
 
-Interactive country-level visualization of anonymous-identity guidance for
-eduroam and institution-operated school Wi-Fi networks.
+[Guide map](https://wonchan-kim.github.io/anonymous-identity-world-map/) ·
+[Android profile maps](https://wonchan-kim.github.io/anonymous-identity-world-map/securew2/) ·
+[Results and downloads](https://wonchan-kim.github.io/anonymous-identity-world-map/research/)
+
+## Coverage
 
 The 17 December 2026 release covers 13,115 institutions in 159 countries and
-territories. We found [public guides](data/public-guide-coverage.csv) at
-3,105 institutions (23.68%). Of these, 2,022 had eduroam guides, 1,482 had
-campus Wi-Fi guides and 399 had both. At 383 institutions the most specific
-evidence was a general guide, including five with readable connection steps
-but incomplete screenshots. Two further mobile guides could not be retrieved.
-The total without a confirmed public guide is 10,010.
+territories. We found [public instructions for members](data/public-guide-coverage.csv)
+at 3,104 institutions (23.67%). Of these, 2,026 had eduroam guides, 1,477 had
+campus Wi-Fi guides and 399 had both. The most specific evidence was classified
+manual Android guidance at 2,241 institutions, manual steps with unresolved
+identity guidance at 21, general connection instructions at 397 and installer
+guides at 445.
 
-We verified an Android route at 3,726 institutions (28.41%). The 2,281
-institutions with manual Android procedures and the 2,240 with Android
-onboarding overlap at 795 institutions. We classified 2,800 manual procedures
-at 2,239 institutions. Another 42 institutions had verified procedures with
-unresolved identity guidance, including 12 that also had onboarding.
+Of the 10,011 institutions without a qualifying public guide, 1,710 had a
+documented connection method. In total, 4,814 institutions (36.71%) had a
+guide or a documented method. A search that found neither leaves service
+availability unknown. See the [regional results](data/coverage-by-region.csv)
+and [evidence categories](data/guide-dispositions.csv).
 
-Both sites link to [`research/`](research/) for global and country counts.
-The profile site at [`securew2/`](securew2/) retains its CAT, geteduroam and
-SecureW2 configuration snapshots and has a separate `#easyroam` adoption view.
-Germany has 68 easyroam institutions included in the current onboarding ledger.
-The KHSB Berlin hold was resolved on 6 December 2026 by rereading its own
-official easyroam adoption page and the explicitly linked DFN Android procedure.
-No easyroam reconciliation holds remain. These are adoption records, not XML field-presence or
-runtime transmission results. easyroam is already included in the onboarding
-totals and must not be added again.
+Android setup was documented at 3,713 institutions (28.31%). This counts
+2,262 with manual steps and 2,240 with app or profile onboarding, including
+789 with both. Public guides can cover any platform. Android onboarding can
+be documented even when public installation instructions are unavailable.
+These two measures overlap.
 
-Public aggregate exports live in `data/global-research-summary.json`,
-`data/country-research-results.json` and `data/germany-easyroam.json`. Raw captures,
-local evidence paths and access credentials are not part of the release.
+## Manual procedures and automated profiles
 
-To rebuild within the local USRA workspace, run
-`python3 tools/build_global_release.py [USRA-project-directory]` (the legacy
-`node tools/build_research_overrides.mjs` entry point forwards to it).
-Validate with `node tools/verify_site.mjs`. The builder requires the December and regional ledgers, the Oceania decisions and the local
-13,115-institution guide coverage table in the USRA workspace. It reads saved
-inputs and does not run web searches or modify research source ledgers.
+The [six primary instructions](data/manual-instructions.csv) describe what
+users are told to enter in the Anonymous identity field. We separately
+counted complete examples that omit the account name, including optional
+and fallback values. Such examples appeared in 198 of 2,784 manual
+procedures (7.11%) at 183 of 2,241 institutions (8.17%). Eleven procedures
+covered both networks and count once globally.
+
+The [network comparison](data/network-comparison.csv) measures the share
+of institutions with at least one such example. The difference between
+eduroam and campus Wi-Fi was 8.75 percentage points across the full groups
+and 1.42 points among the 352 institutions with both networks.
+
+The [profile comparison](data/outer-identity-formats.csv) counts stored
+values that omit the account name in each collection. We found 1,265 of
+3,237 geteduroam profiles (39.08%), 622 of 1,626 CAT profiles (38.25%)
+and 15 of 160 SecureW2 profiles (9.38%). The collections overlap. Neither
+a guide nor a stored value establishes what a device transmits.
+
+[German easyroam adoption](https://wonchan-kim.github.io/anonymous-identity-world-map/securew2/#easyroam)
+covers 68 institutions already counted under Android onboarding. These
+records document adoption only.
+
+## Rebuilding
+
+Run `python3 tools/build_global_release.py [USRA-project-directory]` in the
+local research workspace and validate with `node tools/verify_site.mjs`.
+The builder reads saved regional ledgers, onboarding decisions and the final
+study tables. Only aggregate study tables are exported to this site.
 
 The main visualization contains aggregated country-level values. The separate
 `china-review/` workbench publishes an allowlisted China research snapshot:

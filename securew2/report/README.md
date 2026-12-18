@@ -14,7 +14,7 @@ The main metric is the country-level percentage of profiles where the outer iden
 
 | Dataset | Countries | Profiles | YES: outer identity exists | NO: outer identity missing | Missing % |
 |---|---:|---:|---:|---:|---:|
-| geteduroam discovery verified-university subset | 66 | 3237 | 1264 | 1973 | 60.95% |
+| geteduroam discovery verified-university subset | 66 | 3237 | 1265 | 1972 | 60.92% |
 | CAT User API university-matched subset | 68 | 1626 | 622 | 1004 | 61.75% |
 
 ## Method
@@ -83,7 +83,7 @@ The CAT dataset uses Android `eap-config` profiles collected through the CAT Use
 | Bulgaria | BG | 12 | 8 | 4 | 33.33 | 66.67 |
 | Philippines | PH | 24 | 16 | 8 | 33.33 | 66.67 |
 | Greece | GR | 44 | 30 | 14 | 31.82 | 68.18 |
-| France | FR | 233 | 164 | 69 | 29.61 | 70.39 |
+| France | FR | 233 | 165 | 68 | 29.18 | 70.82 |
 | Canada | CA | 157 | 130 | 27 | 17.2 | 82.8 |
 | Germany | DE | 268 | 225 | 43 | 16.04 | 83.96 |
 | Finland | FI | 18 | 16 | 2 | 11.11 | 88.89 |

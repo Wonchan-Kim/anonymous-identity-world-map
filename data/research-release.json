@@ -2,24 +2,34 @@
   "release": "2026-12-17",
   "countries": 159,
   "roster_institutions": 13115,
-  "eligible_union": 3726,
-  "classified_guide_records": 2800,
+  "eligible_union": 3713,
+  "classified_guide_records": 2784,
   "public_guides": {
     "institutions": 13115,
-    "with_guide": 3105,
-    "eduroam": 2022,
-    "campus": 1482,
+    "with_guide": 3104,
+    "eduroam": 2026,
+    "campus": 1477,
     "both_networks": 399,
-    "coverage_percent": 23.68,
-    "without_guide": 10010,
+    "coverage_percent": 23.67,
+    "without_guide": 10011,
+    "method_only": 1710,
+    "guide_or_method": 4814,
     "primary_evidence": {
-      "classified_manual": 2239,
-      "manual_unclassified": 42,
-      "general": 383,
-      "installer": 441
+      "classified_manual": 2241,
+      "manual_unclassified": 21,
+      "general": 397,
+      "installer": 445
     },
     "unsuccessful_searches": 968,
-    "scope": "Manual, general and installer guidance across platforms. Each institution counts once across networks."
+    "scope": "Public member instructions across platforms. Institutions count once across networks."
+  },
+  "no_account_name": {
+    "procedures": 198,
+    "procedure_percent": 7.11,
+    "institutions": 183,
+    "institution_percent": 8.17,
+    "matched_institutions": 352,
+    "definition": "A complete example omitting the account name, including an optional or fallback value."
   },
   "easyroam_included_institutions": 68,
   "easyroam_reconciliation_holds": 0,
@@ -32,7 +42,7 @@
   },
   "profile_assets_sha256": {
     "securew2/data/cat_country_percentages.csv": "294a545d7552f2fc6d324ccaf7f0ea2f51a02292c7effc2eb72206806c8e27ec",
-    "securew2/data/geteduroam_country_percentages.csv": "521163c544589adf3d25d5d517d5c209cd61ecce65a854dfd4926169bde4b289",
+    "securew2/data/geteduroam_country_percentages.csv": "683715660549074cbbb8b1227e57563840a8470bcf9b75e68b6e40fd284e76ff",
     "securew2/data/securew2.js": "0275e2811679f2f9bd0c09e55fb82656ffa9f0b5e1ef4bc55b03345b02fbd9ed",
     "securew2/data/securew2.json": "7d598b8050b4fd3af0905efc1cea9de78fdca396a4b5041eef8acb18c8bc87bf",
     "securew2/data/securew2_country_assignments.csv": "a0b0cc961fde3f5d79bb964c8aa1780895c1dfc6319065cd8493a4323746f241",

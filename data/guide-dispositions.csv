@@ -1,0 +1,92 @@
+﻿region,category,institutions,no_guide,share_pct,sample,full_pct
+All,automated,848,10011,8.47,13115,6.47
+All,captive_portal,632,10011,6.31,13115,4.82
+All,other_excluded,230,10011,2.30,13115,1.75
+All,credentials_required,192,10011,1.92,13115,1.46
+All,guide,61,10011,0.61,13115,0.47
+All,candidate,1474,10011,14.72,13115,11.24
+All,service_only,905,10011,9.04,13115,6.90
+All,insufficient,1591,10011,15.89,13115,12.13
+All,other_material,2773,10011,27.70,13115,21.14
+All,no_source,968,10011,9.67,13115,7.38
+All,unspecified,337,10011,3.37,13115,2.57
+All,routes,1710,10011,17.08,13115,13.04
+All,total,10011,10011,100.00,13115,76.33
+Africa,automated,135,1258,10.73,1331,10.14
+Africa,captive_portal,17,1258,1.35,1331,1.28
+Africa,other_excluded,9,1258,0.72,1331,0.68
+Africa,credentials_required,1,1258,0.08,1331,0.08
+Africa,guide,1,1258,0.08,1331,0.08
+Africa,candidate,149,1258,11.84,1331,11.19
+Africa,service_only,199,1258,15.82,1331,14.95
+Africa,insufficient,156,1258,12.40,1331,11.72
+Africa,other_material,573,1258,45.55,1331,43.05
+Africa,no_source,18,1258,1.43,1331,1.35
+Africa,unspecified,0,1258,0.00,1331,0.00
+Africa,routes,161,1258,12.80,1331,12.10
+Africa,total,1258,1258,100.00,1331,94.52
+Asia,automated,134,5319,2.52,6320,2.12
+Asia,captive_portal,532,5319,10.00,6320,8.42
+Asia,other_excluded,51,5319,0.96,6320,0.81
+Asia,credentials_required,136,5319,2.56,6320,2.15
+Asia,guide,36,5319,0.68,6320,0.57
+Asia,candidate,1213,5319,22.81,6320,19.19
+Asia,service_only,362,5319,6.81,6320,5.73
+Asia,insufficient,1220,5319,22.94,6320,19.30
+Asia,other_material,1510,5319,28.39,6320,23.89
+Asia,no_source,14,5319,0.26,6320,0.22
+Asia,unspecified,111,5319,2.09,6320,1.76
+Asia,routes,717,5319,13.48,6320,11.34
+Asia,total,5319,5319,100.00,6320,84.16
+Europe,automated,406,1277,31.79,2225,18.25
+Europe,captive_portal,11,1277,0.86,2225,0.49
+Europe,other_excluded,10,1277,0.78,2225,0.45
+Europe,credentials_required,10,1277,0.78,2225,0.45
+Europe,guide,8,1277,0.63,2225,0.36
+Europe,candidate,87,1277,6.81,2225,3.91
+Europe,service_only,33,1277,2.58,2225,1.48
+Europe,insufficient,23,1277,1.80,2225,1.03
+Europe,other_material,689,1277,53.95,2225,30.97
+Europe,no_source,0,1277,0.00,2225,0.00
+Europe,unspecified,0,1277,0.00,2225,0.00
+Europe,routes,427,1277,33.44,2225,19.19
+Europe,total,1277,1277,100.00,2225,57.39
+North America,automated,105,1505,6.98,2408,4.36
+North America,captive_portal,55,1505,3.65,2408,2.28
+North America,other_excluded,144,1505,9.57,2408,5.98
+North America,credentials_required,45,1505,2.99,2408,1.87
+North America,guide,16,1505,1.06,2408,0.66
+North America,candidate,25,1505,1.66,2408,1.04
+North America,service_only,301,1505,20.00,2408,12.50
+North America,insufficient,185,1505,12.29,2408,7.68
+North America,other_material,1,1505,0.07,2408,0.04
+North America,no_source,619,1505,41.13,2408,25.71
+North America,unspecified,9,1505,0.60,2408,0.37
+North America,routes,304,1505,20.20,2408,12.62
+North America,total,1505,1505,100.00,2408,62.50
+South America,automated,68,652,10.43,783,8.68
+South America,captive_portal,17,652,2.61,783,2.17
+South America,other_excluded,16,652,2.45,783,2.04
+South America,credentials_required,0,652,0.00,783,0.00
+South America,guide,0,652,0.00,783,0.00
+South America,candidate,0,652,0.00,783,0.00
+South America,service_only,10,652,1.53,783,1.28
+South America,insufficient,7,652,1.07,783,0.89
+South America,other_material,0,652,0.00,783,0.00
+South America,no_source,317,652,48.62,783,40.49
+South America,unspecified,217,652,33.28,783,27.71
+South America,routes,101,652,15.49,783,12.90
+South America,total,652,652,100.00,783,83.27
+Oceania,automated,0,0,,48,0.00
+Oceania,captive_portal,0,0,,48,0.00
+Oceania,other_excluded,0,0,,48,0.00
+Oceania,credentials_required,0,0,,48,0.00
+Oceania,guide,0,0,,48,0.00
+Oceania,candidate,0,0,,48,0.00
+Oceania,service_only,0,0,,48,0.00
+Oceania,insufficient,0,0,,48,0.00
+Oceania,other_material,0,0,,48,0.00
+Oceania,no_source,0,0,,48,0.00
+Oceania,unspecified,0,0,,48,0.00
+Oceania,routes,0,0,,48,0.00
+Oceania,total,0,0,,48,0.00

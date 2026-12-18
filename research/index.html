@@ -1,181 +1,310 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Global Android Wi-Fi research results</title><style>
-:root{color-scheme:light dark;font:16px/1.6 system-ui}body{max-width:1180px;margin:auto;padding:24px}a{color:light-dark(#1d4ed8,#93c5fd)}h1{line-height:1.2}nav{display:flex;gap:20px;flex-wrap:wrap}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:14px;margin:24px 0}.card{padding:18px;border:1px solid #9996;border-radius:12px}.card strong{display:block;font-size:30px}.muted,small{opacity:.78}.table-wrap{overflow:auto}table{border-collapse:collapse;width:100%;font-size:14px}th,td{padding:10px;border-bottom:1px solid #9995;text-align:right}th:first-child,td:first-child{text-align:left}th{white-space:nowrap}input{font:inherit;padding:10px;margin:12px 0;width:min(420px,90%)}[hidden]{display:none!important}</style></head><body>
-<nav><a href="../">Guide map</a><a href="../securew2/">Profile maps</a><a href="../securew2/#easyroam">Separate easyroam view</a></nav>
-<h1>Global Android Wi-Fi research results</h1><p class="muted">Updated 17 December 2026. The sample covers 159 countries and territories. Review dates vary by institution.</p>
-<div class="cards"><div class="card"><strong>13,115</strong>Roster entries<br><small>159 countries and territories</small></div><div class="card"><strong>3,105</strong>Institutions with public guides<br><small>23.68% · all platforms</small></div><div class="card"><strong>3,726</strong>Eligible Android route<br><small>28.41% · unique union</small></div><div class="card"><strong>2,239</strong>Classified manual institutions</div><div class="card"><strong>2,240</strong>Android onboarding institutions</div><div class="card"><strong>9,389</strong>No verified Android route<br><small>No claim that Wi-Fi is absent</small></div></div>
-<h2>Public guides and Android coverage</h2>
-<p>Public guides include manual steps, device-neutral connection instructions and app or profile setup. We found eduroam guides at 2,022 institutions, campus guides at 1,482 and both at 399. We found no qualifying public guide for either network at 10,010 institutions. <a href="../data/public-guide-coverage.csv">Download guide counts by country (CSV)</a>.</p>
-<p>Of the 3,105 institutions with a public guide, 2,239 had manual Android instructions we could classify and 42 had a verified manual procedure with unresolved identity guidance. For 383 institutions, the most specific evidence was a general connection guide. At the remaining 441 we found only installation instructions.</p>
-<p>Five campus Wi-Fi guides had readable connection steps but lacked the screenshots needed to verify the full Android procedure. We counted them as general guides. Of the 10,010 institutions without a confirmed guide, 968 (9.67%) were classified as unsuccessful searches. These included two institutions that referred to mobile instructions we could not retrieve.</p>
-<h2>Earlier follow-ups through 14 December</h2>
-<p>The China and global follow-ups added 106 institutions with an eligible route and 81 classified guide observations. Each institution counts once toward global coverage, even when it offers several ways to connect.</p>
-<p>The earlier review recorded an eligible route at 41 of 2,299 institutions. Two of those 41 now count as general guides only. Reviewers also recorded 100 institutions with captive portal evidence and 39 with restricted documents. These groups can overlap.</p>
-<h2>How to read these counts</h2><p>2,281 institutions have a verified manual Android procedure and 2,240 have Android onboarding. These groups share 795 institutions, giving 3,726 unique institutions. At 30 institutions the only verified route is a manual procedure with unresolved identity guidance. Android coverage also includes documented onboarding routes without public guides.</p>
-<p>Of 2,800 classified observations, 1,115 direct or allow a blank field, 191 specify a separate value, 179 reuse Identity and 1,315 give no instruction. The units vary by region. Asia and Europe track procedure families, the Americas track network routes, Africa retains institution-level records and Oceania counts distinct procedures. A guide covering both networks appears in both map views but counts once in this total. The review excludes captive portals, shared keys and other non-EAP connections.</p>
-<h2>easyroam is separate</h2><p>Germany has <strong>68 easyroam institutions included in the effective onboarding cohort</strong>, already inside its 207 onboarding institutions and the global 2,240. All 68 saved adoption records are included. The KHSB Berlin hold was resolved on 6 December 2026 using the university original and its explicitly adopted DFN Android instructions. These are institution adoption records, not XML field-presence results or runtime identity tests. <a href="../securew2/#easyroam">Browse institutions and sources</a>.</p>
-<h2>Configuration snapshots</h2><p>The retained profile samples are separate: geteduroam 3,237 observations (1,264 field present, 1,973 missing); CAT 1,626 (622 present, 1,004 missing); SecureW2 160 (15 present, 145 missing). An explicit empty element counts as present. Missing does not prove real-identity transmission. Samples overlap and must not be summed as institutions.</p>
-<h2>Regional cohorts</h2><p class="muted">Regional rows retain overlaps. The global total removes 583 duplicated roster units across nine Asia/Europe countries and 143 identical guide-observation copies. Regional rows must not be added directly.</p>
-<div class="table-wrap"><table><thead><tr><th>Cohort</th><th>Roster</th><th>Classified manual</th><th>Onboarding</th><th>Eligible union</th><th>No eligible evidence</th></tr></thead><tbody><tr><td>Asia</td><td>6319</td><td>900</td><td>310</td><td>1075</td><td>5244</td></tr><tr><td>Europe</td><td>2810</td><td>643</td><td>1254</td><td>1467</td><td>1343</td></tr><tr><td>North America (CA/US/MX)</td><td>2345</td><td>616</td><td>415</td><td>912</td><td>1433</td></tr><tr><td>South America (7 countries)</td><td>783</td><td>112</td><td>175</td><td>199</td><td>584</td></tr><tr><td>Central America and Caribbean (CR/TT)</td><td>62</td><td>4</td><td>3</td><td>6</td><td>56</td></tr><tr><td>Africa</td><td>1331</td><td>57</td><td>178</td><td>202</td><td>1129</td></tr><tr><td>Oceania</td><td>48</td><td>28</td><td>12</td><td>33</td><td>15</td></tr></tbody></table></div>
-<h2>Country and territory results</h2><label for="country-search">Find a country or territory</label><br><input id="country-search" type="search" placeholder="Search saved cohorts"><p id="country-count" class="muted" aria-live="polite">159 cohorts</p>
-<div class="table-wrap"><table><thead><tr><th>Country / territory</th><th>Roster</th><th>Public guides</th><th>Classified manual</th><th>Onboarding</th><th>Eligible union</th><th>No eligible evidence</th><th>Android coverage</th></tr></thead><tbody id="country-results"><tr data-country="afghanistan"><td>Afghanistan</td><td>95</td><td>0</td><td>0</td><td>0</td><td>0</td><td>95</td><td>0.0%</td></tr>
-<tr data-country="albania"><td>Albania</td><td>35</td><td>0</td><td>0</td><td>0</td><td>0</td><td>35</td><td>0.0%</td></tr>
-<tr data-country="algeria"><td>Algeria</td><td>93</td><td>0</td><td>0</td><td>0</td><td>0</td><td>93</td><td>0.0%</td></tr>
-<tr data-country="andorra"><td>Andorra</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0.0%</td></tr>
-<tr data-country="angola"><td>Angola</td><td>20</td><td>0</td><td>0</td><td>0</td><td>0</td><td>20</td><td>0.0%</td></tr>
-<tr data-country="argentina"><td>Argentina</td><td>126</td><td>8</td><td>8</td><td>11</td><td>13</td><td>113</td><td>10.32%</td></tr>
-<tr data-country="armenia"><td>Armenia</td><td>39</td><td>2</td><td>1</td><td>5</td><td>5</td><td>34</td><td>12.82%</td></tr>
-<tr data-country="australia"><td>Australia</td><td>40</td><td>40</td><td>24</td><td>10</td><td>29</td><td>11</td><td>72.5%</td></tr>
-<tr data-country="austria"><td>Austria</td><td>73</td><td>36</td><td>21</td><td>47</td><td>56</td><td>17</td><td>76.71%</td></tr>
-<tr data-country="azerbaijan"><td>Azerbaijan</td><td>39</td><td>1</td><td>0</td><td>4</td><td>4</td><td>35</td><td>10.26%</td></tr>
-<tr data-country="bahrain"><td>Bahrain</td><td>11</td><td>0</td><td>0</td><td>0</td><td>0</td><td>11</td><td>0.0%</td></tr>
-<tr data-country="bangladesh"><td>Bangladesh</td><td>160</td><td>5</td><td>5</td><td>24</td><td>24</td><td>136</td><td>15.0%</td></tr>
-<tr data-country="belgium"><td>Belgium</td><td>63</td><td>26</td><td>13</td><td>19</td><td>25</td><td>38</td><td>39.68%</td></tr>
-<tr data-country="benin"><td>Benin</td><td>24</td><td>0</td><td>0</td><td>0</td><td>0</td><td>24</td><td>0.0%</td></tr>
-<tr data-country="bhutan"><td>Bhutan</td><td>2</td><td>0</td><td>0</td><td>0</td><td>0</td><td>2</td><td>0.0%</td></tr>
-<tr data-country="bosnia and herzegovina"><td>Bosnia and Herzegovina</td><td>40</td><td>3</td><td>2</td><td>2</td><td>3</td><td>37</td><td>7.5%</td></tr>
-<tr data-country="botswana"><td>Botswana</td><td>15</td><td>0</td><td>0</td><td>2</td><td>2</td><td>13</td><td>13.33%</td></tr>
-<tr data-country="brazil"><td>Brazil</td><td>203</td><td>83</td><td>75</td><td>95</td><td>105</td><td>98</td><td>51.72%</td></tr>
-<tr data-country="brunei"><td>Brunei</td><td>4</td><td>1</td><td>0</td><td>0</td><td>0</td><td>4</td><td>0.0%</td></tr>
-<tr data-country="bulgaria"><td>Bulgaria</td><td>47</td><td>7</td><td>5</td><td>5</td><td>7</td><td>40</td><td>14.89%</td></tr>
-<tr data-country="burkina faso"><td>Burkina Faso</td><td>16</td><td>0</td><td>0</td><td>0</td><td>0</td><td>16</td><td>0.0%</td></tr>
-<tr data-country="burundi"><td>Burundi</td><td>20</td><td>0</td><td>0</td><td>0</td><td>0</td><td>20</td><td>0.0%</td></tr>
-<tr data-country="cambodia"><td>Cambodia</td><td>49</td><td>0</td><td>0</td><td>0</td><td>0</td><td>49</td><td>0.0%</td></tr>
-<tr data-country="cameroon"><td>Cameroon</td><td>16</td><td>0</td><td>0</td><td>0</td><td>0</td><td>16</td><td>0.0%</td></tr>
-<tr data-country="canada"><td>Canada</td><td>101</td><td>19</td><td>11</td><td>76</td><td>82</td><td>19</td><td>81.19%</td></tr>
-<tr data-country="cape verde"><td>Cape Verde</td><td>9</td><td>0</td><td>0</td><td>0</td><td>0</td><td>9</td><td>0.0%</td></tr>
-<tr data-country="central african republic"><td>Central African Republic</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0.0%</td></tr>
-<tr data-country="chad"><td>Chad</td><td>9</td><td>0</td><td>0</td><td>0</td><td>0</td><td>9</td><td>0.0%</td></tr>
-<tr data-country="chile"><td>Chile</td><td>55</td><td>15</td><td>11</td><td>19</td><td>23</td><td>32</td><td>41.82%</td></tr>
-<tr data-country="china"><td>China</td><td>933</td><td>198</td><td>170</td><td>2</td><td>170</td><td>763</td><td>18.22%</td></tr>
-<tr data-country="colombia"><td>Colombia</td><td>207</td><td>9</td><td>7</td><td>11</td><td>17</td><td>190</td><td>8.21%</td></tr>
-<tr data-country="congo dr"><td>Congo DR</td><td>68</td><td>0</td><td>0</td><td>0</td><td>0</td><td>68</td><td>0.0%</td></tr>
-<tr data-country="costa rica"><td>Costa Rica</td><td>55</td><td>3</td><td>2</td><td>3</td><td>4</td><td>51</td><td>7.27%</td></tr>
-<tr data-country="croatia"><td>Croatia</td><td>40</td><td>19</td><td>6</td><td>40</td><td>40</td><td>0</td><td>100.0%</td></tr>
-<tr data-country="cyprus"><td>Cyprus</td><td>50</td><td>5</td><td>3</td><td>0</td><td>3</td><td>47</td><td>6.0%</td></tr>
-<tr data-country="czech republic"><td>Czech Republic</td><td>54</td><td>26</td><td>17</td><td>28</td><td>29</td><td>25</td><td>53.7%</td></tr>
-<tr data-country="denmark"><td>Denmark</td><td>25</td><td>12</td><td>5</td><td>15</td><td>15</td><td>10</td><td>60.0%</td></tr>
-<tr data-country="djibouti"><td>Djibouti</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0.0%</td></tr>
-<tr data-country="east timor"><td>East Timor</td><td>8</td><td>0</td><td>0</td><td>0</td><td>0</td><td>8</td><td>0.0%</td></tr>
-<tr data-country="ecuador"><td>Ecuador</td><td>59</td><td>13</td><td>8</td><td>36</td><td>36</td><td>23</td><td>61.02%</td></tr>
-<tr data-country="egypt"><td>Egypt</td><td>60</td><td>3</td><td>2</td><td>0</td><td>2</td><td>58</td><td>3.33%</td></tr>
-<tr data-country="equatorial guinea"><td>Equatorial Guinea</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0.0%</td></tr>
-<tr data-country="eritrea"><td>Eritrea</td><td>7</td><td>0</td><td>0</td><td>0</td><td>0</td><td>7</td><td>0.0%</td></tr>
-<tr data-country="estonia"><td>Estonia</td><td>15</td><td>6</td><td>2</td><td>6</td><td>6</td><td>9</td><td>40.0%</td></tr>
-<tr data-country="eswatini"><td>Eswatini</td><td>7</td><td>0</td><td>0</td><td>0</td><td>0</td><td>7</td><td>0.0%</td></tr>
-<tr data-country="ethiopia"><td>Ethiopia</td><td>51</td><td>2</td><td>0</td><td>33</td><td>33</td><td>18</td><td>64.71%</td></tr>
-<tr data-country="faroe islands"><td>Faroe Islands</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0.0%</td></tr>
-<tr data-country="finland"><td>Finland</td><td>35</td><td>28</td><td>12</td><td>34</td><td>34</td><td>1</td><td>97.14%</td></tr>
-<tr data-country="france"><td>France</td><td>230</td><td>79</td><td>28</td><td>142</td><td>146</td><td>84</td><td>63.48%</td></tr>
-<tr data-country="gabon"><td>Gabon</td><td>23</td><td>0</td><td>0</td><td>0</td><td>0</td><td>23</td><td>0.0%</td></tr>
-<tr data-country="gambia"><td>Gambia</td><td>2</td><td>1</td><td>1</td><td>0</td><td>1</td><td>1</td><td>50.0%</td></tr>
-<tr data-country="georgia"><td>Georgia</td><td>47</td><td>1</td><td>1</td><td>14</td><td>14</td><td>33</td><td>29.79%</td></tr>
-<tr data-country="germany"><td>Germany</td><td>353</td><td>170</td><td>85</td><td>207</td><td>248</td><td>105</td><td>70.25%</td></tr>
-<tr data-country="ghana"><td>Ghana</td><td>68</td><td>8</td><td>4</td><td>19</td><td>20</td><td>48</td><td>29.41%</td></tr>
-<tr data-country="greece"><td>Greece</td><td>26</td><td>19</td><td>13</td><td>21</td><td>23</td><td>3</td><td>88.46%</td></tr>
-<tr data-country="greenland"><td>Greenland</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0.0%</td></tr>
-<tr data-country="guinea"><td>Guinea</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0.0%</td></tr>
-<tr data-country="hong kong"><td>Hong Kong</td><td>14</td><td>13</td><td>12</td><td>0</td><td>12</td><td>2</td><td>85.71%</td></tr>
-<tr data-country="hungary"><td>Hungary</td><td>41</td><td>19</td><td>14</td><td>18</td><td>22</td><td>19</td><td>53.66%</td></tr>
-<tr data-country="iceland"><td>Iceland</td><td>7</td><td>4</td><td>3</td><td>3</td><td>4</td><td>3</td><td>57.14%</td></tr>
-<tr data-country="india"><td>India</td><td>894</td><td>31</td><td>24</td><td>3</td><td>28</td><td>866</td><td>3.13%</td></tr>
-<tr data-country="indonesia"><td>Indonesia</td><td>611</td><td>41</td><td>37</td><td>1</td><td>39</td><td>572</td><td>6.38%</td></tr>
-<tr data-country="iran"><td>Iran</td><td>317</td><td>3</td><td>2</td><td>0</td><td>2</td><td>315</td><td>0.63%</td></tr>
-<tr data-country="iraq"><td>Iraq</td><td>110</td><td>1</td><td>1</td><td>0</td><td>1</td><td>109</td><td>0.91%</td></tr>
-<tr data-country="ireland"><td>Ireland</td><td>23</td><td>19</td><td>8</td><td>17</td><td>19</td><td>4</td><td>82.61%</td></tr>
-<tr data-country="israel"><td>Israel</td><td>38</td><td>9</td><td>4</td><td>7</td><td>7</td><td>31</td><td>18.42%</td></tr>
-<tr data-country="italy"><td>Italy</td><td>86</td><td>61</td><td>31</td><td>64</td><td>70</td><td>16</td><td>81.4%</td></tr>
-<tr data-country="ivory coast"><td>Ivory Coast</td><td>15</td><td>0</td><td>0</td><td>0</td><td>0</td><td>15</td><td>0.0%</td></tr>
-<tr data-country="japan"><td>Japan</td><td>779</td><td>228</td><td>212</td><td>77</td><td>251</td><td>528</td><td>32.22%</td></tr>
-<tr data-country="jordan"><td>Jordan</td><td>30</td><td>2</td><td>2</td><td>0</td><td>2</td><td>28</td><td>6.67%</td></tr>
-<tr data-country="kazakhstan"><td>Kazakhstan</td><td>103</td><td>2</td><td>1</td><td>0</td><td>1</td><td>102</td><td>0.97%</td></tr>
-<tr data-country="kenya"><td>Kenya</td><td>69</td><td>7</td><td>7</td><td>16</td><td>19</td><td>50</td><td>27.54%</td></tr>
-<tr data-country="kosovo"><td>Kosovo</td><td>7</td><td>7</td><td>0</td><td>7</td><td>7</td><td>0</td><td>100.0%</td></tr>
-<tr data-country="kuwait"><td>Kuwait</td><td>5</td><td>0</td><td>0</td><td>0</td><td>0</td><td>5</td><td>0.0%</td></tr>
-<tr data-country="kyrgyzstan"><td>Kyrgyzstan</td><td>69</td><td>1</td><td>0</td><td>0</td><td>0</td><td>69</td><td>0.0%</td></tr>
-<tr data-country="laos"><td>Laos</td><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td><td>0</td><td>100.0%</td></tr>
-<tr data-country="latvia"><td>Latvia</td><td>21</td><td>7</td><td>5</td><td>3</td><td>6</td><td>15</td><td>28.57%</td></tr>
-<tr data-country="lebanon"><td>Lebanon</td><td>35</td><td>6</td><td>5</td><td>1</td><td>5</td><td>30</td><td>14.29%</td></tr>
-<tr data-country="lesotho"><td>Lesotho</td><td>2</td><td>0</td><td>0</td><td>0</td><td>0</td><td>2</td><td>0.0%</td></tr>
-<tr data-country="liberia"><td>Liberia</td><td>11</td><td>0</td><td>0</td><td>0</td><td>0</td><td>11</td><td>0.0%</td></tr>
-<tr data-country="libya"><td>Libya</td><td>45</td><td>1</td><td>1</td><td>0</td><td>1</td><td>44</td><td>2.22%</td></tr>
-<tr data-country="liechtenstein"><td>Liechtenstein</td><td>2</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>50.0%</td></tr>
-<tr data-country="lithuania"><td>Lithuania</td><td>30</td><td>12</td><td>7</td><td>9</td><td>14</td><td>16</td><td>46.67%</td></tr>
-<tr data-country="luxembourg"><td>Luxembourg</td><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td><td>0</td><td>100.0%</td></tr>
-<tr data-country="macau"><td>Macau</td><td>8</td><td>3</td><td>3</td><td>0</td><td>3</td><td>5</td><td>37.5%</td></tr>
-<tr data-country="madagascar"><td>Madagascar</td><td>6</td><td>0</td><td>0</td><td>0</td><td>0</td><td>6</td><td>0.0%</td></tr>
-<tr data-country="malawi"><td>Malawi</td><td>20</td><td>1</td><td>1</td><td>1</td><td>2</td><td>18</td><td>10.0%</td></tr>
-<tr data-country="malaysia"><td>Malaysia</td><td>88</td><td>21</td><td>19</td><td>30</td><td>33</td><td>55</td><td>37.5%</td></tr>
-<tr data-country="maldives"><td>Maldives</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0.0%</td></tr>
-<tr data-country="mali"><td>Mali</td><td>10</td><td>0</td><td>0</td><td>0</td><td>0</td><td>10</td><td>0.0%</td></tr>
-<tr data-country="malta"><td>Malta</td><td>5</td><td>1</td><td>0</td><td>1</td><td>1</td><td>4</td><td>20.0%</td></tr>
-<tr data-country="mauritania"><td>Mauritania</td><td>4</td><td>0</td><td>0</td><td>0</td><td>0</td><td>4</td><td>0.0%</td></tr>
-<tr data-country="mauritius"><td>Mauritius</td><td>5</td><td>0</td><td>0</td><td>0</td><td>0</td><td>5</td><td>0.0%</td></tr>
-<tr data-country="mexico"><td>Mexico</td><td>540</td><td>15</td><td>14</td><td>6</td><td>18</td><td>522</td><td>3.33%</td></tr>
-<tr data-country="moldova"><td>Moldova</td><td>17</td><td>0</td><td>0</td><td>1</td><td>1</td><td>16</td><td>5.88%</td></tr>
-<tr data-country="mongolia"><td>Mongolia</td><td>58</td><td>1</td><td>1</td><td>0</td><td>1</td><td>57</td><td>1.72%</td></tr>
-<tr data-country="montenegro"><td>Montenegro</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>100.0%</td></tr>
-<tr data-country="morocco"><td>Morocco</td><td>37</td><td>13</td><td>12</td><td>1</td><td>12</td><td>25</td><td>32.43%</td></tr>
-<tr data-country="mozambique"><td>Mozambique</td><td>11</td><td>0</td><td>0</td><td>0</td><td>0</td><td>11</td><td>0.0%</td></tr>
-<tr data-country="myanmar"><td>Myanmar</td><td>96</td><td>0</td><td>0</td><td>0</td><td>0</td><td>96</td><td>0.0%</td></tr>
-<tr data-country="namibia"><td>Namibia</td><td>3</td><td>1</td><td>0</td><td>0</td><td>0</td><td>3</td><td>0.0%</td></tr>
-<tr data-country="nepal"><td>Nepal</td><td>9</td><td>3</td><td>2</td><td>5</td><td>5</td><td>4</td><td>55.56%</td></tr>
-<tr data-country="netherlands"><td>Netherlands</td><td>55</td><td>38</td><td>11</td><td>37</td><td>38</td><td>17</td><td>69.09%</td></tr>
-<tr data-country="new zealand"><td>New Zealand</td><td>8</td><td>8</td><td>4</td><td>2</td><td>4</td><td>4</td><td>50.0%</td></tr>
-<tr data-country="niger"><td>Niger</td><td>3</td><td>0</td><td>0</td><td>0</td><td>0</td><td>3</td><td>0.0%</td></tr>
-<tr data-country="nigeria"><td>Nigeria</td><td>165</td><td>0</td><td>0</td><td>35</td><td>35</td><td>130</td><td>21.21%</td></tr>
-<tr data-country="north korea"><td>North Korea</td><td>25</td><td>0</td><td>0</td><td>0</td><td>0</td><td>25</td><td>0.0%</td></tr>
-<tr data-country="north macedonia"><td>North Macedonia</td><td>15</td><td>2</td><td>1</td><td>3</td><td>3</td><td>12</td><td>20.0%</td></tr>
-<tr data-country="norway"><td>Norway</td><td>29</td><td>23</td><td>11</td><td>27</td><td>28</td><td>1</td><td>96.55%</td></tr>
-<tr data-country="oman"><td>Oman</td><td>28</td><td>4</td><td>4</td><td>16</td><td>16</td><td>12</td><td>57.14%</td></tr>
-<tr data-country="pakistan"><td>Pakistan</td><td>248</td><td>12</td><td>12</td><td>1</td><td>13</td><td>235</td><td>5.24%</td></tr>
-<tr data-country="palestinian territory"><td>Palestinian Territory</td><td>25</td><td>1</td><td>1</td><td>0</td><td>1</td><td>24</td><td>4.0%</td></tr>
-<tr data-country="peru"><td>Peru</td><td>118</td><td>2</td><td>2</td><td>2</td><td>4</td><td>114</td><td>3.39%</td></tr>
-<tr data-country="philippines"><td>Philippines</td><td>234</td><td>3</td><td>3</td><td>14</td><td>14</td><td>220</td><td>5.98%</td></tr>
-<tr data-country="poland"><td>Poland</td><td>129</td><td>61</td><td>48</td><td>50</td><td>73</td><td>56</td><td>56.59%</td></tr>
-<tr data-country="portugal"><td>Portugal</td><td>82</td><td>36</td><td>32</td><td>28</td><td>42</td><td>40</td><td>51.22%</td></tr>
-<tr data-country="qatar"><td>Qatar</td><td>13</td><td>5</td><td>4</td><td>1</td><td>5</td><td>8</td><td>38.46%</td></tr>
-<tr data-country="republic of the congo"><td>Republic of the Congo</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0.0%</td></tr>
-<tr data-country="reunion"><td>Reunion</td><td>1</td><td>1</td><td>0</td><td>1</td><td>1</td><td>0</td><td>100.0%</td></tr>
-<tr data-country="romania"><td>Romania</td><td>72</td><td>12</td><td>10</td><td>5</td><td>12</td><td>60</td><td>16.67%</td></tr>
-<tr data-country="rwanda"><td>Rwanda</td><td>19</td><td>1</td><td>1</td><td>0</td><td>1</td><td>18</td><td>5.26%</td></tr>
-<tr data-country="saudi arabia"><td>Saudi Arabia</td><td>63</td><td>6</td><td>6</td><td>1</td><td>7</td><td>56</td><td>11.11%</td></tr>
-<tr data-country="senegal"><td>Senegal</td><td>28</td><td>1</td><td>0</td><td>0</td><td>0</td><td>28</td><td>0.0%</td></tr>
-<tr data-country="serbia"><td>Serbia</td><td>15</td><td>5</td><td>4</td><td>5</td><td>6</td><td>9</td><td>40.0%</td></tr>
-<tr data-country="seychelles"><td>Seychelles</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0.0%</td></tr>
-<tr data-country="sierra leone"><td>Sierra Leone</td><td>7</td><td>0</td><td>0</td><td>0</td><td>0</td><td>7</td><td>0.0%</td></tr>
-<tr data-country="singapore"><td>Singapore</td><td>8</td><td>6</td><td>5</td><td>1</td><td>5</td><td>3</td><td>62.5%</td></tr>
-<tr data-country="slovakia"><td>Slovakia</td><td>31</td><td>17</td><td>11</td><td>12</td><td>16</td><td>15</td><td>51.61%</td></tr>
-<tr data-country="slovenia"><td>Slovenia</td><td>29</td><td>4</td><td>2</td><td>6</td><td>6</td><td>23</td><td>20.69%</td></tr>
-<tr data-country="somalia"><td>Somalia</td><td>54</td><td>0</td><td>0</td><td>0</td><td>0</td><td>54</td><td>0.0%</td></tr>
-<tr data-country="south africa"><td>South Africa</td><td>25</td><td>19</td><td>17</td><td>21</td><td>23</td><td>2</td><td>92.0%</td></tr>
-<tr data-country="south korea"><td>South Korea</td><td>185</td><td>106</td><td>101</td><td>1</td><td>103</td><td>82</td><td>55.68%</td></tr>
-<tr data-country="south sudan"><td>South Sudan</td><td>12</td><td>0</td><td>0</td><td>0</td><td>0</td><td>12</td><td>0.0%</td></tr>
-<tr data-country="spain"><td>Spain</td><td>76</td><td>51</td><td>34</td><td>68</td><td>70</td><td>6</td><td>92.11%</td></tr>
-<tr data-country="sri lanka"><td>Sri Lanka</td><td>20</td><td>5</td><td>5</td><td>1</td><td>6</td><td>14</td><td>30.0%</td></tr>
-<tr data-country="sudan"><td>Sudan</td><td>52</td><td>0</td><td>0</td><td>0</td><td>0</td><td>52</td><td>0.0%</td></tr>
-<tr data-country="sweden"><td>Sweden</td><td>39</td><td>25</td><td>15</td><td>28</td><td>33</td><td>6</td><td>84.62%</td></tr>
-<tr data-country="switzerland"><td>Switzerland</td><td>23</td><td>14</td><td>9</td><td>19</td><td>20</td><td>3</td><td>86.96%</td></tr>
-<tr data-country="syria"><td>Syria</td><td>39</td><td>0</td><td>0</td><td>0</td><td>0</td><td>39</td><td>0.0%</td></tr>
-<tr data-country="taiwan"><td>Taiwan</td><td>132</td><td>76</td><td>75</td><td>19</td><td>86</td><td>46</td><td>65.15%</td></tr>
-<tr data-country="tajikistan"><td>Tajikistan</td><td>26</td><td>0</td><td>0</td><td>0</td><td>0</td><td>26</td><td>0.0%</td></tr>
-<tr data-country="tanzania"><td>Tanzania</td><td>28</td><td>1</td><td>0</td><td>10</td><td>10</td><td>18</td><td>35.71%</td></tr>
-<tr data-country="thailand"><td>Thailand</td><td>124</td><td>63</td><td>56</td><td>0</td><td>60</td><td>64</td><td>48.39%</td></tr>
-<tr data-country="togo"><td>Togo</td><td>4</td><td>0</td><td>0</td><td>0</td><td>0</td><td>4</td><td>0.0%</td></tr>
-<tr data-country="trinidad and tobago"><td>Trinidad and Tobago</td><td>7</td><td>2</td><td>2</td><td>0</td><td>2</td><td>5</td><td>28.57%</td></tr>
-<tr data-country="tunisia"><td>Tunisia</td><td>68</td><td>0</td><td>0</td><td>0</td><td>0</td><td>68</td><td>0.0%</td></tr>
-<tr data-country="turkey"><td>Turkey</td><td>174</td><td>123</td><td>111</td><td>77</td><td>134</td><td>40</td><td>77.01%</td></tr>
-<tr data-country="turkmenistan"><td>Turkmenistan</td><td>19</td><td>0</td><td>0</td><td>0</td><td>0</td><td>19</td><td>0.0%</td></tr>
-<tr data-country="uganda"><td>Uganda</td><td>43</td><td>9</td><td>8</td><td>26</td><td>27</td><td>16</td><td>62.79%</td></tr>
-<tr data-country="ukraine"><td>Ukraine</td><td>187</td><td>8</td><td>0</td><td>16</td><td>16</td><td>171</td><td>8.56%</td></tr>
-<tr data-country="united arab emirates"><td>United Arab Emirates</td><td>54</td><td>9</td><td>8</td><td>4</td><td>10</td><td>44</td><td>18.52%</td></tr>
-<tr data-country="united kingdom"><td>United Kingdom</td><td>164</td><td>86</td><td>55</td><td>151</td><td>157</td><td>7</td><td>95.73%</td></tr>
-<tr data-country="united states"><td>United States</td><td>1,704</td><td>867</td><td>591</td><td>333</td><td>812</td><td>892</td><td>47.65%</td></tr>
-<tr data-country="uruguay"><td>Uruguay</td><td>15</td><td>1</td><td>1</td><td>1</td><td>1</td><td>14</td><td>6.67%</td></tr>
-<tr data-country="uzbekistan"><td>Uzbekistan</td><td>77</td><td>0</td><td>0</td><td>0</td><td>0</td><td>77</td><td>0.0%</td></tr>
-<tr data-country="vietnam"><td>Vietnam</td><td>78</td><td>4</td><td>4</td><td>0</td><td>4</td><td>74</td><td>5.13%</td></tr>
-<tr data-country="yemen"><td>Yemen</td><td>45</td><td>0</td><td>0</td><td>0</td><td>0</td><td>45</td><td>0.0%</td></tr>
-<tr data-country="zambia"><td>Zambia</td><td>52</td><td>4</td><td>3</td><td>13</td><td>13</td><td>39</td><td>25.0%</td></tr>
-<tr data-country="zimbabwe"><td>Zimbabwe</td><td>18</td><td>0</td><td>0</td><td>0</td><td>0</td><td>18</td><td>0.0%</td></tr></tbody></table></div>
-<h2>Scope and downloads</h2><p>The cohort is the saved project sampling frame, not every world university or a current census. Coverage records available evidence, not Wi-Fi availability or tested security.</p>
-<p><a href="../data/global-research-summary.json">Global summary JSON</a> · <a href="../data/country-research-results.json">159 country results JSON</a> · <a href="../data/germany-easyroam.json">easyroam evidence JSON</a></p>
-<script>document.getElementById('country-search').addEventListener('input',event=>{let count=0;for(const row of document.querySelectorAll('#country-results tr')){row.hidden=!row.dataset.country.includes(event.target.value.toLocaleLowerCase().trim());if(!row.hidden)count++;}document.getElementById('country-count').textContent=count+' of 159 cohorts';});</script></body></html>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Global Android Wi-Fi research results</title>
+<style>
+:root{color-scheme:light dark;font:16px/1.55 system-ui,sans-serif;--paper:#fff;--ink:#19283c;--muted:#4e6074;--line:#dce3eb;--accent:#164bb2;--tint:#f2f6fc}
+@media(prefers-color-scheme:dark){:root{--paper:#121a27;--ink:#e9effb;--muted:#b3c1d5;--line:#37465a;--accent:#a4c8ff;--tint:#1a283b}}
+*{box-sizing:border-box}body{max-width:1180px;margin:auto;padding:clamp(16px,4vw,42px);color:var(--ink);background:var(--paper);font-variant-numeric:tabular-nums}
+a{color:var(--accent);text-underline-offset:3px}nav{display:flex;gap:.55rem 1.25rem;flex-wrap:wrap;font-size:.94rem}
+h1,h2,h3{line-height:1.18;letter-spacing:-.025em;margin:0 0 .75rem}h1{font-size:clamp(1.9rem,4vw,2.6rem);margin:2rem 0 .5rem}h2{font-size:1.55rem}h3{margin-top:1.65rem}
+section{border-top:1px solid var(--line);padding:2rem 0 .2rem;margin-top:1.75rem}
+p{max-width:87ch;margin:.7rem 0 1rem}.lead{font-size:1.15rem;max-width:78ch;margin:1.45rem 0}.muted,small{font-size:.9rem;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:1.35rem 0}.cards div{padding:1rem;border:1px solid var(--line);border-radius:12px;font-size:.94rem}
+.cards strong{display:block;font-size:1.85rem;line-height:1.2;margin:0 0 .38rem}.cards small{display:block;margin-top:.25rem}
+.cards div:last-child{background:var(--tint)}details{border-inline-start:3px solid var(--line);padding-left:1rem}summary{cursor:pointer;color:var(--accent);font-weight:550}
+.table-wrap{max-height:31rem;overflow:auto;border:1px solid var(--line);border-radius:10px;margin:1.2rem 0}
+table{border-collapse:separate;border-spacing:0;width:100%;font-size:14px;line-height:1.4}
+th,td{padding:.7rem .74rem;text-align:right;white-space:nowrap;border-bottom:1px solid var(--line)}
+thead th{position:sticky;top:0;background:var(--tint);z-index:2;font-weight:600}th:first-child{text-align:left;position:sticky;left:0}
+thead th:first-child{z-index:3}tbody th{background:var(--paper);font-weight:540;white-space:normal;min-width:8rem}
+tbody tr:last-child>*{border-bottom:0}tbody tr:hover>*{background:var(--tint)}
+.instructions tr>:last-child{text-align:left;white-space:normal;min-width:16rem}
+.find{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1rem;margin-top:2rem}label{font-weight:600}
+input{background:var(--paper);color:var(--ink);border:1px solid var(--muted);border-radius:7px;font:inherit;padding:.6rem .8rem;max-width:100%;width:23rem}
+ul{columns:2;column-gap:2.5rem;padding-left:1.2rem}li{break-inside:avoid;padding-bottom:.45rem}[hidden]{display:none!important}
+@media(max-width:850px){.cards{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:610px){ul{columns:1}th,td{padding:.6rem}.cards{gap:8px}.cards div{padding:.8rem}.cards strong{font-size:1.55rem}.find input{width:100%}tbody th{max-width:8rem}nav{font-size:.9rem}}
+</style></head><body>
+<header>
+<nav aria-label="Maps"><a href="../">Guide map</a><a href="../securew2/">Profile maps</a><a href="../securew2/#easyroam">easyroam</a></nav>
+<h1>Global Android Wi-Fi research results</h1>
+<p class="muted">Updated 17 December 2026 · 159 countries and territories · Review dates vary by institution</p>
+<p class="lead"><strong>198 of 2,784 manual Android procedures (7.11%)</strong>
+showed an outer identity without the user’s account name. These examples appeared at
+183 of 2,241 institutions with classified procedures
+(8.17%).</p>
+<nav aria-label="Results"><a href="#coverage">Coverage</a><a href="#instructions">Manual setup</a>
+<a href="#networks">Network comparison</a><a href="#profiles">Profiles</a><a href="#countries">Country results</a><a href="#downloads">Downloads</a></nav>
+</header>
+<main>
+<section id="coverage"><h2>Public guide coverage</h2>
+<div class="cards">
+<div><strong>13,115</strong>Institutions sampled</div>
+<div><strong>3,104</strong>Qualifying public guide <small>23.67% of the sample</small></div>
+<div><strong>1,710</strong>Connection method only <small>13.04% of the sample</small></div>
+<div><strong>4,814</strong>Guide or method <small>36.71% of the sample</small></div>
+</div>
+<p>We counted public instructions for members on any platform. We excluded procedures limited to visitors or temporary event accounts. Guides covered eduroam at 2,026 institutions and campus Wi-Fi at 1,477. The 399 with both count once in the total. A missing guide does not establish that Wi-Fi was unavailable.</p>
+<p>We classified manual Android guidance at 2,241 institutions. At 21 others, incomplete figures, unclear device defaults or conflicting evidence prevented us from classifying the field. The strongest evidence at 397 institutions was a general connection guide. Another 445 had only app or profile installation instructions.</p>
+<details><summary>Evidence for the 10,011 institutions without a qualifying public guide</summary>
+<p>Each institution has one primary finding. The first three rows account for 1,710 institutions (17.08% of those without a qualifying guide). An access error records an earlier review attempt.</p><div class="table-wrap" role="region" aria-label="Evidence when no guide qualified" tabindex="0"><table><thead><tr><th scope="col">Primary finding</th><th scope="col">Institutions</th><th scope="col">Of those without a guide</th><th scope="col">Of the full sample</th></tr></thead><tbody>
+<tr><th scope="row">App or profile</th><td>848</td><td>8.47%</td><td>6.47%</td></tr>
+<tr><th scope="row">Captive portal</th><td>632</td><td>6.31%</td><td>4.82%</td></tr>
+<tr><th scope="row">Shared key, registration or other method</th><td>230</td><td>2.30%</td><td>1.75%</td></tr>
+<tr><th scope="row">Access restricted</th><td>192</td><td>1.92%</td><td>1.46%</td></tr>
+<tr><th scope="row">Access error, specific guide identified</th><td>61</td><td>0.61%</td><td>0.47%</td></tr>
+<tr><th scope="row">Access error, candidate unverified</th><td>1,474</td><td>14.72%</td><td>11.24%</td></tr>
+<tr><th scope="row">Service notice</th><td>905</td><td>9.04%</td><td>6.90%</td></tr>
+<tr><th scope="row">Incomplete evidence</th><td>1,591</td><td>15.89%</td><td>12.13%</td></tr>
+<tr><th scope="row">Other material</th><td>2,773</td><td>27.70%</td><td>21.14%</td></tr>
+<tr><th scope="row">Unsuccessful search</th><td>968</td><td>9.67%</td><td>7.38%</td></tr>
+<tr><th scope="row">Mixed or administrative records</th><td>337</td><td>3.37%</td><td>2.57%</td></tr>
+</tbody></table></div></details>
+<h3>Android setup routes</h3>
+<p>We verified an Android setup route at <strong>3,713 institutions (28.31%)</strong>.
+Of these, 2,262 had manual steps and 2,240 had app or profile onboarding. The 789 with both count once. Onboarding can be documented even when a public guide is unavailable. We found no verified Android route at 9,402 institutions.</p>
+</section>
+<section id="instructions"><h2>Manual Android setup</h2>
+<p>Each procedure has one primary instruction for the <em>Anonymous identity</em> field. We used the recommended first action when a guide also gave a fallback. The equal-weight column averages the shares within institutions, giving each institution the same weight.</p>
+<div class="instructions"><div class="table-wrap" role="region" aria-label="Instructions for Anonymous identity" tabindex="0"><table><thead><tr><th scope="col">Instruction</th><th scope="col">Procedures</th><th scope="col">Share</th><th scope="col">Equal weight</th><th scope="col">Meaning</th></tr></thead><tbody>
+<tr><th scope="row">No instruction</th><td>1,295</td><td>46.52%</td><td>46.38%</td><td>The guide omits the field or shows it without directions.</td></tr>
+<tr><th scope="row">Explicit blank</th><td>1,102</td><td>39.58%</td><td>39.67%</td><td>Leaving the field empty is the sole or preferred action.</td></tr>
+<tr><th scope="row">Separate value</th><td>187</td><td>6.72%</td><td>6.74%</td><td>The guide specifies a value different from the login.</td></tr>
+<tr><th scope="row">Same as Identity</th><td>176</td><td>6.32%</td><td>6.23%</td><td>The user repeats the account identity.</td></tr>
+<tr><th scope="row">Multiple options</th><td>22</td><td>0.79%</td><td>0.91%</td><td>The guide gives several choices without ranking them.</td></tr>
+<tr><th scope="row">Free choice</th><td>2</td><td>0.07%</td><td>0.07%</td><td>The user may enter any value.</td></tr>
+</tbody></table></div></div>
+<p>A separate check counted any complete example omitting the account name, including optional and fallback values. This measure spans the six labels. It covers 7.11% of procedures and averages 7.28% with equal weight per institution.</p>
+</section>
+<section id="networks"><h2>eduroam and campus Wi-Fi</h2>
+<p>We counted institutions that showed at least one example omitting the account name. Restricting the comparison to the same 352 institutions with classified procedures for both networks narrowed the difference from 8.75 to 1.42 percentage points.</p>
+<div class="table-wrap" role="region" aria-label="Institutions showing at least one example without an account name" tabindex="0"><table><thead><tr><th scope="col">Institution sample</th><th scope="col">eduroam</th><th scope="col">Campus Wi-Fi</th><th scope="col">Difference</th></tr></thead><tbody>
+<tr><th scope="row">All eligible institutions</th><td>156 / 1,327 (11.76%)</td><td>38 / 1,266 (3.00%)</td><td>8.75 pp</td></tr>
+<tr><th scope="row">Same institutions</th><td>19 / 352 (5.40%)</td><td>14 / 352 (3.98%)</td><td>1.42 pp</td></tr>
+</tbody></table></div>
+<p class="muted">Differences use unrounded institution shares, eduroam minus campus Wi-Fi, in percentage points (pp).</p>
+</section>
+<section id="profiles"><h2>Outer identity formats</h2>
+<p>Manual procedures show examples. Automated profiles contain stored settings. The share combines <em>anonymous</em> with or without a realm, a realm alone and a fixed group alias. The last column excludes aliases from the numerator.</p>
+<div class="table-wrap" role="region" aria-label="Outer identity formats by source" tabindex="0"><table><thead><tr><th scope="col">Source</th><th scope="col">Records</th><th scope="col">Anonymous</th><th scope="col">Realm only</th><th scope="col">Fixed alias</th><th scope="col">No account name</th><th scope="col">Share</th><th scope="col">Excl. aliases</th></tr></thead><tbody>
+<tr><th scope="row">Manual eduroam</th><td>1,419</td><td>119</td><td>8</td><td>31</td><td>158</td><td>11.13%</td><td>8.95%</td></tr>
+<tr><th scope="row">Manual campus Wi-Fi</th><td>1,376</td><td>35</td><td>1</td><td>4</td><td>40</td><td>2.91%</td><td>2.62%</td></tr>
+<tr><th scope="row">All manual procedures</th><td>2,784</td><td>154</td><td>9</td><td>35</td><td>198</td><td>7.11%</td><td>5.85%</td></tr>
+<tr><th scope="row">geteduroam</th><td>3,237</td><td>840</td><td>44</td><td>381</td><td>1,265</td><td>39.08%</td><td>27.31%</td></tr>
+<tr><th scope="row">CAT</th><td>1,626</td><td>427</td><td>20</td><td>175</td><td>622</td><td>38.25%</td><td>27.49%</td></tr>
+<tr><th scope="row">SecureW2</th><td>160</td><td>12</td><td>1</td><td>2</td><td>15</td><td>9.38%</td><td>8.13%</td></tr>
+</tbody></table></div>
+<p>We counted 11 shared procedures in both network rows and once in the manual total. Profile collections overlap, so we report them separately. The records do not establish which identity a device transmits.</p>
+<h3>German easyroam adoption</h3>
+<p>68 of 353 German institutions (19.26%) adopted easyroam. They are already included in Germany’s 207 institutions with Android onboarding. We counted adoption separately from stored identity values. <a href="../securew2/#easyroam">Browse institutions and sources</a>.</p>
+</section>
+<section id="countries"><h2>Country and territory results</h2>
+<p>The tables count institutions. “No account name” counts those with a classified manual procedure showing at least one example that omits the account name. Each institution appears in one continent.</p>
+<div class="table-wrap" role="region" aria-label="Guide coverage by continent" tabindex="0"><table><thead><tr><th scope="col">Continent</th><th scope="col">Sample</th><th scope="col">Public guides</th><th scope="col">Guide coverage</th><th scope="col">Method only</th><th scope="col">Classified manual</th><th scope="col">No account name</th><th scope="col">Onboarding</th><th scope="col">Android route</th><th scope="col">No verified route</th></tr></thead><tbody>
+<tr><th scope="row">Africa</th><td>1,331</td><td>73</td><td>5.48%</td><td>161</td><td>56</td><td>1</td><td>178</td><td>201</td><td>1,130</td></tr>
+<tr><th scope="row">Asia</th><td>6,320</td><td>1,001</td><td>15.84%</td><td>717</td><td>895</td><td>31</td><td>310</td><td>1,066</td><td>5,254</td></tr>
+<tr><th scope="row">Europe</th><td>2,225</td><td>948</td><td>42.61%</td><td>427</td><td>519</td><td>113</td><td>1,147</td><td>1,298</td><td>927</td></tr>
+<tr><th scope="row">North America</th><td>2,408</td><td>903</td><td>37.50%</td><td>304</td><td>631</td><td>35</td><td>418</td><td>916</td><td>1,492</td></tr>
+<tr><th scope="row">Oceania</th><td>48</td><td>48</td><td>100.00%</td><td>0</td><td>29</td><td>1</td><td>12</td><td>33</td><td>15</td></tr>
+<tr><th scope="row">South America</th><td>783</td><td>131</td><td>16.73%</td><td>101</td><td>111</td><td>2</td><td>175</td><td>199</td><td>584</td></tr>
+</tbody></table></div>
+<div class="find"><label for="country-search">Find a country or territory</label>
+<input id="country-search" type="search" autocomplete="off" placeholder="Country, territory or two-letter code" aria-controls="country-results">
+<span id="country-count" class="muted" aria-live="polite">159 countries and territories</span></div>
+<div class="table-wrap" role="region" aria-label="Country and territory results" tabindex="0"><table><thead><tr><th scope="col">Country / territory</th><th scope="col">Sample</th><th scope="col">Public guides</th><th scope="col">Classified manual</th><th scope="col">No account name</th><th scope="col">Onboarding</th><th scope="col">Android route</th><th scope="col">No verified route</th><th scope="col">Android coverage</th></tr></thead><tbody id="country-results">
+<tr data-country="afghanistan" data-code="AF"><th scope="row">Afghanistan</th><td>95</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>95</td><td>0.00%</td></tr>
+<tr data-country="albania" data-code="AL"><th scope="row">Albania</th><td>35</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>35</td><td>0.00%</td></tr>
+<tr data-country="algeria" data-code="DZ"><th scope="row">Algeria</th><td>93</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>93</td><td>0.00%</td></tr>
+<tr data-country="andorra" data-code="AD"><th scope="row">Andorra</th><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0.00%</td></tr>
+<tr data-country="angola" data-code="AO"><th scope="row">Angola</th><td>20</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>20</td><td>0.00%</td></tr>
+<tr data-country="argentina" data-code="AR"><th scope="row">Argentina</th><td>126</td><td>8</td><td>8</td><td>1</td><td>11</td><td>13</td><td>113</td><td>10.32%</td></tr>
+<tr data-country="armenia" data-code="AM"><th scope="row">Armenia</th><td>39</td><td>2</td><td>1</td><td>0</td><td>5</td><td>5</td><td>34</td><td>12.82%</td></tr>
+<tr data-country="australia" data-code="AU"><th scope="row">Australia</th><td>40</td><td>40</td><td>25</td><td>1</td><td>10</td><td>29</td><td>11</td><td>72.50%</td></tr>
+<tr data-country="austria" data-code="AT"><th scope="row">Austria</th><td>73</td><td>36</td><td>21</td><td>3</td><td>47</td><td>56</td><td>17</td><td>76.71%</td></tr>
+<tr data-country="azerbaijan" data-code="AZ"><th scope="row">Azerbaijan</th><td>39</td><td>1</td><td>0</td><td>0</td><td>4</td><td>4</td><td>35</td><td>10.26%</td></tr>
+<tr data-country="bahrain" data-code="BH"><th scope="row">Bahrain</th><td>11</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>11</td><td>0.00%</td></tr>
+<tr data-country="bangladesh" data-code="BD"><th scope="row">Bangladesh</th><td>160</td><td>5</td><td>5</td><td>0</td><td>24</td><td>24</td><td>136</td><td>15.00%</td></tr>
+<tr data-country="belgium" data-code="BE"><th scope="row">Belgium</th><td>63</td><td>26</td><td>13</td><td>1</td><td>19</td><td>24</td><td>39</td><td>38.10%</td></tr>
+<tr data-country="benin" data-code="BJ"><th scope="row">Benin</th><td>24</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>24</td><td>0.00%</td></tr>
+<tr data-country="bhutan" data-code="BT"><th scope="row">Bhutan</th><td>2</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>2</td><td>0.00%</td></tr>
+<tr data-country="bosnia and herzegovina" data-code="BA"><th scope="row">Bosnia and Herzegovina</th><td>40</td><td>3</td><td>2</td><td>0</td><td>2</td><td>3</td><td>37</td><td>7.50%</td></tr>
+<tr data-country="botswana" data-code="BW"><th scope="row">Botswana</th><td>15</td><td>0</td><td>0</td><td>0</td><td>2</td><td>2</td><td>13</td><td>13.33%</td></tr>
+<tr data-country="brazil" data-code="BR"><th scope="row">Brazil</th><td>203</td><td>83</td><td>74</td><td>0</td><td>95</td><td>105</td><td>98</td><td>51.72%</td></tr>
+<tr data-country="brunei" data-code="BN"><th scope="row">Brunei</th><td>4</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>4</td><td>0.00%</td></tr>
+<tr data-country="bulgaria" data-code="BG"><th scope="row">Bulgaria</th><td>47</td><td>7</td><td>5</td><td>1</td><td>5</td><td>7</td><td>40</td><td>14.89%</td></tr>
+<tr data-country="burkina faso" data-code="BF"><th scope="row">Burkina Faso</th><td>16</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>16</td><td>0.00%</td></tr>
+<tr data-country="burundi" data-code="BI"><th scope="row">Burundi</th><td>20</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>20</td><td>0.00%</td></tr>
+<tr data-country="cambodia" data-code="KH"><th scope="row">Cambodia</th><td>49</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>49</td><td>0.00%</td></tr>
+<tr data-country="cameroon" data-code="CM"><th scope="row">Cameroon</th><td>16</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>16</td><td>0.00%</td></tr>
+<tr data-country="canada" data-code="CA"><th scope="row">Canada</th><td>101</td><td>19</td><td>11</td><td>1</td><td>76</td><td>82</td><td>19</td><td>81.19%</td></tr>
+<tr data-country="cape verde" data-code="CV"><th scope="row">Cape Verde</th><td>9</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>9</td><td>0.00%</td></tr>
+<tr data-country="central african republic" data-code="CF"><th scope="row">Central African Republic</th><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0.00%</td></tr>
+<tr data-country="chad" data-code="TD"><th scope="row">Chad</th><td>9</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>9</td><td>0.00%</td></tr>
+<tr data-country="chile" data-code="CL"><th scope="row">Chile</th><td>55</td><td>15</td><td>11</td><td>0</td><td>19</td><td>23</td><td>32</td><td>41.82%</td></tr>
+<tr data-country="china" data-code="CN"><th scope="row">China</th><td>933</td><td>198</td><td>166</td><td>0</td><td>2</td><td>166</td><td>767</td><td>17.79%</td></tr>
+<tr data-country="colombia" data-code="CO"><th scope="row">Colombia</th><td>207</td><td>9</td><td>7</td><td>0</td><td>11</td><td>17</td><td>190</td><td>8.21%</td></tr>
+<tr data-country="congo dr" data-code="CD"><th scope="row">Congo DR</th><td>68</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>68</td><td>0.00%</td></tr>
+<tr data-country="costa rica" data-code="CR"><th scope="row">Costa Rica</th><td>55</td><td>3</td><td>2</td><td>0</td><td>3</td><td>4</td><td>51</td><td>7.27%</td></tr>
+<tr data-country="croatia" data-code="HR"><th scope="row">Croatia</th><td>40</td><td>19</td><td>6</td><td>0</td><td>40</td><td>40</td><td>0</td><td>100.00%</td></tr>
+<tr data-country="cyprus" data-code="CY"><th scope="row">Cyprus</th><td>50</td><td>5</td><td>3</td><td>0</td><td>0</td><td>3</td><td>47</td><td>6.00%</td></tr>
+<tr data-country="czech republic" data-code="CZ"><th scope="row">Czech Republic</th><td>54</td><td>26</td><td>17</td><td>3</td><td>28</td><td>29</td><td>25</td><td>53.70%</td></tr>
+<tr data-country="denmark" data-code="DK"><th scope="row">Denmark</th><td>25</td><td>12</td><td>5</td><td>0</td><td>15</td><td>15</td><td>10</td><td>60.00%</td></tr>
+<tr data-country="djibouti" data-code="DJ"><th scope="row">Djibouti</th><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0.00%</td></tr>
+<tr data-country="east timor" data-code="TL"><th scope="row">East Timor</th><td>8</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>8</td><td>0.00%</td></tr>
+<tr data-country="ecuador" data-code="EC"><th scope="row">Ecuador</th><td>59</td><td>13</td><td>8</td><td>0</td><td>36</td><td>36</td><td>23</td><td>61.02%</td></tr>
+<tr data-country="egypt" data-code="EG"><th scope="row">Egypt</th><td>60</td><td>3</td><td>2</td><td>0</td><td>0</td><td>2</td><td>58</td><td>3.33%</td></tr>
+<tr data-country="equatorial guinea" data-code="GQ"><th scope="row">Equatorial Guinea</th><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0.00%</td></tr>
+<tr data-country="eritrea" data-code="ER"><th scope="row">Eritrea</th><td>7</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>7</td><td>0.00%</td></tr>
+<tr data-country="estonia" data-code="EE"><th scope="row">Estonia</th><td>15</td><td>6</td><td>2</td><td>0</td><td>6</td><td>6</td><td>9</td><td>40.00%</td></tr>
+<tr data-country="eswatini" data-code="SZ"><th scope="row">Eswatini</th><td>7</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>7</td><td>0.00%</td></tr>
+<tr data-country="ethiopia" data-code="ET"><th scope="row">Ethiopia</th><td>51</td><td>2</td><td>0</td><td>0</td><td>33</td><td>33</td><td>18</td><td>64.71%</td></tr>
+<tr data-country="faroe islands" data-code="FO"><th scope="row">Faroe Islands</th><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0.00%</td></tr>
+<tr data-country="finland" data-code="FI"><th scope="row">Finland</th><td>35</td><td>28</td><td>11</td><td>1</td><td>34</td><td>34</td><td>1</td><td>97.14%</td></tr>
+<tr data-country="france" data-code="FR"><th scope="row">France</th><td>230</td><td>79</td><td>28</td><td>12</td><td>142</td><td>146</td><td>84</td><td>63.48%</td></tr>
+<tr data-country="gabon" data-code="GA"><th scope="row">Gabon</th><td>23</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>23</td><td>0.00%</td></tr>
+<tr data-country="gambia" data-code="GM"><th scope="row">Gambia</th><td>2</td><td>1</td><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td><td>50.00%</td></tr>
+<tr data-country="georgia" data-code="GE"><th scope="row">Georgia</th><td>47</td><td>1</td><td>1</td><td>0</td><td>14</td><td>14</td><td>33</td><td>29.79%</td></tr>
+<tr data-country="germany" data-code="DE"><th scope="row">Germany</th><td>353</td><td>172</td><td>83</td><td>39</td><td>207</td><td>248</td><td>105</td><td>70.25%</td></tr>
+<tr data-country="ghana" data-code="GH"><th scope="row">Ghana</th><td>68</td><td>8</td><td>4</td><td>0</td><td>19</td><td>20</td><td>48</td><td>29.41%</td></tr>
+<tr data-country="greece" data-code="GR"><th scope="row">Greece</th><td>26</td><td>19</td><td>13</td><td>3</td><td>21</td><td>23</td><td>3</td><td>88.46%</td></tr>
+<tr data-country="greenland" data-code="GL"><th scope="row">Greenland</th><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0.00%</td></tr>
+<tr data-country="guinea" data-code="GN"><th scope="row">Guinea</th><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0.00%</td></tr>
+<tr data-country="hong kong" data-code="HK"><th scope="row">Hong Kong</th><td>14</td><td>13</td><td>12</td><td>0</td><td>0</td><td>12</td><td>2</td><td>85.71%</td></tr>
+<tr data-country="hungary" data-code="HU"><th scope="row">Hungary</th><td>41</td><td>19</td><td>14</td><td>1</td><td>18</td><td>22</td><td>19</td><td>53.66%</td></tr>
+<tr data-country="iceland" data-code="IS"><th scope="row">Iceland</th><td>7</td><td>4</td><td>3</td><td>0</td><td>3</td><td>4</td><td>3</td><td>57.14%</td></tr>
+<tr data-country="india" data-code="IN"><th scope="row">India</th><td>894</td><td>31</td><td>26</td><td>3</td><td>3</td><td>28</td><td>866</td><td>3.13%</td></tr>
+<tr data-country="indonesia" data-code="ID"><th scope="row">Indonesia</th><td>611</td><td>41</td><td>37</td><td>1</td><td>1</td><td>39</td><td>572</td><td>6.38%</td></tr>
+<tr data-country="iran" data-code="IR"><th scope="row">Iran</th><td>317</td><td>3</td><td>2</td><td>1</td><td>0</td><td>2</td><td>315</td><td>0.63%</td></tr>
+<tr data-country="iraq" data-code="IQ"><th scope="row">Iraq</th><td>110</td><td>1</td><td>1</td><td>0</td><td>0</td><td>1</td><td>109</td><td>0.91%</td></tr>
+<tr data-country="ireland" data-code="IE"><th scope="row">Ireland</th><td>23</td><td>19</td><td>8</td><td>0</td><td>17</td><td>19</td><td>4</td><td>82.61%</td></tr>
+<tr data-country="israel" data-code="IL"><th scope="row">Israel</th><td>38</td><td>9</td><td>4</td><td>0</td><td>7</td><td>7</td><td>31</td><td>18.42%</td></tr>
+<tr data-country="italy" data-code="IT"><th scope="row">Italy</th><td>86</td><td>61</td><td>31</td><td>4</td><td>64</td><td>70</td><td>16</td><td>81.40%</td></tr>
+<tr data-country="ivory coast" data-code="CI"><th scope="row">Ivory Coast</th><td>15</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>15</td><td>0.00%</td></tr>
+<tr data-country="japan" data-code="JP"><th scope="row">Japan</th><td>779</td><td>228</td><td>209</td><td>8</td><td>77</td><td>247</td><td>532</td><td>31.71%</td></tr>
+<tr data-country="jordan" data-code="JO"><th scope="row">Jordan</th><td>30</td><td>2</td><td>2</td><td>0</td><td>0</td><td>2</td><td>28</td><td>6.67%</td></tr>
+<tr data-country="kazakhstan" data-code="KZ"><th scope="row">Kazakhstan</th><td>103</td><td>2</td><td>1</td><td>0</td><td>0</td><td>1</td><td>102</td><td>0.97%</td></tr>
+<tr data-country="kenya" data-code="KE"><th scope="row">Kenya</th><td>69</td><td>7</td><td>7</td><td>0</td><td>16</td><td>19</td><td>50</td><td>27.54%</td></tr>
+<tr data-country="kosovo" data-code="XK"><th scope="row">Kosovo</th><td>7</td><td>7</td><td>0</td><td>0</td><td>7</td><td>7</td><td>0</td><td>100.00%</td></tr>
+<tr data-country="kuwait" data-code="KW"><th scope="row">Kuwait</th><td>5</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>5</td><td>0.00%</td></tr>
+<tr data-country="kyrgyzstan" data-code="KG"><th scope="row">Kyrgyzstan</th><td>69</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>69</td><td>0.00%</td></tr>
+<tr data-country="laos" data-code="LA"><th scope="row">Laos</th><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>0</td><td>100.00%</td></tr>
+<tr data-country="latvia" data-code="LV"><th scope="row">Latvia</th><td>21</td><td>7</td><td>5</td><td>0</td><td>3</td><td>6</td><td>15</td><td>28.57%</td></tr>
+<tr data-country="lebanon" data-code="LB"><th scope="row">Lebanon</th><td>35</td><td>6</td><td>5</td><td>0</td><td>1</td><td>5</td><td>30</td><td>14.29%</td></tr>
+<tr data-country="lesotho" data-code="LS"><th scope="row">Lesotho</th><td>2</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>2</td><td>0.00%</td></tr>
+<tr data-country="liberia" data-code="LR"><th scope="row">Liberia</th><td>11</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>11</td><td>0.00%</td></tr>
+<tr data-country="libya" data-code="LY"><th scope="row">Libya</th><td>45</td><td>1</td><td>1</td><td>0</td><td>0</td><td>1</td><td>44</td><td>2.22%</td></tr>
+<tr data-country="liechtenstein" data-code="LI"><th scope="row">Liechtenstein</th><td>2</td><td>1</td><td>1</td><td>0</td><td>1</td><td>1</td><td>1</td><td>50.00%</td></tr>
+<tr data-country="lithuania" data-code="LT"><th scope="row">Lithuania</th><td>30</td><td>12</td><td>7</td><td>0</td><td>9</td><td>14</td><td>16</td><td>46.67%</td></tr>
+<tr data-country="luxembourg" data-code="LU"><th scope="row">Luxembourg</th><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>0</td><td>100.00%</td></tr>
+<tr data-country="macau" data-code="MO"><th scope="row">Macau</th><td>8</td><td>3</td><td>3</td><td>0</td><td>0</td><td>3</td><td>5</td><td>37.50%</td></tr>
+<tr data-country="madagascar" data-code="MG"><th scope="row">Madagascar</th><td>6</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>6</td><td>0.00%</td></tr>
+<tr data-country="malawi" data-code="MW"><th scope="row">Malawi</th><td>20</td><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td><td>19</td><td>5.00%</td></tr>
+<tr data-country="malaysia" data-code="MY"><th scope="row">Malaysia</th><td>88</td><td>21</td><td>19</td><td>1</td><td>30</td><td>33</td><td>55</td><td>37.50%</td></tr>
+<tr data-country="maldives" data-code="MV"><th scope="row">Maldives</th><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0.00%</td></tr>
+<tr data-country="mali" data-code="ML"><th scope="row">Mali</th><td>10</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>10</td><td>0.00%</td></tr>
+<tr data-country="malta" data-code="MT"><th scope="row">Malta</th><td>5</td><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td><td>4</td><td>20.00%</td></tr>
+<tr data-country="mauritania" data-code="MR"><th scope="row">Mauritania</th><td>4</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>4</td><td>0.00%</td></tr>
+<tr data-country="mauritius" data-code="MU"><th scope="row">Mauritius</th><td>5</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>5</td><td>0.00%</td></tr>
+<tr data-country="mexico" data-code="MX"><th scope="row">Mexico</th><td>540</td><td>15</td><td>15</td><td>0</td><td>6</td><td>18</td><td>522</td><td>3.33%</td></tr>
+<tr data-country="moldova" data-code="MD"><th scope="row">Moldova</th><td>17</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>16</td><td>5.88%</td></tr>
+<tr data-country="mongolia" data-code="MN"><th scope="row">Mongolia</th><td>58</td><td>1</td><td>1</td><td>0</td><td>0</td><td>1</td><td>57</td><td>1.72%</td></tr>
+<tr data-country="montenegro" data-code="ME"><th scope="row">Montenegro</th><td>1</td><td>1</td><td>1</td><td>0</td><td>1</td><td>1</td><td>0</td><td>100.00%</td></tr>
+<tr data-country="morocco" data-code="MA"><th scope="row">Morocco</th><td>37</td><td>13</td><td>12</td><td>0</td><td>1</td><td>12</td><td>25</td><td>32.43%</td></tr>
+<tr data-country="mozambique" data-code="MZ"><th scope="row">Mozambique</th><td>11</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>11</td><td>0.00%</td></tr>
+<tr data-country="myanmar" data-code="MM"><th scope="row">Myanmar</th><td>96</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>96</td><td>0.00%</td></tr>
+<tr data-country="namibia" data-code="NA"><th scope="row">Namibia</th><td>3</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>3</td><td>0.00%</td></tr>
+<tr data-country="nepal" data-code="NP"><th scope="row">Nepal</th><td>9</td><td>3</td><td>2</td><td>0</td><td>5</td><td>5</td><td>4</td><td>55.56%</td></tr>
+<tr data-country="netherlands" data-code="NL"><th scope="row">Netherlands</th><td>55</td><td>38</td><td>11</td><td>2</td><td>37</td><td>38</td><td>17</td><td>69.09%</td></tr>
+<tr data-country="new zealand" data-code="NZ"><th scope="row">New Zealand</th><td>8</td><td>8</td><td>4</td><td>0</td><td>2</td><td>4</td><td>4</td><td>50.00%</td></tr>
+<tr data-country="niger" data-code="NE"><th scope="row">Niger</th><td>3</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>3</td><td>0.00%</td></tr>
+<tr data-country="nigeria" data-code="NG"><th scope="row">Nigeria</th><td>165</td><td>0</td><td>0</td><td>0</td><td>35</td><td>35</td><td>130</td><td>21.21%</td></tr>
+<tr data-country="north korea" data-code="KP"><th scope="row">North Korea</th><td>25</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>25</td><td>0.00%</td></tr>
+<tr data-country="north macedonia" data-code="MK"><th scope="row">North Macedonia</th><td>15</td><td>2</td><td>1</td><td>0</td><td>3</td><td>3</td><td>12</td><td>20.00%</td></tr>
+<tr data-country="norway" data-code="NO"><th scope="row">Norway</th><td>29</td><td>23</td><td>11</td><td>1</td><td>27</td><td>28</td><td>1</td><td>96.55%</td></tr>
+<tr data-country="oman" data-code="OM"><th scope="row">Oman</th><td>28</td><td>4</td><td>4</td><td>0</td><td>16</td><td>16</td><td>12</td><td>57.14%</td></tr>
+<tr data-country="pakistan" data-code="PK"><th scope="row">Pakistan</th><td>248</td><td>12</td><td>12</td><td>5</td><td>1</td><td>13</td><td>235</td><td>5.24%</td></tr>
+<tr data-country="palestinian territory" data-code="PS"><th scope="row">Palestinian Territory</th><td>25</td><td>1</td><td>1</td><td>0</td><td>0</td><td>1</td><td>24</td><td>4.00%</td></tr>
+<tr data-country="peru" data-code="PE"><th scope="row">Peru</th><td>118</td><td>2</td><td>2</td><td>0</td><td>2</td><td>4</td><td>114</td><td>3.39%</td></tr>
+<tr data-country="philippines" data-code="PH"><th scope="row">Philippines</th><td>234</td><td>3</td><td>3</td><td>1</td><td>14</td><td>14</td><td>220</td><td>5.98%</td></tr>
+<tr data-country="poland" data-code="PL"><th scope="row">Poland</th><td>129</td><td>61</td><td>48</td><td>5</td><td>50</td><td>73</td><td>56</td><td>56.59%</td></tr>
+<tr data-country="portugal" data-code="PT"><th scope="row">Portugal</th><td>82</td><td>36</td><td>32</td><td>2</td><td>28</td><td>42</td><td>40</td><td>51.22%</td></tr>
+<tr data-country="qatar" data-code="QA"><th scope="row">Qatar</th><td>13</td><td>5</td><td>4</td><td>0</td><td>1</td><td>5</td><td>8</td><td>38.46%</td></tr>
+<tr data-country="republic of the congo" data-code="CG"><th scope="row">Republic of the Congo</th><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0.00%</td></tr>
+<tr data-country="reunion" data-code="RE"><th scope="row">Reunion</th><td>1</td><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td><td>0</td><td>100.00%</td></tr>
+<tr data-country="romania" data-code="RO"><th scope="row">Romania</th><td>72</td><td>12</td><td>10</td><td>2</td><td>5</td><td>12</td><td>60</td><td>16.67%</td></tr>
+<tr data-country="rwanda" data-code="RW"><th scope="row">Rwanda</th><td>19</td><td>1</td><td>1</td><td>0</td><td>0</td><td>1</td><td>18</td><td>5.26%</td></tr>
+<tr data-country="saudi arabia" data-code="SA"><th scope="row">Saudi Arabia</th><td>63</td><td>6</td><td>6</td><td>0</td><td>1</td><td>7</td><td>56</td><td>11.11%</td></tr>
+<tr data-country="senegal" data-code="SN"><th scope="row">Senegal</th><td>28</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>28</td><td>0.00%</td></tr>
+<tr data-country="serbia" data-code="RS"><th scope="row">Serbia</th><td>15</td><td>5</td><td>4</td><td>3</td><td>5</td><td>6</td><td>9</td><td>40.00%</td></tr>
+<tr data-country="seychelles" data-code="SC"><th scope="row">Seychelles</th><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0.00%</td></tr>
+<tr data-country="sierra leone" data-code="SL"><th scope="row">Sierra Leone</th><td>7</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>7</td><td>0.00%</td></tr>
+<tr data-country="singapore" data-code="SG"><th scope="row">Singapore</th><td>8</td><td>6</td><td>5</td><td>0</td><td>1</td><td>5</td><td>3</td><td>62.50%</td></tr>
+<tr data-country="slovakia" data-code="SK"><th scope="row">Slovakia</th><td>31</td><td>17</td><td>11</td><td>0</td><td>12</td><td>16</td><td>15</td><td>51.61%</td></tr>
+<tr data-country="slovenia" data-code="SI"><th scope="row">Slovenia</th><td>29</td><td>4</td><td>2</td><td>1</td><td>6</td><td>6</td><td>23</td><td>20.69%</td></tr>
+<tr data-country="somalia" data-code="SO"><th scope="row">Somalia</th><td>54</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>54</td><td>0.00%</td></tr>
+<tr data-country="south africa" data-code="ZA"><th scope="row">South Africa</th><td>25</td><td>19</td><td>17</td><td>1</td><td>21</td><td>23</td><td>2</td><td>92.00%</td></tr>
+<tr data-country="south korea" data-code="KR"><th scope="row">South Korea</th><td>185</td><td>106</td><td>101</td><td>0</td><td>1</td><td>103</td><td>82</td><td>55.68%</td></tr>
+<tr data-country="south sudan" data-code="SS"><th scope="row">South Sudan</th><td>12</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>12</td><td>0.00%</td></tr>
+<tr data-country="spain" data-code="ES"><th scope="row">Spain</th><td>76</td><td>51</td><td>34</td><td>13</td><td>68</td><td>70</td><td>6</td><td>92.11%</td></tr>
+<tr data-country="sri lanka" data-code="LK"><th scope="row">Sri Lanka</th><td>20</td><td>5</td><td>5</td><td>0</td><td>1</td><td>6</td><td>14</td><td>30.00%</td></tr>
+<tr data-country="sudan" data-code="SD"><th scope="row">Sudan</th><td>52</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>52</td><td>0.00%</td></tr>
+<tr data-country="sweden" data-code="SE"><th scope="row">Sweden</th><td>39</td><td>25</td><td>15</td><td>1</td><td>28</td><td>33</td><td>6</td><td>84.62%</td></tr>
+<tr data-country="switzerland" data-code="CH"><th scope="row">Switzerland</th><td>23</td><td>14</td><td>9</td><td>2</td><td>19</td><td>20</td><td>3</td><td>86.96%</td></tr>
+<tr data-country="syria" data-code="SY"><th scope="row">Syria</th><td>39</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>39</td><td>0.00%</td></tr>
+<tr data-country="taiwan" data-code="TW"><th scope="row">Taiwan</th><td>132</td><td>76</td><td>74</td><td>1</td><td>19</td><td>85</td><td>47</td><td>64.39%</td></tr>
+<tr data-country="tajikistan" data-code="TJ"><th scope="row">Tajikistan</th><td>26</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>26</td><td>0.00%</td></tr>
+<tr data-country="tanzania" data-code="TZ"><th scope="row">Tanzania</th><td>28</td><td>1</td><td>0</td><td>0</td><td>10</td><td>10</td><td>18</td><td>35.71%</td></tr>
+<tr data-country="thailand" data-code="TH"><th scope="row">Thailand</th><td>124</td><td>63</td><td>57</td><td>2</td><td>0</td><td>60</td><td>64</td><td>48.39%</td></tr>
+<tr data-country="togo" data-code="TG"><th scope="row">Togo</th><td>4</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>4</td><td>0.00%</td></tr>
+<tr data-country="trinidad and tobago" data-code="TT"><th scope="row">Trinidad and Tobago</th><td>7</td><td>2</td><td>2</td><td>0</td><td>0</td><td>2</td><td>5</td><td>28.57%</td></tr>
+<tr data-country="tunisia" data-code="TN"><th scope="row">Tunisia</th><td>68</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>68</td><td>0.00%</td></tr>
+<tr data-country="turkey" data-code="TR"><th scope="row">Turkey</th><td>174</td><td>123</td><td>111</td><td>7</td><td>77</td><td>134</td><td>40</td><td>77.01%</td></tr>
+<tr data-country="turkmenistan" data-code="TM"><th scope="row">Turkmenistan</th><td>19</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>19</td><td>0.00%</td></tr>
+<tr data-country="uganda" data-code="UG"><th scope="row">Uganda</th><td>43</td><td>9</td><td>8</td><td>0</td><td>26</td><td>27</td><td>16</td><td>62.79%</td></tr>
+<tr data-country="ukraine" data-code="UA"><th scope="row">Ukraine</th><td>187</td><td>8</td><td>0</td><td>0</td><td>16</td><td>16</td><td>171</td><td>8.56%</td></tr>
+<tr data-country="united arab emirates" data-code="AE"><th scope="row">United Arab Emirates</th><td>54</td><td>9</td><td>8</td><td>1</td><td>4</td><td>10</td><td>44</td><td>18.52%</td></tr>
+<tr data-country="united kingdom" data-code="GB"><th scope="row">United Kingdom</th><td>164</td><td>86</td><td>55</td><td>13</td><td>151</td><td>157</td><td>7</td><td>95.73%</td></tr>
+<tr data-country="united states" data-code="US"><th scope="row">United States</th><td>1,704</td><td>864</td><td>601</td><td>34</td><td>333</td><td>810</td><td>894</td><td>47.54%</td></tr>
+<tr data-country="uruguay" data-code="UY"><th scope="row">Uruguay</th><td>15</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>14</td><td>6.67%</td></tr>
+<tr data-country="uzbekistan" data-code="UZ"><th scope="row">Uzbekistan</th><td>77</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>77</td><td>0.00%</td></tr>
+<tr data-country="vietnam" data-code="VN"><th scope="row">Vietnam</th><td>78</td><td>4</td><td>4</td><td>0</td><td>0</td><td>4</td><td>74</td><td>5.13%</td></tr>
+<tr data-country="yemen" data-code="YE"><th scope="row">Yemen</th><td>45</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>45</td><td>0.00%</td></tr>
+<tr data-country="zambia" data-code="ZM"><th scope="row">Zambia</th><td>52</td><td>4</td><td>3</td><td>0</td><td>13</td><td>13</td><td>39</td><td>25.00%</td></tr>
+<tr data-country="zimbabwe" data-code="ZW"><th scope="row">Zimbabwe</th><td>18</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>18</td><td>0.00%</td></tr>
+</tbody></table></div>
+<p id="empty" hidden>No matches. Try another name or country code.</p>
+<p class="muted">Android coverage is the share of institutions with manual steps, onboarding or both. The public guide count includes other platforms.</p>
+</section>
+<section id="downloads"><h2>Downloads</h2>
+<ul>
+<li><a href="../data/public-guide-coverage.csv">Public guide counts by country (CSV)</a></li>
+<li><a href="../data/coverage-by-region.csv">Coverage by region (CSV)</a></li>
+<li><a href="../data/guide-dispositions.csv">Evidence without a qualifying guide (CSV)</a></li>
+<li><a href="../data/manual-instructions.csv">Manual Android instructions (CSV)</a></li>
+<li><a href="../data/network-comparison.csv">Network comparison (CSV)</a></li>
+<li><a href="../data/outer-identity-formats.csv">Outer identity formats (CSV)</a></li>
+<li><a href="../data/global-research-summary.json">Global summary (JSON)</a></li>
+<li><a href="../data/country-research-results.json">Country results (JSON)</a></li>
+<li><a href="../data/germany-easyroam.json">easyroam adoption evidence (JSON)</a></li>
+</ul></section>
+</main>
+<script>
+const rows = Array.from(document.querySelectorAll('#country-results tr'));
+const search = document.getElementById('country-search');
+const count = document.getElementById('country-count');
+function filterCountries() {
+  const term = search.value.trim();
+  const q = term.toLowerCase();
+  const useCode = /^[A-Z]{2}$/.test(term) && rows.some(row => row.dataset.code === term);
+  let total = 0;
+  for (const row of rows) {
+    row.hidden = useCode ? row.dataset.code !== term :
+      !row.dataset.country.includes(q) && row.dataset.code.toLowerCase() !== q;
+    if (!row.hidden) total++;
+  }
+  count.textContent = total + ' of ' + rows.length + ' countries and territories';
+  document.getElementById('empty').hidden = total !== 0;
+}
+search.addEventListener('input', filterCountries);
+filterCountries();
+</script></body></html>
