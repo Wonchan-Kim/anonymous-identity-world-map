@@ -3,13 +3,19 @@
 Interactive country-level visualization of anonymous-identity guidance for
 eduroam and institution-operated school Wi-Fi networks.
 
-The 16 December 2026 release covers 13,115 roster entries in 159 countries and
-territories. We found [public guide instructions](data/public-guide-coverage.csv)
-at 3,100 institutions (23.64%), including general instructions and installation
-guides. We independently tracked Android routes at 3,733 institutions (28.46%).
-The 2,239 institutions with classified manual instructions and 2,240 with
-Android onboarding overlap. Another 37 institutions had only a manual guide
-awaiting classification. The map covers 2,800 classified procedures.
+The 17 December 2026 release covers 13,115 institutions in 159 countries and
+territories. We found [public guides](data/public-guide-coverage.csv) at
+3,105 institutions (23.68%). Of these, 2,022 had eduroam guides, 1,482 had
+campus Wi-Fi guides and 399 had both. At 383 institutions the most specific
+evidence was a general guide, including five with readable connection steps
+but incomplete screenshots. Two further mobile guides could not be retrieved.
+The total without a confirmed public guide is 10,010.
+
+We verified an Android route at 3,726 institutions (28.41%). The 2,281
+institutions with manual Android procedures and the 2,240 with Android
+onboarding overlap at 795 institutions. We classified 2,800 manual procedures
+at 2,239 institutions. Another 42 institutions had verified procedures with
+unresolved identity guidance, including 12 that also had onboarding.
 
 Both sites link to [`research/`](research/) for global and country counts.
 The profile site at [`securew2/`](securew2/) retains its CAT, geteduroam and
@@ -28,7 +34,8 @@ local evidence paths and access credentials are not part of the release.
 To rebuild within the local USRA workspace, run
 `python3 tools/build_global_release.py [USRA-project-directory]` (the legacy
 `node tools/build_research_overrides.mjs` entry point forwards to it).
-Validate with `node tools/verify_site.mjs`. The builder requires the December ledgers, Appendix C country totals and the regional source ledgers in the USRA workspace. It reads reconciled saved
+Validate with `node tools/verify_site.mjs`. The builder requires the December and regional ledgers, the Oceania decisions and the local
+13,115-institution guide coverage table in the USRA workspace. It reads saved
 inputs and does not run web searches or modify research source ledgers.
 
 The main visualization contains aggregated country-level values. The separate

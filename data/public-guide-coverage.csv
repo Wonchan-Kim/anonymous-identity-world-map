@@ -69,7 +69,7 @@ IT,Italy,86,61,48,24,11
 CI,Ivory Coast,15,0,0,0,0
 JP,Japan,779,228,119,171,62
 JO,Jordan,30,2,0,2,0
-KZ,Kazakhstan,103,1,0,1,0
+KZ,Kazakhstan,103,2,0,2,0
 KE,Kenya,69,7,7,2,2
 XK,Kosovo,7,7,7,0,0
 KW,Kuwait,5,0,0,0,0
@@ -130,7 +130,7 @@ SK,Slovakia,31,17,15,4,2
 SI,Slovenia,29,4,4,1,1
 SO,Somalia,54,0,0,0,0
 ZA,South Africa,25,19,9,12,2
-KR,South Korea,185,105,46,94,35
+KR,South Korea,185,106,46,95,35
 SS,South Sudan,12,0,0,0,0
 ES,Spain,76,51,49,7,5
 LK,Sri Lanka,20,5,1,4,0
@@ -145,13 +145,13 @@ TH,Thailand,124,63,38,42,17
 TG,Togo,4,0,0,0,0
 TT,Trinidad and Tobago,7,2,1,1,0
 TN,Tunisia,68,0,0,0,0
-TR,Turkey,174,122,104,27,9
+TR,Turkey,174,123,104,28,9
 TM,Turkmenistan,19,0,0,0,0
 UG,Uganda,43,9,9,0,0
 UA,Ukraine,187,8,8,0,0
 AE,United Arab Emirates,54,9,2,7,0
 GB,United Kingdom,164,86,82,5,1
-US,United States,1704,865,371,560,66
+US,United States,1704,867,371,562,66
 UY,Uruguay,15,1,1,1,1
 UZ,Uzbekistan,77,0,0,0,0
 VN,Vietnam,78,4,0,4,0

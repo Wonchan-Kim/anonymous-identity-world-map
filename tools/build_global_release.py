@@ -1,5 +1,6 @@
 """Publish allowlisted aggregates from the saved, reconciled USRA research snapshot."""
 from pathlib import Path
+from string import Template
 from collections import Counter, defaultdict
 import hashlib
 from reconcile_release import reconcile
@@ -14,7 +15,7 @@ REPO = Path(__file__).resolve().parents[1]
 ROOT = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else REPO.parents[1]
 BRIEF = ROOT / 'research_work/global_results_briefing_2026-12-06'
 BASE_DATE = '2026-12-14'
-DATE = '2026-12-16'
+DATE = '2026-12-17'
 CATS = ['explicit_blank', 'explicit_value', 'same_as_identity', 'not_mentioned']
 
 def read(path):
@@ -31,6 +32,25 @@ countries = read(BRIEF / 'country_results.json')['countries']
 assert read(BRIEF / 'validation.json')['valid']
 universities, observations = reconcile(ROOT / 'research_work', summary, countries, CATS, BASE_DATE)
 totals = integrate(ROOT, REPO, DATE, summary, countries, universities, observations, CATS)
+
+# Use the same counts for the guide map, the profile banner and the results page.
+guides = summary['public_guides']
+mix = guides['primary_evidence']
+def render_counts(template):
+    return Template(template).substitute(
+        guides=f"{guides['with_guide']:,}", guide_pct=f"{guides['coverage_percent']:.2f}%",
+        without_guide=f"{guides['without_guide']:,}", campus=f"{guides['campus']:,}",
+        eduroam=f"{guides['eduroam']:,}", both=guides['both_networks'],
+        unsuccessful=guides['unsuccessful_searches'],
+        unsuccessful_pct=f"{100*guides['unsuccessful_searches']/guides['without_guide']:.2f}%",
+        general=mix['general'], installers=mix['installer'], unclassified=mix['manual_unclassified'],
+        eligible=f"{totals['inclusive_union']:,}", route_pct=f"{totals['coverage_percent']:.2f}%",
+        no_route=f"{totals['without_verified_eligible_route']:,}",
+        manual=f"{totals['eligible_manual_including_holds_universities']:,}",
+        app=f"{totals['Android_onboarding_universities']:,}",
+        classified=f"{totals['classified_manual_universities']:,}",
+        overlap=totals['eligible_manual_and_onboarding'],
+        only_unclassified=totals['eligible_identity_unclassified_only'])
 
 # Reconcile the dated effective ledger with the source-verified KHSB decision.
 offering_rows = read(ROOT / 'research_work/asia_europe_classification_2026-11-30/Android_onboarding_offerings.json')['Europe']
@@ -142,7 +162,7 @@ guide_path = REPO / 'index.html'
 outer = guide_path.read_text()
 frame = re.search(r'<iframe[\s\S]*?srcdoc="([\s\S]*?)"></iframe>', outer)
 assert frame
-inner = re.sub(r'integrated (?:6|12|14) Dec 2026', 'integrated 16 Dec 2026', html.unescape(frame[1]).replace('157 saved country/territory cohorts','159 saved country/territory cohorts'))
+inner = re.sub(r'integrated (?:6|12|14|16) Dec 2026', 'integrated 17 Dec 2026', html.unescape(frame[1]).replace('157 saved country/territory cohorts','159 saved country/territory cohorts'))
 iso = dict(re.findall(r'\b([A-Z]{2}): "([A-Z]{3})"', (REPO / 'tools/build_research_overrides.mjs').read_text()))
 iso.update(dict(zip(
     'AF BH BD BT BN KH TL HK IN ID IR IQ JP JO KW LA LB MO MY MV MN MM NP KP OM PS SG KR LK SY TW TH TM AE UZ VN YE'.split(),
@@ -209,8 +229,8 @@ block = '''  // BEGIN GENERATED GLOBAL RESEARCH DATA
       credentialRequired: 0, credentialInAnonymousIdentity: 0, securew2Profiles: 0,
       anonymousShare: row.profileTotal ? row.explicitValue / row.profileTotal : 0,
       reviewComplete: true, identityUnit: "guide records", taxonomy: "current-four-category",
-      reviewedOn: "2026-12-16",
-      methodNote: "Saved research integrated 16 December 2026; original review dates vary. The pie counts classified Android EAP guide observations for this network, not universities or distinct PDFs. Coverage uses unique frozen-roster institutions. Not mentioned requires an inspected, eligible guide; absent, inaccessible and unclassified sources are excluded. Android onboarding, identity holds and the combined coverage cards are countrywide across both networks and must not be added to either pie. Combined guides can appear in both network views. easyroam is an onboarding subset, not a manual identity or XML result. Public-guide evidence is not a participation census or a runtime transmission test."
+      reviewedOn: "2026-12-17",
+      methodNote: "Saved research integrated 17 December 2026. Original review dates vary. The pie counts classified Android EAP guide observations for this network, not universities or distinct PDFs. Coverage uses unique frozen-roster institutions. Not mentioned requires an inspected, eligible guide; absent, inaccessible and unclassified sources are excluded. Android onboarding, identity holds and the combined coverage cards are countrywide across both networks and must not be added to either pie. Combined guides can appear in both network views. easyroam is an onboarding subset, not a manual identity or XML result. Public-guide evidence is not a participation census or a runtime transmission test."
     });
   }
   // END GENERATED GLOBAL RESEARCH DATA'''
@@ -229,13 +249,13 @@ inner = inner.replace('<span>easyroam profile</span>', '<span>easyroam instituti
 inner = re.sub(r'\s*<div class="platform-summary"><strong id="summary-securew2"></strong><span>SecureW2 profile</span></div>', '', inner)
 if 'id="summary-covered"' not in inner:
     inner = inner.replace('<div class="viz-grid country-summary">', '<div class="viz-grid country-summary">\n      <div><strong id="summary-covered"></strong><span>Any eligible route · all networks</span></div>\n      <div><strong id="summary-uncovered"></strong><span>No verified eligible route · all networks</span></div>')
-inner = re.sub(r'    status.textContent = [\s\S]*?;\n\n    drawPie', '    status.textContent = `${row.publicGuideInstitutions} of ${row.total} institutions with public guidance on this network across all platforms · 16 Dec 2026`;\n\n    drawPie', inner, count=1)
+inner = re.sub(r'    status.textContent = [\s\S]*?;\n\n    drawPie', '    status.textContent = `${row.publicGuideInstitutions} of ${row.total} institutions with public guidance on this network across all platforms · 17 Dec 2026`;\n\n    drawPie', inner, count=1)
 inner = re.sub(r'root.querySelector\("#guide-found-label"\).textContent = [^;]*;', 'root.querySelector("#guide-found-label").textContent = "Classified manual institutions · this network";', inner)
 inner = re.sub(r'root.querySelector\("#coverage-rate-label"\).textContent = [^;]*;', 'root.querySelector("#coverage-rate-label").textContent = "Classified manual coverage · this network";', inner)
 inner = inner.replace('root.querySelector("#summary-guide-unclear").textContent = row.guideUnclear;', 'root.querySelector("#summary-guide-unclear").textContent = row.identityHolds;\n    root.querySelector("#summary-covered").textContent = `${row.allNetworkCovered} / ${row.total}`;\n    root.querySelector("#summary-uncovered").textContent = row.allNetworkMissing;')
 inner = re.sub(r'    root.querySelector\("#summary-securew2"\)[^\n]*\n', '', inner)
 inner = inner.replace('element.hidden = activeMode !== "eduroam";', 'element.hidden = row.iso3 !== "DEU";')
-inner = inner.replace('const review = row.reviewComplete ? "Dataset complete" : `${row.completed}/${row.total} reviewed`;', 'const review = `${row.total} frozen-roster institutions · integrated 16 Dec 2026`;')
+inner = inner.replace('const review = row.reviewComplete ? "Dataset complete" : `${row.completed}/${row.total} reviewed`;', 'const review = `${row.total} frozen-roster institutions · integrated 17 Dec 2026`;')
 inner = inner.replace('Explicit anonymous share: ${rateLabel(row)}', 'Explicit value share: ${rateLabel(row)}')
 inner = inner.replace(': "No guide evidence";', ': "No classified guide";')
 inner = inner.replace('description: "eduroam · public university setup guidance"', 'description: "eduroam · classified Android EAP guide records · 159 saved country/territory cohorts"')
@@ -245,8 +265,8 @@ inner = inner.replace('label: "Explicit value", color: "var(--privacy-review)"',
 # coding without promising that all explicit values are anonymous or safe.
 about = '''  <dialog class="card about-dialog" id="about-data" aria-labelledby="about-title">
     <div class="dialog-header"><h3 id="about-title">About this data</h3><button class="btn btn-ghost" type="button" onclick="this.closest('dialog').close()">Close</button></div>
-    <h4>Saved research, integrated 16 December 2026</h4>
-    <p>The study covers 13,115 roster entries across 159 countries and territories. We found public connection or installation guidance for 3,100 entries. The charts below use the subset with classified Android procedures.</p>
+    <h4>Saved research, integrated 17 December 2026</h4>
+    <p>The study covers 13,115 roster entries across 159 countries and territories. We found public connection or installation guidance for $guides entries. The charts below use the subset with classified Android procedures.</p>
     <h4>Four guide categories</h4>
     <p>Explicit blank: the inspected guide directs or explicitly permits a blank field. Explicit value: it supplies a distinct value or rule. Same as Identity: it explicitly reuses the normal Identity value. Not mentioned: an inspected eligible EAP guide gives no value instruction; a field shown without an instruction is included here. Missing guides, access errors, credential gates and classification holds never become Not mentioned.</p>
     <h4>Counts and overlap</h4>
@@ -257,24 +277,24 @@ about = '''  <dialog class="card about-dialog" id="about-data" aria-labelledby="
     <p>The existing colors show the highest classified instruction tier observed: identifying instruction red, explicit value requiring interpretation orange, explicit blank yellow, confirmed anonymous instruction blue, unknown grey. The 0–100 key is a tier legend, not a measured probability or weighted population score. No guide evidence and no country dataset remain distinct. Hatching denotes an unfinished saved review. The colors describe documentation signals; runtime transmission was not tested.</p>
     <h4>Eligibility</h4><p>Official university Android EAP setup evidence, including Android identified from device context. Captive portals, PSK and non-EAP cases are excluded. The eduroam view is a public-guide sample, not a participation census.</p>
   </dialog>'''
-inner = re.sub(r'  <dialog class="card about-dialog"[\s\S]*?</dialog>', lambda _: about, inner, count=1)
+inner = re.sub(r'  <dialog class="card about-dialog"[\s\S]*?</dialog>', lambda _: render_counts(about), inner, count=1)
 inner = inner.replace('Country color reflects the highest-risk classified instruction observed (red &gt; orange &gt; yellow &gt; blue). This summarizes reviewed guidance, not measured runtime identity transmission.', 'Country color shows the highest documented instruction tier (red &gt; orange &gt; yellow &gt; blue). The 0–100 key is a tier legend, not a measured probability; runtime identity transmission was not tested.')
 updated_outer = outer[:frame.start(1)] + html.escape(inner, quote=True) + outer[frame.end(1):]
 banner = '''<section id="global-review-update" style="margin:0 0 .8rem;font:14px/1.5 system-ui">
-  <strong>Global research · 16 Dec 2026</strong> — 159 countries and territories · 13,115 roster entries · 3,100 with public guides (23.64%).
-  <span>3,733 with an eligible Android route (28.46%) · 2,239 with classified instructions · 2,800 classified procedures.</span><br>
+  <strong>Global research · 17 Dec 2026</strong> — 159 countries and territories · 13,115 roster entries · $guides with public guides ($guide_pct).
+  <span>$eligible with an eligible Android route ($route_pct) · $classified with classified instructions · 2,800 classified procedures.</span><br>
   <a href="research/">Global results &amp; country counts</a> · <a href="securew2/">CAT / geteduroam / SecureW2 profiles</a> · <a href="securew2/#easyroam">easyroam · 68 included institutions · no pending holds</a>
 </section>'''
-updated_outer = re.sub(r'<p id="africa-review-update"[\s\S]*?</p>', lambda _: banner, updated_outer, count=1)
-updated_outer = re.sub(r'<section id="global-review-update"[\s\S]*?</section>', lambda _: banner, updated_outer, count=1)
+updated_outer = re.sub(r'<p id="africa-review-update"[\s\S]*?</p>', lambda _: render_counts(banner), updated_outer, count=1)
+updated_outer = re.sub(r'<section id="global-review-update"[\s\S]*?</section>', lambda _: render_counts(banner), updated_outer, count=1)
 guide_path.write_text(updated_outer)
 
 # The original configuration snapshots stay byte-for-byte unchanged. easyroam
 # is a separate adoption view and never receives a fabricated YES/NO result.
 profile_path = REPO / 'securew2/index.html'
 profile = profile_path.read_text()
-profile_banner = '''<p id="global-review-update" class="note" style="margin:0 24px 16px">Global guide research · 16 Dec 2026 · 159 countries and territories · 13,115 roster entries · 3,100 with public guides (23.64%). 3,733 with an eligible Android route (28.46%). <a href="../index.html">Guide map</a> · <a href="../research/">Global results &amp; country counts</a> · <a href="#easyroam" onclick="setDataset('easyroam');return false">Separate easyroam adoption view</a>. Manual guides, onboarding institutions and the retained configuration snapshots below have different units.</p>'''
-profile = re.sub(r'<p id="(?:africa-review-update|global-review-update)"[\s\S]*?</p>', lambda _: profile_banner, profile, count=1)
+profile_banner = '''<p id="global-review-update" class="note" style="margin:0 24px 16px">Global guide research · 17 Dec 2026 · 159 countries and territories · 13,115 roster entries · $guides with public guides ($guide_pct). $eligible with an eligible Android route ($route_pct). <a href="../index.html">Guide map</a> · <a href="../research/">Global results &amp; country counts</a> · <a href="#easyroam" onclick="setDataset('easyroam');return false">Separate easyroam adoption view</a>. Manual guides, onboarding institutions and the retained configuration snapshots below have different units.</p>'''
+profile = re.sub(r'<p id="(?:africa-review-update|global-review-update)"[\s\S]*?</p>', lambda _: render_counts(profile_banner), profile, count=1)
 if 'id="btn-easyroam"' not in profile:
     profile = profile.replace('<button id="btn-securew2" onclick="setDataset(\'securew2\')">SecureW2</button>', '<button id="btn-securew2" onclick="setDataset(\'securew2\')">SecureW2</button>\n    <button id="btn-easyroam" onclick="setDataset(\'easyroam\')">easyroam · Germany</button>')
     profile = profile.replace('<div class="tabs">\n    <button id="btn-flat"', '<div class="tabs" id="profile-projection-controls">\n    <button id="btn-flat"')
@@ -341,16 +361,18 @@ region_rows = ''.join('<tr>' + ''.join('<td>' + html.escape(str(v)) + '</td>' fo
 report = '''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Global Android Wi-Fi research results</title><style>
 :root{color-scheme:light dark;font:16px/1.6 system-ui}body{max-width:1180px;margin:auto;padding:24px}a{color:light-dark(#1d4ed8,#93c5fd)}h1{line-height:1.2}nav{display:flex;gap:20px;flex-wrap:wrap}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:14px;margin:24px 0}.card{padding:18px;border:1px solid #9996;border-radius:12px}.card strong{display:block;font-size:30px}.muted,small{opacity:.78}.table-wrap{overflow:auto}table{border-collapse:collapse;width:100%;font-size:14px}th,td{padding:10px;border-bottom:1px solid #9995;text-align:right}th:first-child,td:first-child{text-align:left}th{white-space:nowrap}input{font:inherit;padding:10px;margin:12px 0;width:min(420px,90%)}[hidden]{display:none!important}</style></head><body>
 <nav><a href="../">Guide map</a><a href="../securew2/">Profile maps</a><a href="../securew2/#easyroam">Separate easyroam view</a></nav>
-<h1>Global Android Wi-Fi research results</h1><p class="muted">Updated 16 December 2026. The sample covers 159 countries and territories. Review dates vary by institution.</p>
-<div class="cards"><div class="card"><strong>13,115</strong>Roster entries<br><small>159 countries and territories</small></div><div class="card"><strong>3,100</strong>Public guides<br><small>23.64% · all platforms</small></div><div class="card"><strong>3,733</strong>Eligible Android route<br><small>28.46% · unique union</small></div><div class="card"><strong>2,239</strong>Classified manual institutions</div><div class="card"><strong>2,240</strong>Android onboarding institutions</div><div class="card"><strong>9,382</strong>No verified Android route<br><small>No claim that Wi-Fi is absent</small></div></div>
+<h1>Global Android Wi-Fi research results</h1><p class="muted">Updated 17 December 2026. The sample covers 159 countries and territories. Review dates vary by institution.</p>
+<div class="cards"><div class="card"><strong>13,115</strong>Roster entries<br><small>159 countries and territories</small></div><div class="card"><strong>$guides</strong>Institutions with public guides<br><small>$guide_pct · all platforms</small></div><div class="card"><strong>$eligible</strong>Eligible Android route<br><small>$route_pct · unique union</small></div><div class="card"><strong>$classified</strong>Classified manual institutions</div><div class="card"><strong>$app</strong>Android onboarding institutions</div><div class="card"><strong>$no_route</strong>No verified Android route<br><small>No claim that Wi-Fi is absent</small></div></div>
 <h2>Public guides and Android coverage</h2>
-<p>Public guides include manual steps, device-neutral connection instructions and app or profile setup. We found eduroam guides at 2,022 institutions, campus guides at 1,477 and both at 399. Android coverage also includes verified onboarding routes without published guides. These groups overlap. <a href="../data/public-guide-coverage.csv">Download guide counts by country (CSV)</a>.</p>
+<p>Public guides include manual steps, device-neutral connection instructions and app or profile setup. We found eduroam guides at $eduroam institutions, campus guides at $campus and both at $both. We found no qualifying public guide for either network at $without_guide institutions. <a href="../data/public-guide-coverage.csv">Download guide counts by country (CSV)</a>.</p>
+<p>Of the $guides institutions with a public guide, $classified had manual Android instructions we could classify and $unclassified had a verified manual procedure with unresolved identity guidance. For $general institutions, the most specific evidence was a general connection guide. At the remaining $installers we found only installation instructions.</p>
+<p>Five campus Wi-Fi guides had readable connection steps but lacked the screenshots needed to verify the full Android procedure. We counted them as general guides. Of the $without_guide institutions without a confirmed guide, $unsuccessful ($unsuccessful_pct) were classified as unsuccessful searches. These included two institutions that referred to mobile instructions we could not retrieve.</p>
 <h2>Earlier follow-ups through 14 December</h2>
 <p>The China and global follow-ups added 106 institutions with an eligible route and 81 classified guide observations. Each institution counts once toward global coverage, even when it offers several ways to connect.</p>
-<p>Of the 2,299 institutions selected for follow-up, 41 had an eligible route. Reviewers also recorded 100 institutions with captive portal evidence and 39 with restricted documents. These groups can overlap.</p>
-<h2>How to read these counts</h2><p>2,288 institutions have an eligible manual Android guide and 2,240 have Android onboarding. The two groups share 795 institutions, giving 3,733 in total. For 37 institutions the only eligible route is a manual guide awaiting identity classification. They count toward coverage and stay outside the category charts.</p>
+<p>The earlier review recorded an eligible route at 41 of 2,299 institutions. Two of those 41 now count as general guides only. Reviewers also recorded 100 institutions with captive portal evidence and 39 with restricted documents. These groups can overlap.</p>
+<h2>How to read these counts</h2><p>$manual institutions have a verified manual Android procedure and $app have Android onboarding. These groups share $overlap institutions, giving $eligible unique institutions. At $only_unclassified institutions the only verified route is a manual procedure with unresolved identity guidance. Android coverage also includes documented onboarding routes without public guides.</p>
 <p>Of 2,800 classified observations, 1,115 direct or allow a blank field, 191 specify a separate value, 179 reuse Identity and 1,315 give no instruction. The units vary by region. Asia and Europe track procedure families, the Americas track network routes, Africa retains institution-level records and Oceania counts distinct procedures. A guide covering both networks appears in both map views but counts once in this total. The review excludes captive portals, shared keys and other non-EAP connections.</p>
-<h2>easyroam is separate</h2><p>Germany has <strong>68 easyroam institutions included in the effective onboarding cohort</strong>, already inside its 207 onboarding institutions and the global 2,240. All 68 saved adoption records are included. The KHSB Berlin hold was resolved on 6 December 2026 using the university original and its explicitly adopted DFN Android instructions. These are institution adoption records, not XML field-presence results or runtime identity tests. <a href="../securew2/#easyroam">Browse institutions and sources</a>.</p>
+<h2>easyroam is separate</h2><p>Germany has <strong>68 easyroam institutions included in the effective onboarding cohort</strong>, already inside its 207 onboarding institutions and the global $app. All 68 saved adoption records are included. The KHSB Berlin hold was resolved on 6 December 2026 using the university original and its explicitly adopted DFN Android instructions. These are institution adoption records, not XML field-presence results or runtime identity tests. <a href="../securew2/#easyroam">Browse institutions and sources</a>.</p>
 <h2>Configuration snapshots</h2><p>The retained profile samples are separate: geteduroam 3,237 observations (1,264 field present, 1,973 missing); CAT 1,626 (622 present, 1,004 missing); SecureW2 160 (15 present, 145 missing). An explicit empty element counts as present. Missing does not prove real-identity transmission. Samples overlap and must not be summed as institutions.</p>
 <h2>Regional cohorts</h2><p class="muted">Regional rows retain overlaps. The global total removes 583 duplicated roster units across nine Asia/Europe countries and 143 identical guide-observation copies. Regional rows must not be added directly.</p>
 <div class="table-wrap"><table><thead><tr><th>Cohort</th><th>Roster</th><th>Classified manual</th><th>Onboarding</th><th>Eligible union</th><th>No eligible evidence</th></tr></thead><tbody>REGION_ROWS</tbody></table></div>
@@ -359,7 +381,8 @@ report = '''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta nam
 <h2>Scope and downloads</h2><p>The cohort is the saved project sampling frame, not every world university or a current census. Coverage records available evidence, not Wi-Fi availability or tested security.</p>
 <p><a href="../data/global-research-summary.json">Global summary JSON</a> · <a href="../data/country-research-results.json">159 country results JSON</a> · <a href="../data/germany-easyroam.json">easyroam evidence JSON</a></p>
 <script>document.getElementById('country-search').addEventListener('input',event=>{let count=0;for(const row of document.querySelectorAll('#country-results tr')){row.hidden=!row.dataset.country.includes(event.target.value.toLocaleLowerCase().trim());if(!row.hidden)count++;}document.getElementById('country-count').textContent=count+' of 159 cohorts';});</script></body></html>
-'''.replace('REGION_ROWS', region_rows).replace('COUNTRY_ROWS', country_rows)
+'''
+report = render_counts(report).replace('REGION_ROWS', region_rows).replace('COUNTRY_ROWS', country_rows)
 (research_dir / 'index.html').write_text(report)
 
 write_json('data/research-release.json', {

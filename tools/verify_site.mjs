@@ -18,13 +18,13 @@ const release = json('data/research-release.json');
 const countryByName = new Map(countries.map(c => [c.country, c]));
 assert.equal(countries.length, 159);
 assert.equal(countries.reduce((n, c) => n + c.universities, 0), 13115);
-assert.equal(countries.reduce((n, c) => n + c.inclusive_union, 0), 3733);
+assert.equal(countries.reduce((n, c) => n + c.inclusive_union, 0), 3726);
 assert.equal(countries.reduce((n, c) => n + c.classified_manual_universities, 0), 2239);
 assert.equal(countries.reduce((n, c) => n + c.Android_onboarding_universities, 0), 2240);
-assert.equal(countries.reduce((n, c) => n + c.without_verified_eligible_route, 0), 9382);
+assert.equal(countries.reduce((n, c) => n + c.without_verified_eligible_route, 0), 9389);
 assert.equal(countries.reduce((n, c) => n + c.classified_guide_observation_records, 0), 2800);
-assert.equal(summary.global_university_counts.inclusive_union, 3733);
-assert.equal(release.release, '2026-12-16');
+assert.equal(summary.global_university_counts.inclusive_union, 3726);
+assert.equal(release.release, '2026-12-17');
 assert.equal(summary.compiled_on, release.release);
 assert.deepEqual(summary.follow_up, release.follow_up);
 assert.equal(summary.follow_up.document_login_required, 39);
@@ -36,9 +36,23 @@ for (const [mode, guides, institutions] of [['eduroam',1426,1327],['schoolWifi',
   assert.equal(rows[mode].reduce((n,r)=>n+r.guideFound,0),institutions);
 }
 assert.deepEqual(summary.public_guides,release.public_guides);
-for(const [key,expected] of Object.entries({institutions:13115,with_guide:3100,eduroam:2022,campus:1477,both_networks:399})){
+for(const [key,expected] of Object.entries({institutions:13115,with_guide:3105,eduroam:2022,campus:1482,both_networks:399})){
   assert.equal(countries.reduce((s,c)=>s+c.public_guides[key],0),expected);
   assert.equal(summary.public_guides[key],expected);
+}
+assert.equal(summary.public_guides.coverage_percent,23.68);
+assert.equal(summary.public_guides.without_guide,10010);
+assert.equal(summary.public_guides.unsuccessful_searches,968);
+assert.deepEqual(summary.public_guides.primary_evidence,
+  {classified_manual:2239,manual_unclassified:42,general:383,installer:441});
+assert.equal(summary.global_university_counts.eligible_manual_including_holds_universities,2281);
+assert.equal(summary.global_university_counts.eligible_identity_unclassified_only,30);
+assert.equal(summary.global_university_counts.coverage_percent,28.41);
+assert.equal(summary.cross_region_deduplication.inclusive_covered_overlap_removed,168);
+assert.equal(summary.regions.reduce((n,r)=>n+r.inclusive_union,0)-168,release.eligible_union);
+for (const [code,all,campus,android] of [['KR',106,95,103],['KZ',2,2,1],['TR',123,28,134],['US',867,562,812]]) {
+  const c = countries.find(r=>r.country_code===code);
+  assert.deepEqual([c.public_guides.with_guide,c.public_guides.campus,c.inclusive_union],[all,campus,android]);
 }
 const region = name => summary.regions.find(r=>r.region===name);
 assert.equal(region('Oceania').universities,48);
@@ -69,12 +83,13 @@ assert(!Object.hasOwn(summary, 'oceania') && !Object.hasOwn(release, 'oceania'))
 for(const html of [outer,read('research/index.html'),read('securew2/index.html')]) {
   assert(!/[\uac00-\ud7a3]/u.test(html));
   assert(!/href="(?:\.\.\/)?research\/[^"#]+/.test(html));
-  assert(html.includes('3,733') && html.includes('28.46%') && html.includes('3,100'));
+  assert(html.includes('3,726') && html.includes('28.41%') && html.includes('3,105') && html.includes('23.68%'));
   assert(!html.includes('3,594') && !html.includes('27.50%'));
 }
 assert(!inner.includes('integrated 6 Dec 2026'));
 for (const [mode, current] of Object.entries(rows)) {
   assert.equal(current.length, 159);
+  assert.equal(current.reduce((n,r)=>n+r.identityHolds,0),54);
   assert.equal(new Set(current.map(r => r.iso3)).size, 159);
   for (const row of current) {
     const source = countryByName.get(row.country);
@@ -83,7 +98,9 @@ for (const [mode, current] of Object.entries(rows)) {
     assert.equal(row.guideFound + row.guideNotFound, row.total);
     assert.equal(row.explicitBlank + row.explicitValue + row.realIdentity + row.notSpecified, row.profileTotal);
     assert(row.guideFound <= source.classified_manual_universities);
+    assert.equal(row.publicGuideInstitutions, source.public_guides[mode==='eduroam'?'eduroam':'campus']);
     assert.equal(row.allNetworkCovered, source.inclusive_union);
+    assert.equal(row.allNetworkMissing, source.without_verified_eligible_route);
     assert.equal(row.appProfileUniversities, source.Android_onboarding_universities);
     assert.equal(row.easyroamProfiles, row.iso3 === 'DEU' ? 68 : 0);
     for (const n of [row.total, row.guideFound, row.profileTotal, row.appProfileUniversities]) assert(Number.isInteger(n) && n >= 0);
@@ -143,4 +160,4 @@ assert(!inner.includes('14 pending'));
 assert(!outer.includes('africa-review-update'));
 assert(!profile.includes('africa-review-update'));
 assert(!inner.includes('Indonesia, Malaysia and Thailand review units'));
-console.log(JSON.stringify({ valid: true, countries: 159, canonical_institutions: 13115, eligible_union: 3733, classified_guide_observations: 2800, easyroam_included: 68, easyroam_hold: 0, retained_profile_snapshots: 'unchanged', script_syntax: 'passed' }, null, 2));
+console.log(JSON.stringify({ valid: true, countries: 159, canonical_institutions: 13115, eligible_union: 3726, classified_guide_observations: 2800, easyroam_included: 68, easyroam_hold: 0, retained_profile_snapshots: 'unchanged', script_syntax: 'passed' }, null, 2));
